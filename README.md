@@ -6,7 +6,7 @@ Built as a minor project (B.Tech AI/ML).
 > **Disclaimer:** This is a student project for education only. It is **not** a medical
 > diagnosis tool. See a doctor for any health concern.
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app _(replace with your link)_
+**Live app:** https://disease-minor-project.streamlit.app/
 **Source code:** https://github.com/Anki-t812/disease-prediction
 
 ---
