@@ -1,90 +1,167 @@
-# Disease Prediction from Symptoms
+# 🩺 Disease Prediction from Symptoms
 
-A Random Forest model that predicts a likely disease from a list of symptoms.
-Built as a minor project. Educational use only, not a medical diagnosis tool.
+A machine learning web app that predicts a likely disease from a list of symptoms.
+Built as a minor project (B.Tech AI/ML).
 
-## Project structure
+> **Disclaimer:** This is a student project for education only. It is **not** a medical
+> diagnosis tool. See a doctor for any health concern.
+
+**Live app:** https://YOUR-APP-NAME.streamlit.app _(replace with your link)_
+**Source code:** https://github.com/Anki-t812/disease-prediction
+
+---
+
+## Features
+
+- Pick symptoms from a searchable list of 132 symptoms, or use the quick-add buttons
+- Type extra symptoms that aren't in the dataset. The app tells you which ones were ignored
+- Shows the predicted disease with a confidence percentage
+- Lists other possible diseases with their likelihood
+- Suggests related symptoms that commonly occur with the predicted disease
+- Dark theme interface
+
+---
+
+## Project Structure
 
 ```
 disease_prediction/
+├── .streamlit/
+│   └── config.toml          # Theme settings (dark mode and colours)
 ├── data/
-│   ├── Training.csv          # symptoms (binary 0/1) + prognosis label
-│   └── Testing.csv
-├── models/                   # trained model is saved here
-├── config.py                 # paths and settings
-├── data_utils.py             # loading and cleaning the data
-├── train_model.py            # trains and evaluates the model
-├── predict.py                # predicts disease from symptoms
-├── requirements.txt
+│   ├── Training.csv         # Training records: symptoms (0/1) + disease label
+│   └── Testing.csv          # Separate records used to check accuracy
+├── models/
+│   └── disease_model.joblib # Trained model (created by train_model.py)
+├── app.py                   # Streamlit web app (user interface)
+├── config.py                # File paths and settings
+├── data_utils.py            # Loads and cleans the dataset
+├── predict.py               # Prediction logic and command-line prediction
+├── train_model.py           # Trains, evaluates, and saves the model
+├── requirements.txt         # Python libraries needed
+├── .gitignore               # Files Git should ignore
 └── README.md
 ```
 
-## Setup in VS Code
+---
 
-1. Open the `disease_prediction` folder in VS Code (File → Open Folder).
+## Dataset
+
+- **Source:** Kaggle, "Disease Prediction Based on Symptoms" (pasindueranga)
+- **Features:** 132 symptom columns, each a binary flag (1 = present, 0 = absent)
+- **Target:** `prognosis`, the disease name (41 diseases)
+- **Size:** about 4,920 training rows
+
+---
+
+## Method
+
+- **Model:** `RandomForestClassifier` with 200 trees and `class_weight="balanced"`,
+  so diseases with fewer records are not ignored
+- **Split:** 80/20 train/test, stratified by disease, `random_state=42`
+- **Input:** a 0/1 vector across all 132 symptoms
+- **Output:** the most likely disease, its probability, and the next most likely diseases
+
+### Results
+
+| Evaluation                | Accuracy  |
+| ------------------------- | --------- |
+| 20% split of Training.csv | 1.00      |
+| Testing.csv (held-out)    | **0.976** |
+
+The 20% split is inflated because the dataset contains many near-identical rows, so
+the Testing.csv score is the fair figure to report.
+
+---
+
+## Setup (Windows, VS Code)
+
+1. Open the `disease_prediction` folder in VS Code (**File → Open Folder**).
 2. Create and activate a virtual environment:
-   ```bash
+   ```powershell
    python -m venv .venv
-   # Windows
    .venv\Scripts\activate
-   # macOS / Linux
-   source .venv/bin/activate
    ```
 3. Install the libraries:
-   ```bash
-   pip install -r requirements.txt
+   ```powershell
+   python -m pip install -r requirements.txt
    ```
 
-## Usage
+---
 
-Train the model (this also shows the accuracy and a confusion matrix):
+## How to Run
 
-```bash
+**1. Train the model** (only needed once, or after changing the data):
+
+```powershell
 python train_model.py
 ```
 
-Predict a disease:
+This prints the accuracy and per-disease report, saves the model to `models/`,
+and shows a confusion matrix chart. Close the chart window to finish.
 
-```bash
+**2. Start the web app:**
+
+```powershell
+streamlit run app.py
+```
+
+Open the link shown in the terminal (usually http://localhost:8501).
+
+**3. Or predict from the command line:**
+
+```powershell
 python predict.py high_fever headache nausea
 python predict.py "skin rash, itching"
 ```
 
-Use the symptom names from the dataset (underscores instead of spaces, e.g. `high_fever`).
-Unknown names are reported and ignored.
+Use the dataset's symptom names, with underscores instead of spaces. Unknown names are
+reported and ignored.
 
-Or from Python:
+---
+
+## Deployment (Streamlit Community Cloud)
+
+1. Push the project to GitHub.
+2. Go to **share.streamlit.io** and click **Create app**.
+3. Select the repo, branch `main`, and main file `app.py`.
+4. Under **Advanced settings**, set Python to **3.13**. The saved model needs the same
+   Python and scikit-learn versions it was trained with.
+5. Click **Deploy**.
+
+After the first deployment, every `git push` updates the live app automatically.
+If it doesn't refresh, use **Manage app → Reboot app**.
+
+---
+
+## Using the Python Code in Your Own Project
 
 ```python
-from predict import predict_disease
+from predict import predict_with_details
 
-print(predict_disease(["high_fever", "headache", "nausea"]))
+result = predict_with_details(["high_fever", "headache", "nausea"])
+print(result["disease"], result["confidence"])
+print("Ignored:", result["ignored"])
+print("Other possibilities:", result["alternatives"])
+print("Related symptoms:", result["related"])
 ```
 
-To see every symptom the model knows about:
+---
 
-```python
-from data_utils import load_dataset, get_symptom_list
-print(get_symptom_list(load_dataset()))
-```
+## Future Work
 
-## Method
-
-- **Input:** a binary vector, 1 if the symptom is present, 0 if not.
-- **Model:** `RandomForestClassifier` with `class_weight="balanced"` to handle diseases with fewer samples.
-- **Split:** 80/20 train/test, stratified by disease.
-- **Evaluation:** `train_model.py` also scores the model on `Testing.csv`. The
-  80/20 split from `Training.csv` gives inflated accuracy (near 1.00) because the
-  dataset has many near-identical rows, so use the `Testing.csv` number for a fair result.
-
-## Future work
-
-- Streamlit web app for symptom input
 - Symptom severity weighting
-- Chatbot or voice input
-- NLP for extracting symptoms from free text
+- Voice input or a chatbot interface
+- NLP to extract symptoms from free text
+- Compare more models (Logistic Regression, Gradient Boosting)
 
-## Data source
+---
 
-Kaggle: "Disease Prediction Based on Symptoms" (pasindueranga). Based on the
-structure of the public project by Tanu Nanda Prabhu (github.com/Tanu-N-Prabhu/Python).
+## Acknowledgements
+
+- Dataset: Kaggle, "Disease Prediction Based on Symptoms" (pasindueranga)
+- Project structure inspired by the public notebook by Tanu Nanda Prabhu
+  (github.com/Tanu-N-Prabhu/Python)
+- Built with scikit-learn, pandas, and Streamlit
+
+This project is for educational purposes only.
