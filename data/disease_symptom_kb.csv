@@ -1,0 +1,1894 @@
+disease_id,disease,disease_count,symptom,symptom_code,rank,kept
+1,hypertensive disease,3363,pain chest,C0008031,1,True
+1,hypertensive disease,3363,shortness of breath,C0392680,2,True
+1,hypertensive disease,3363,dizziness,C0012833,3,True
+1,hypertensive disease,3363,asthenia,C0004093,4,True
+1,hypertensive disease,3363,fall,C0085639,5,True
+1,hypertensive disease,3363,syncope,C0039070,6,True
+1,hypertensive disease,3363,vertigo,C0042571,7,True
+1,hypertensive disease,3363,sweat,C0038990,8,True
+1,hypertensive disease,3363,sweating increased,C0700590,9,True
+1,hypertensive disease,3363,palpitation,C0030252,10,True
+1,hypertensive disease,3363,nausea,C0027497,11,True
+1,hypertensive disease,3363,angina pectoris,C0002962,12,True
+1,hypertensive disease,3363,pressure chest,C0438716,13,True
+2,diabetes,1421,polyuria,C0032617,1,True
+2,diabetes,1421,polydypsia,C0085602,2,True
+2,diabetes,1421,shortness of breath,C0392680,3,True
+2,diabetes,1421,pain chest,C0008031,4,True
+2,diabetes,1421,asthenia,C0004093,5,True
+2,diabetes,1421,nausea,C0027497,6,True
+2,diabetes,1421,orthopnea,C0085619,7,True
+2,diabetes,1421,rale,C0034642,8,True
+2,diabetes,1421,sweat,C0038990,9,True
+2,diabetes,1421,sweating increased,C0700590,10,True
+2,diabetes,1421,unresponsiveness,C0241526,11,True
+2,diabetes,1421,mental status changes,C0856054,12,True
+2,diabetes,1421,vertigo,C0042571,13,True
+2,diabetes,1421,vomiting,C0042963,14,True
+2,diabetes,1421,labored breathing,C0553668,15,True
+3,depression mental / depressive disorder,1337,feeling suicidal,C0424000,1,True
+3,depression mental / depressive disorder,1337,suicidal,C0438696,2,True
+3,depression mental / depressive disorder,1337,hallucinations auditory,C0233762,3,True
+3,depression mental / depressive disorder,1337,feeling hopeless,C0150041,4,True
+3,depression mental / depressive disorder,1337,weepiness,C0424109,5,True
+3,depression mental / depressive disorder,1337,sleeplessness,C0917801,6,True
+3,depression mental / depressive disorder,1337,motor retardation,C0424230,7,True
+3,depression mental / depressive disorder,1337,irritable mood,C0022107,8,True
+3,depression mental / depressive disorder,1337,blackout,C0312422,9,True
+3,depression mental / depressive disorder,1337,mood depressed,C0344315,10,True
+3,depression mental / depressive disorder,1337,hallucinations visual,C0233763,11,True
+3,depression mental / depressive disorder,1337,worry,C0233481,12,True
+3,depression mental / depressive disorder,1337,agitation,C0085631,13,True
+3,depression mental / depressive disorder,1337,tremor,C0040822,14,True
+3,depression mental / depressive disorder,1337,intoxication,C0728899,15,True
+3,depression mental / depressive disorder,1337,verbal auditory hallucinations,C0424068,16,True
+3,depression mental / depressive disorder,1337,energy increased,C0455769,17,True
+3,depression mental / depressive disorder,1337,difficulty,C1299586,18,True
+3,depression mental / depressive disorder,1337,nightmare,C0028084,19,True
+3,depression mental / depressive disorder,1337,unable to concentrate,C0235198,20,True
+3,depression mental / depressive disorder,1337,homelessness,C0237154,21,False
+4,coronary arteriosclerosis / coronary heart disease,1284,pain chest,C0008031,1,True
+4,coronary arteriosclerosis / coronary heart disease,1284,angina pectoris,C0002962,2,True
+4,coronary arteriosclerosis / coronary heart disease,1284,shortness of breath,C0392680,3,True
+4,coronary arteriosclerosis / coronary heart disease,1284,hypokinesia,C0086439,4,True
+4,coronary arteriosclerosis / coronary heart disease,1284,sweat,C0038990,5,True
+4,coronary arteriosclerosis / coronary heart disease,1284,sweating increased,C0700590,6,True
+4,coronary arteriosclerosis / coronary heart disease,1284,pressure chest,C0438716,7,True
+4,coronary arteriosclerosis / coronary heart disease,1284,dyspnea on exertion,C0231807,8,True
+4,coronary arteriosclerosis / coronary heart disease,1284,orthopnea,C0085619,9,True
+4,coronary arteriosclerosis / coronary heart disease,1284,chest tightness,C0232292,10,True
+5,pneumonia,1029,cough,C0010200,1,True
+5,pneumonia,1029,fever,C0015967,2,True
+5,pneumonia,1029,decreased translucency,C0029053,3,True
+5,pneumonia,1029,shortness of breath,C0392680,4,True
+5,pneumonia,1029,rale,C0034642,5,True
+5,pneumonia,1029,productive cough,C0239134,6,True
+5,pneumonia,1029,pleuritic pain,C0008033,7,True
+5,pneumonia,1029,yellow sputum,C0457096,8,True
+5,pneumonia,1029,breath sounds decreased,C0238844,9,True
+5,pneumonia,1029,chill,C0085593,10,True
+5,pneumonia,1029,rhonchus,C0035508,11,True
+5,pneumonia,1029,green sputum,C0457097,12,True
+5,pneumonia,1029,non-productive cough,C0850149,13,True
+5,pneumonia,1029,wheezing,C0043144,14,True
+5,pneumonia,1029,haemoptysis,C0019079,15,True
+5,pneumonia,1029,distress respiratory,C0476273,16,True
+5,pneumonia,1029,tachypnea,C0231835,17,True
+5,pneumonia,1029,malaise,C0231218,18,True
+5,pneumonia,1029,night sweat,C0028081,19,True
+6,failure heart congestive,963,shortness of breath,C0392680,1,True
+6,failure heart congestive,963,orthopnea,C0085619,2,True
+6,failure heart congestive,963,jugular venous distention,C0240100,3,True
+6,failure heart congestive,963,rale,C0034642,4,True
+6,failure heart congestive,963,dyspnea,C0013404,5,True
+6,failure heart congestive,963,cough,C0010200,6,True
+6,failure heart congestive,963,wheezing,C0043144,7,True
+7,accident cerebrovascular,885,dysarthria,C0013362,1,True
+7,accident cerebrovascular,885,asthenia,C0004093,2,True
+7,accident cerebrovascular,885,speech slurred,C0234518,3,True
+7,accident cerebrovascular,885,facial paresis,C0427055,4,True
+7,accident cerebrovascular,885,hemiplegia,C0018991,5,True
+7,accident cerebrovascular,885,unresponsiveness,C0241526,6,True
+7,accident cerebrovascular,885,seizure,C0036572,7,True
+7,accident cerebrovascular,885,numbness,C0028643,8,True
+8,asthma,835,wheezing,C0043144,1,True
+8,asthma,835,cough,C0010200,2,True
+8,asthma,835,shortness of breath,C0392680,3,True
+8,asthma,835,chest tightness,C0232292,4,True
+8,asthma,835,non-productive cough,C0850149,5,True
+8,asthma,835,pleuritic pain,C0008033,6,True
+8,asthma,835,productive cough,C0239134,7,True
+8,asthma,835,symptom aggravating factors,C0436331,8,True
+8,asthma,835,distress respiratory,C0476273,9,True
+9,myocardial infarction,759,pain chest,C0008031,1,True
+9,myocardial infarction,759,st segment elevation,C0520886,2,True
+9,myocardial infarction,759,sweat,C0038990,3,True
+9,myocardial infarction,759,sweating increased,C0700590,4,True
+9,myocardial infarction,759,shortness of breath,C0392680,5,True
+9,myocardial infarction,759,st segment depression,C0520887,6,True
+9,myocardial infarction,759,hypokinesia,C0086439,7,True
+9,myocardial infarction,759,angina pectoris,C0002962,8,True
+9,myocardial infarction,759,pressure chest,C0438716,9,True
+9,myocardial infarction,759,t wave inverted,C0520888,10,True
+9,myocardial infarction,759,orthopnea,C0085619,11,True
+9,myocardial infarction,759,rale,C0034642,12,True
+9,myocardial infarction,759,chest tightness,C0232292,13,True
+9,myocardial infarction,759,presence of q wave,C1305739,14,True
+9,myocardial infarction,759,palpitation,C0030252,15,True
+9,myocardial infarction,759,dyspnea,C0013404,16,True
+9,myocardial infarction,759,chest discomfort,C0235710,17,True
+9,myocardial infarction,759,bradycardia,C0428977,18,True
+9,myocardial infarction,759,syncope,C0039070,19,True
+10,hypercholesterolemia,685,pain,C0030193,1,True
+10,hypercholesterolemia,685,pain chest,C0008031,2,True
+10,hypercholesterolemia,685,sweat,C0038990,3,True
+10,hypercholesterolemia,685,sweating increased,C0700590,4,True
+10,hypercholesterolemia,685,nonsmoker,C0337672,5,False
+10,hypercholesterolemia,685,pressure chest,C0438716,6,True
+10,hypercholesterolemia,685,syncope,C0039070,7,True
+10,hypercholesterolemia,685,numbness,C0028643,8,True
+10,hypercholesterolemia,685,chest discomfort,C0235710,9,True
+10,hypercholesterolemia,685,shortness of breath,C0392680,10,True
+10,hypercholesterolemia,685,st segment depression,C0520887,11,True
+10,hypercholesterolemia,685,worry,C0233481,12,True
+10,hypercholesterolemia,685,t wave inverted,C0520888,13,True
+10,hypercholesterolemia,685,bradycardia,C0428977,14,True
+10,hypercholesterolemia,685,dyspnea,C0013404,15,True
+11,infection,630,fever,C0015967,1,True
+11,infection,630,erythema,C0041834,2,True
+11,infection,630,decreased translucency,C0029053,3,True
+11,infection,630,hepatosplenomegaly,C0019214,4,True
+11,infection,630,chill,C0085593,5,True
+11,infection,630,pruritus,C0033774,6,True
+11,infection,630,diarrhea,C0011991,7,True
+11,infection,630,abscess bacterial,C0549483,8,True
+11,infection,630,swelling,C0038999,9,True
+11,infection,630,pain,C0030193,10,True
+11,infection,630,apyrexial,C0277797,11,False
+11,infection,630,cough,C0010200,12,True
+12,infection urinary tract,597,fever,C0015967,1,True
+12,infection urinary tract,597,dysuria,C0013428,2,True
+12,infection urinary tract,597,hematuria,C0018965,3,True
+12,infection urinary tract,597,renal angle tenderness,C0235634,4,True
+12,infection urinary tract,597,lethargy,C0023380,5,True
+12,infection urinary tract,597,asthenia,C0004093,6,True
+12,infection urinary tract,597,hyponatremia,C0020625,7,True
+12,infection urinary tract,597,hemodynamically stable,C0578150,8,False
+12,infection urinary tract,597,distress respiratory,C0476273,9,True
+12,infection urinary tract,597,difficulty passing urine,C0241705,10,True
+12,infection urinary tract,597,mental status changes,C0856054,11,True
+12,infection urinary tract,597,consciousness clear,C0239110,12,False
+13,anemia,544,chill,C0085593,1,True
+13,anemia,544,guaiac positive,C0744492,2,False
+13,anemia,544,monoclonal,C0746619,3,False
+13,anemia,544,ecchymosis,C0013491,4,True
+13,anemia,544,tumor cell invasion,C1269955,5,True
+13,anemia,544,haemorrhage,C0019080,6,True
+13,anemia,544,pallor,C0030232,7,True
+13,anemia,544,asthenia,C0004093,8,True
+13,anemia,544,fatigue,C0015672,9,True
+13,anemia,544,heme positive,C0744740,10,False
+13,anemia,544,pain back,C0004604,11,True
+13,anemia,544,orthostasis,C0149746,12,True
+13,anemia,544,hyponatremia,C0020625,13,True
+13,anemia,544,dizziness,C0012833,14,True
+13,anemia,544,shortness of breath,C0392680,15,True
+13,anemia,544,pain,C0030193,16,True
+13,anemia,544,rhonchus,C0035508,17,True
+13,anemia,544,arthralgia,C0003862,18,True
+13,anemia,544,swelling,C0038999,19,True
+13,anemia,544,transaminitis,C1096646,20,True
+14,chronic obstructive airway disease,524,shortness of breath,C0392680,1,True
+14,chronic obstructive airway disease,524,wheezing,C0043144,2,True
+14,chronic obstructive airway disease,524,cough,C0010200,3,True
+14,chronic obstructive airway disease,524,dyspnea,C0013404,4,True
+14,chronic obstructive airway disease,524,distress respiratory,C0476273,5,True
+14,chronic obstructive airway disease,524,sputum purulent,C0241235,6,True
+14,chronic obstructive airway disease,524,hypoxemia,C0700292,7,True
+14,chronic obstructive airway disease,524,hypercapnia,C0020440,8,True
+14,chronic obstructive airway disease,524,patient non compliance,C0376405,9,False
+14,chronic obstructive airway disease,524,chest tightness,C0232292,10,True
+15,dementia,504,fever,C0015967,1,True
+15,dementia,504,fall,C0085639,2,True
+15,dementia,504,unresponsiveness,C0241526,3,True
+15,dementia,504,lethargy,C0023380,4,True
+15,dementia,504,agitation,C0085631,5,True
+15,dementia,504,ecchymosis,C0013491,6,True
+15,dementia,504,syncope,C0039070,7,True
+15,dementia,504,rale,C0034642,8,True
+15,dementia,504,unconscious state,C0041657,9,True
+15,dementia,504,cough,C0010200,10,True
+15,dementia,504,bedridden,C0425251,11,True
+15,dementia,504,pain,C0030193,12,True
+15,dementia,504,facial paresis,C0427055,13,True
+15,dementia,504,abdominal tenderness,C0232498,14,True
+15,dementia,504,rhonchus,C0035508,15,True
+15,dementia,504,unsteady gait,C1273573,16,True
+15,dementia,504,hallucinations auditory,C0233762,17,True
+16,insufficiency renal,445,shortness of breath,C0392680,1,True
+16,insufficiency renal,445,hyperkalemia,C0020461,2,True
+16,insufficiency renal,445,orthopnea,C0085619,3,True
+16,insufficiency renal,445,rale,C0034642,4,True
+16,insufficiency renal,445,urgency of micturition,C0085606,5,True
+16,insufficiency renal,445,ascites,C0003962,6,True
+16,insufficiency renal,445,guaiac positive,C0744492,7,False
+16,insufficiency renal,445,asthenia,C0004093,8,True
+16,insufficiency renal,445,apyrexial,C0277797,9,False
+16,insufficiency renal,445,mental status changes,C0856054,10,True
+16,insufficiency renal,445,dyspnea,C0013404,11,True
+16,insufficiency renal,445,difficulty,C1299586,12,True
+16,insufficiency renal,445,diarrhea,C0011991,13,True
+16,insufficiency renal,445,hypotension,C0020649,14,True
+16,insufficiency renal,445,breath sounds decreased,C0238844,15,True
+16,insufficiency renal,445,swelling,C0038999,16,True
+16,insufficiency renal,445,hypokinesia,C0086439,17,True
+17,confusion,408,seizure,C0036572,1,True
+17,confusion,408,enuresis,C0014394,2,True
+17,confusion,408,lethargy,C0023380,3,True
+17,confusion,408,speech slurred,C0234518,4,True
+17,confusion,408,fall,C0085639,5,True
+17,confusion,408,consciousness clear,C0239110,6,False
+17,confusion,408,mental status changes,C0856054,7,True
+17,confusion,408,asterixis,C0232766,8,True
+17,confusion,408,unconscious state,C0041657,9,True
+17,confusion,408,agitation,C0085631,10,True
+17,confusion,408,muscle twitch,C0231530,11,True
+17,confusion,408,asthenia,C0004093,12,True
+17,confusion,408,sleepy,C0234450,13,True
+17,confusion,408,dizziness,C0012833,14,True
+17,confusion,408,headache,C0018681,15,True
+17,confusion,408,dysarthria,C0013362,16,True
+17,confusion,408,lightheadedness,C0220870,17,True
+17,confusion,408,tremor,C0040822,18,True
+17,confusion,408,hyponatremia,C0020625,19,True
+17,confusion,408,unresponsiveness,C0241526,20,True
+18,degenerative polyarthritis,405,pain,C0030193,1,True
+18,degenerative polyarthritis,405,food intolerance,C0149696,2,True
+18,degenerative polyarthritis,405,numbness of hand,C0239832,3,True
+18,degenerative polyarthritis,405,general discomfort,C0858924,4,True
+18,degenerative polyarthritis,405,drowsiness,C0013144,5,True
+18,degenerative polyarthritis,405,asthenia,C0004093,6,True
+18,degenerative polyarthritis,405,nonsmoker,C0337672,7,False
+18,degenerative polyarthritis,405,non-productive cough,C0850149,8,True
+18,degenerative polyarthritis,405,polydypsia,C0085602,9,True
+18,degenerative polyarthritis,405,stiffness,C0427008,10,True
+18,degenerative polyarthritis,405,unsteady gait,C1273573,11,True
+19,hypothyroidism,398,shortness of breath,C0392680,1,True
+19,hypothyroidism,398,prostatism,C0242453,2,True
+19,hypothyroidism,398,drowsiness,C0013144,3,True
+19,hypothyroidism,398,sleepy,C0234450,4,True
+19,hypothyroidism,398,hyponatremia,C0020625,5,True
+19,hypothyroidism,398,fall,C0085639,6,True
+19,hypothyroidism,398,unsteady gait,C1273573,7,True
+19,hypothyroidism,398,polyuria,C0032617,8,True
+19,hypothyroidism,398,hypotension,C0020649,9,True
+19,hypothyroidism,398,difficulty,C1299586,10,True
+19,hypothyroidism,398,syncope,C0039070,11,True
+19,hypothyroidism,398,nightmare,C0028084,12,True
+19,hypothyroidism,398,speech slurred,C0234518,13,True
+19,hypothyroidism,398,weight gain,C0043094,14,True
+19,hypothyroidism,398,asthenia,C0004093,15,True
+19,hypothyroidism,398,fatigue,C0015672,16,True
+19,hypothyroidism,398,tired,C0557875,17,True
+19,hypothyroidism,398,agitation,C0085631,18,True
+19,hypothyroidism,398,mental status changes,C0856054,19,True
+19,hypothyroidism,398,motor retardation,C0424230,20,True
+19,hypothyroidism,398,vomiting,C0042963,21,True
+19,hypothyroidism,398,numbness,C0028643,22,True
+19,hypothyroidism,398,mass of body structure,C0577559,23,True
+20,anxiety state,390,worry,C0233481,1,True
+20,anxiety state,390,feeling suicidal,C0424000,2,True
+20,anxiety state,390,suicidal,C0438696,3,True
+20,anxiety state,390,sleeplessness,C0917801,4,True
+20,anxiety state,390,feeling hopeless,C0150041,5,True
+20,anxiety state,390,irritable mood,C0022107,6,True
+20,anxiety state,390,tremor,C0040822,7,True
+20,anxiety state,390,blackout,C0312422,8,True
+20,anxiety state,390,weepiness,C0424109,9,True
+20,anxiety state,390,has religious belief,C0557075,10,False
+20,anxiety state,390,nervousness,C0027769,11,True
+20,anxiety state,390,hallucinations visual,C0233763,12,True
+20,anxiety state,390,formication,C0016579,13,True
+20,anxiety state,390,difficulty,C1299586,14,True
+20,anxiety state,390,pain chest,C0008031,15,True
+20,anxiety state,390,patient non compliance,C0376405,16,False
+20,anxiety state,390,agitation,C0085631,17,True
+20,anxiety state,390,palpitation,C0030252,18,True
+20,anxiety state,390,hallucinations auditory,C0233762,19,True
+20,anxiety state,390,mood depressed,C0344315,20,True
+20,anxiety state,390,hot flush,C0600142,21,True
+20,anxiety state,390,pain,C0030193,22,True
+20,anxiety state,390,consciousness clear,C0239110,23,False
+20,anxiety state,390,nightmare,C0028084,24,True
+21,malignant neoplasms / primary malignant neoplasm,354,pain,C0030193,1,True
+21,malignant neoplasms / primary malignant neoplasm,354,mass of body structure,C0577559,2,True
+21,malignant neoplasms / primary malignant neoplasm,354,lesion,C0221198,3,True
+21,malignant neoplasms / primary malignant neoplasm,354,cushingoid facies,C0332601,4,True
+21,malignant neoplasms / primary malignant neoplasm,354,cushingoid habitus,C0878661,5,True
+21,malignant neoplasms / primary malignant neoplasm,354,emphysematous change,C0743482,6,True
+21,malignant neoplasms / primary malignant neoplasm,354,decreased body weight,C0043096,7,True
+21,malignant neoplasms / primary malignant neoplasm,354,ascites,C0003962,8,True
+21,malignant neoplasms / primary malignant neoplasm,354,hoarseness,C0019825,9,True
+21,malignant neoplasms / primary malignant neoplasm,354,thicken,C0205400,10,True
+21,malignant neoplasms / primary malignant neoplasm,354,hematuria,C0018965,11,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,fever,C0015967,1,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,night sweat,C0028081,2,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,spontaneous rupture of membranes,C0233308,3,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,cough,C0010200,4,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,decreased body weight,C0043096,5,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,chill,C0085593,6,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,diarrhea,C0011991,7,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,pleuritic pain,C0008033,8,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,patient non compliance,C0376405,9,False
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,tachypnea,C0231835,10,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,productive cough,C0239134,11,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,muscle hypotonia,C0026827,12,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,hypotonic,C0241938,13,True
+22,acquired immuno -deficiency syndrome / hiv / hiv infections,350,feeling suicidal,C0424000,14,True
+23,cellulitis,341,erythema,C0041834,1,True
+23,cellulitis,341,pain,C0030193,2,True
+23,cellulitis,341,swelling,C0038999,3,True
+23,cellulitis,341,redness,C0332575,4,True
+23,cellulitis,341,fever,C0015967,5,True
+23,cellulitis,341,abscess bacterial,C0549483,6,True
+23,cellulitis,341,patient non compliance,C0376405,7,False
+23,cellulitis,341,hypesthesia,C0020580,8,True
+23,cellulitis,341,hyperacusis,C0034880,9,True
+23,cellulitis,341,pruritus,C0033774,10,True
+23,cellulitis,341,pain chest,C0008031,11,True
+23,cellulitis,341,scratch marks,C1384489,12,True
+23,cellulitis,341,chill,C0085593,13,True
+23,cellulitis,341,sore to touch,C0234233,14,True
+24,gastroesophageal reflux disease,325,pain,C0030193,1,True
+24,gastroesophageal reflux disease,325,pain chest,C0008031,2,True
+24,gastroesophageal reflux disease,325,burning sensation,C0085624,3,True
+24,gastroesophageal reflux disease,325,hyponatremia,C0020625,4,True
+24,gastroesophageal reflux disease,325,satiety early,C0239233,5,True
+24,gastroesophageal reflux disease,325,throbbing sensation quality,C1444773,6,True
+24,gastroesophageal reflux disease,325,chest tightness,C0232292,7,True
+24,gastroesophageal reflux disease,325,sensory discomfort,C0234215,8,True
+24,gastroesophageal reflux disease,325,presence of q wave,C1305739,9,True
+24,gastroesophageal reflux disease,325,nausea,C0027497,10,True
+24,gastroesophageal reflux disease,325,general discomfort,C0858924,11,True
+24,gastroesophageal reflux disease,325,constipation,C0009806,12,True
+24,gastroesophageal reflux disease,325,palpitation,C0030252,13,True
+24,gastroesophageal reflux disease,325,pain abdominal,C0000737,14,True
+24,gastroesophageal reflux disease,325,heartburn,C0018834,15,True
+24,gastroesophageal reflux disease,325,sweat,C0038990,16,True
+24,gastroesophageal reflux disease,325,sweating increased,C0700590,17,True
+24,gastroesophageal reflux disease,325,asthenia,C0004093,18,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,fever,C0015967,1,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,distress respiratory,C0476273,2,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,hypotension,C0020649,3,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,tachypnea,C0231835,4,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,chill,C0085593,5,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,lethargy,C0023380,6,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,bradycardia,C0428977,7,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,breech presentation,C0006157,8,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,cyanosis,C0010520,9,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,spontaneous rupture of membranes,C0233308,10,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,haemorrhage,C0019080,11,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,unresponsiveness,C0241526,12,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,rale,C0034642,13,True
+25,septicemia / systemic infection / sepsis (invertebrate),311,apyrexial,C0277797,14,False
+26,deep vein thrombosis,310,swelling,C0038999,1,True
+26,deep vein thrombosis,310,pain,C0030193,2,True
+26,deep vein thrombosis,310,ecchymosis,C0013491,3,True
+26,deep vein thrombosis,310,shortness of breath,C0392680,4,True
+26,deep vein thrombosis,310,pain in lower limb,C0023222,5,True
+26,deep vein thrombosis,310,cardiomegaly,C0018800,6,True
+26,deep vein thrombosis,310,rale,C0034642,7,True
+26,deep vein thrombosis,310,erythema,C0041834,8,True
+26,deep vein thrombosis,310,hypotension,C0020649,9,True
+26,deep vein thrombosis,310,clonus,C0009024,10,True
+26,deep vein thrombosis,310,non-productive cough,C0850149,11,True
+26,deep vein thrombosis,310,redness,C0332575,12,True
+27,dehydration,297,fever,C0015967,1,True
+27,dehydration,297,diarrhea,C0011991,2,True
+27,dehydration,297,vomiting,C0042963,3,True
+27,dehydration,297,hypotension,C0020649,4,True
+27,dehydration,297,nausea,C0027497,5,True
+27,dehydration,297,lightheadedness,C0220870,6,True
+27,dehydration,297,unwell,C0857256,7,True
+27,dehydration,297,mental status changes,C0856054,8,True
+27,dehydration,297,anorexia,C0003123,9,True
+27,dehydration,297,asthenia,C0004093,10,True
+27,dehydration,297,sensory discomfort,C0234215,11,True
+27,dehydration,297,syncope,C0039070,12,True
+27,dehydration,297,lethargy,C0023380,13,True
+27,dehydration,297,dizziness,C0012833,14,True
+27,dehydration,297,blackout,C0312422,15,True
+27,dehydration,297,history of - blackout,C0424533,16,False
+28,neoplasm,297,mass of body structure,C0577559,1,True
+28,neoplasm,297,lesion,C0221198,2,True
+28,neoplasm,297,pain chest,C0008031,3,True
+28,neoplasm,297,hematuria,C0018965,4,True
+28,neoplasm,297,tumor cell invasion,C1269955,5,True
+28,neoplasm,297,pain,C0030193,6,True
+28,neoplasm,297,anosmia,C0003126,7,True
+28,neoplasm,297,thicken,C0205400,8,True
+28,neoplasm,297,metastatic lesion,C1513183,9,True
+28,neoplasm,297,food intolerance,C0149696,10,True
+28,neoplasm,297,decreased body weight,C0043096,11,True
+28,neoplasm,297,night sweat,C0028081,12,True
+28,neoplasm,297,hemianopsia homonymous,C0271202,13,True
+28,neoplasm,297,satiety early,C0239233,14,True
+28,neoplasm,297,pain abdominal,C0000737,15,True
+28,neoplasm,297,headache,C0018681,16,True
+29,embolism pulmonary,294,shortness of breath,C0392680,1,True
+29,embolism pulmonary,294,hypoxemia,C0700292,2,True
+29,embolism pulmonary,294,tachypnea,C0231835,3,True
+29,embolism pulmonary,294,hematocrit decreased,C0744727,4,True
+29,embolism pulmonary,294,pain chest,C0008031,5,True
+29,embolism pulmonary,294,dyspnea,C0013404,6,True
+29,embolism pulmonary,294,pleuritic pain,C0008033,7,True
+29,embolism pulmonary,294,neck stiffness,C0151315,8,True
+29,embolism pulmonary,294,yellow sputum,C0457096,9,True
+29,embolism pulmonary,294,productive cough,C0239134,10,True
+29,embolism pulmonary,294,cicatrisation,C0008767,11,True
+29,embolism pulmonary,294,unresponsiveness,C0241526,12,True
+29,embolism pulmonary,294,distress respiratory,C0476273,13,True
+29,embolism pulmonary,294,wheezing,C0043144,14,True
+29,embolism pulmonary,294,apyrexial,C0277797,15,False
+29,embolism pulmonary,294,non-productive cough,C0850149,16,True
+30,epilepsy,290,seizure,C0036572,1,True
+30,epilepsy,290,hypometabolism,C0347938,2,True
+30,epilepsy,290,aura,C0236018,3,True
+30,epilepsy,290,muscle twitch,C0231530,4,True
+30,epilepsy,290,drowsiness,C0013144,5,True
+30,epilepsy,290,tremor,C0040822,6,True
+30,epilepsy,290,unresponsiveness,C0241526,7,True
+30,epilepsy,290,hemiplegia,C0018991,8,True
+30,epilepsy,290,myoclonus,C0027066,9,True
+30,epilepsy,290,gurgle,C0232517,10,True
+30,epilepsy,290,sleepy,C0234450,11,True
+30,epilepsy,290,lethargy,C0023380,12,True
+30,epilepsy,290,wheelchair bound,C0558195,13,True
+31,cardiomyopathy,283,shortness of breath,C0392680,1,True
+31,cardiomyopathy,283,orthopnea,C0085619,2,True
+31,cardiomyopathy,283,hypokinesia,C0086439,3,True
+31,cardiomyopathy,283,jugular venous distention,C0240100,4,True
+31,cardiomyopathy,283,palpitation,C0030252,5,True
+31,cardiomyopathy,283,pain chest,C0008031,6,True
+31,cardiomyopathy,283,syncope,C0039070,7,True
+31,cardiomyopathy,283,yellow sputum,C0457096,8,True
+31,cardiomyopathy,283,rale,C0034642,9,True
+31,cardiomyopathy,283,dyspnea,C0013404,10,True
+31,cardiomyopathy,283,dyspnea on exertion,C0231807,11,True
+31,cardiomyopathy,283,left atrial hypertrophy,C0238705,12,True
+31,cardiomyopathy,283,fatigue,C0015672,13,True
+31,cardiomyopathy,283,weight gain,C0043094,14,True
+31,cardiomyopathy,283,patient non compliance,C0376405,15,False
+32,chronic kidney failure,280,vomiting,C0042963,1,True
+32,chronic kidney failure,280,orthopnea,C0085619,2,True
+32,chronic kidney failure,280,hyperkalemia,C0020461,3,True
+32,chronic kidney failure,280,oliguria,C0028961,4,True
+32,chronic kidney failure,280,jugular venous distention,C0240100,5,True
+32,chronic kidney failure,280,nausea,C0027497,6,True
+32,chronic kidney failure,280,shortness of breath,C0392680,7,True
+32,chronic kidney failure,280,mental status changes,C0856054,8,True
+32,chronic kidney failure,280,diarrhea,C0011991,9,True
+32,chronic kidney failure,280,asthenia,C0004093,10,True
+32,chronic kidney failure,280,chest tightness,C0232292,11,True
+32,chronic kidney failure,280,malaise,C0231218,12,True
+32,chronic kidney failure,280,chill,C0085593,13,True
+32,chronic kidney failure,280,rale,C0034642,14,True
+32,chronic kidney failure,280,fever,C0015967,15,True
+32,chronic kidney failure,280,pleuritic pain,C0008033,16,True
+32,chronic kidney failure,280,apyrexial,C0277797,17,False
+32,chronic kidney failure,280,guaiac positive,C0744492,18,False
+32,chronic kidney failure,280,swelling,C0038999,19,True
+32,chronic kidney failure,280,catatonia,C0007398,20,True
+32,chronic kidney failure,280,unresponsiveness,C0241526,21,True
+32,chronic kidney failure,280,yellow sputum,C0457096,22,True
+33,carcinoma,269,mass of body structure,C0577559,1,True
+33,carcinoma,269,pain,C0030193,2,True
+33,carcinoma,269,lesion,C0221198,3,True
+33,carcinoma,269,tumor cell invasion,C1269955,4,True
+33,carcinoma,269,thicken,C0205400,5,True
+33,carcinoma,269,decreased body weight,C0043096,6,True
+33,carcinoma,269,hoarseness,C0019825,7,True
+33,carcinoma,269,general discomfort,C0858924,8,True
+33,carcinoma,269,metastatic lesion,C1513183,9,True
+33,carcinoma,269,non-productive cough,C0850149,10,True
+33,carcinoma,269,constipation,C0009806,11,True
+33,carcinoma,269,unhappy,C0847488,12,True
+33,carcinoma,269,paresthesia,C0030554,13,True
+33,carcinoma,269,gravida 0,C0232995,14,False
+33,carcinoma,269,diarrhea,C0011991,15,True
+33,carcinoma,269,sore to touch,C0234233,16,True
+33,carcinoma,269,heartburn,C0018834,17,True
+33,carcinoma,269,nausea,C0027497,18,True
+33,carcinoma,269,lung nodule,C0034079,19,True
+34,hepatitis c,269,ascites,C0003962,1,True
+34,hepatitis c,269,distended abdomen,C0000731,2,True
+34,hepatitis c,269,feeling suicidal,C0424000,3,True
+34,hepatitis c,269,cough,C0010200,4,True
+34,hepatitis c,269,ache,C0234238,5,True
+34,hepatitis c,269,macerated skin,C0558143,6,True
+34,hepatitis c,269,heavy feeling,C0581912,7,True
+34,hepatitis c,269,hallucinations auditory,C0233762,8,True
+34,hepatitis c,269,chill,C0085593,9,True
+34,hepatitis c,269,asterixis,C0232766,10,True
+34,hepatitis c,269,patient non compliance,C0376405,11,False
+35,peripheral vascular disease,268,shortness of breath,C0392680,1,True
+35,peripheral vascular disease,268,rest pain,C0234253,2,True
+35,peripheral vascular disease,268,angina pectoris,C0002962,3,True
+35,peripheral vascular disease,268,unresponsiveness,C0241526,4,True
+35,peripheral vascular disease,268,hyperkalemia,C0020461,5,True
+35,peripheral vascular disease,268,sinus rhythm,C0232201,6,False
+35,peripheral vascular disease,268,labored breathing,C0553668,7,True
+35,peripheral vascular disease,268,dyspnea,C0013404,8,True
+35,peripheral vascular disease,268,sore to touch,C0234233,9,True
+35,peripheral vascular disease,268,anorexia,C0003123,10,True
+35,peripheral vascular disease,268,sleepy,C0234450,11,True
+36,psychotic disorder,267,suicidal,C0438696,1,True
+36,psychotic disorder,267,hallucinations auditory,C0233762,2,True
+36,psychotic disorder,267,feeling suicidal,C0424000,3,True
+36,psychotic disorder,267,hallucinations visual,C0233763,4,True
+36,psychotic disorder,267,motor retardation,C0424230,5,True
+36,psychotic disorder,267,blackout,C0312422,6,True
+36,psychotic disorder,267,verbal auditory hallucinations,C0424068,7,True
+36,psychotic disorder,267,feeling hopeless,C0150041,8,True
+36,psychotic disorder,267,irritable mood,C0022107,9,True
+36,psychotic disorder,267,agitation,C0085631,10,True
+36,psychotic disorder,267,tremor,C0040822,11,True
+36,psychotic disorder,267,catatonia,C0007398,12,True
+36,psychotic disorder,267,weepiness,C0424109,13,True
+36,psychotic disorder,267,homelessness,C0237154,14,False
+36,psychotic disorder,267,sleeplessness,C0917801,15,True
+36,psychotic disorder,267,withdraw,C0424092,16,True
+36,psychotic disorder,267,energy increased,C0455769,17,True
+36,psychotic disorder,267,intoxication,C0728899,18,True
+36,psychotic disorder,267,worry,C0233481,19,True
+36,psychotic disorder,267,behavior hyperactive,C0424295,20,True
+36,psychotic disorder,267,patient non compliance,C0376405,21,False
+36,psychotic disorder,267,mood depressed,C0344315,22,True
+36,psychotic disorder,267,terrify,C0558261,23,True
+36,psychotic disorder,267,nightmare,C0028084,24,True
+36,psychotic disorder,267,consciousness clear,C0239110,25,False
+37,hyperlipidemia,247,pain chest,C0008031,1,True
+37,hyperlipidemia,247,angina pectoris,C0002962,2,True
+37,hyperlipidemia,247,palpitation,C0030252,3,True
+37,hyperlipidemia,247,presence of q wave,C1305739,4,True
+37,hyperlipidemia,247,photopsia,C0085635,5,True
+37,hyperlipidemia,247,sweat,C0038990,6,True
+37,hyperlipidemia,247,sweating increased,C0700590,7,True
+37,hyperlipidemia,247,chest discomfort,C0235710,8,True
+37,hyperlipidemia,247,shortness of breath,C0392680,9,True
+37,hyperlipidemia,247,giddy mood,C0392701,10,True
+37,hyperlipidemia,247,hypokinesia,C0086439,11,True
+37,hyperlipidemia,247,hemiplegia,C0018991,12,True
+37,hyperlipidemia,247,dizziness,C0012833,13,True
+38,bipolar disorder,241,feeling suicidal,C0424000,1,True
+38,bipolar disorder,241,energy increased,C0455769,2,True
+38,bipolar disorder,241,suicidal,C0438696,3,True
+38,bipolar disorder,241,irritable mood,C0022107,4,True
+38,bipolar disorder,241,agitation,C0085631,5,True
+38,bipolar disorder,241,has religious belief,C0557075,6,False
+38,bipolar disorder,241,disturbed family,C0578859,7,True
+38,bipolar disorder,241,hallucinations auditory,C0233762,8,True
+38,bipolar disorder,241,verbal auditory hallucinations,C0424068,9,True
+38,bipolar disorder,241,weepiness,C0424109,10,True
+38,bipolar disorder,241,behavior hyperactive,C0424295,11,True
+38,bipolar disorder,241,catatonia,C0007398,12,True
+38,bipolar disorder,241,feeling hopeless,C0150041,13,True
+38,bipolar disorder,241,worry,C0233481,14,True
+38,bipolar disorder,241,sleeplessness,C0917801,15,True
+38,bipolar disorder,241,hypersomnia,C0917799,16,True
+38,bipolar disorder,241,difficulty,C1299586,17,True
+38,bipolar disorder,241,hallucinations visual,C0233763,18,True
+38,bipolar disorder,241,hyperhidrosis disorder,C0020458,19,True
+38,bipolar disorder,241,mydriasis,C0026961,20,True
+38,bipolar disorder,241,extrapyramidal sign,C0234133,21,True
+38,bipolar disorder,241,loose associations,C0240233,22,True
+38,bipolar disorder,241,intoxication,C0728899,23,True
+38,bipolar disorder,241,motor retardation,C0424230,24,True
+38,bipolar disorder,241,homelessness,C0237154,25,False
+38,bipolar disorder,241,blackout,C0312422,26,True
+38,bipolar disorder,241,tremor,C0040822,27,True
+38,bipolar disorder,241,exhaustion,C0392674,28,True
+39,obesity,228,pain,C0030193,1,True
+39,obesity,228,catatonia,C0007398,2,True
+39,obesity,228,snore,C0037384,3,True
+39,obesity,228,pain chest,C0008031,4,True
+39,obesity,228,r wave feature,C0429091,5,True
+39,obesity,228,has religious belief,C0557075,6,False
+39,obesity,228,shortness of breath,C0392680,7,True
+39,obesity,228,fatigue,C0015672,8,True
+39,obesity,228,tired,C0557875,9,True
+39,obesity,228,overweight,C0497406,10,True
+39,obesity,228,systolic murmur,C0232257,11,True
+39,obesity,228,mood depressed,C0344315,12,True
+39,obesity,228,ecchymosis,C0013491,13,True
+40,ischemia,226,drowsiness,C0013144,1,True
+40,ischemia,226,sleepy,C0234450,2,True
+40,ischemia,226,pain chest,C0008031,3,True
+40,ischemia,226,angina pectoris,C0002962,4,True
+40,ischemia,226,pressure chest,C0438716,5,True
+40,ischemia,226,chest discomfort,C0235710,6,True
+40,ischemia,226,shortness of breath,C0392680,7,True
+40,ischemia,226,dyspnea,C0013404,8,True
+40,ischemia,226,sinus rhythm,C0232201,9,False
+40,ischemia,226,bradycardia,C0428977,10,True
+40,ischemia,226,sweat,C0038990,11,True
+40,ischemia,226,sweating increased,C0700590,12,True
+40,ischemia,226,rale,C0034642,13,True
+40,ischemia,226,asymptomatic,C0231221,14,False
+40,ischemia,226,anorexia,C0003123,15,True
+41,cirrhosis,218,ascites,C0003962,1,True
+41,cirrhosis,218,fall,C0085639,2,True
+41,cirrhosis,218,splenomegaly,C0038002,3,True
+41,cirrhosis,218,pruritus,C0033774,4,True
+41,cirrhosis,218,pain abdominal,C0000737,5,True
+41,cirrhosis,218,tumor cell invasion,C1269955,6,True
+41,cirrhosis,218,distended abdomen,C0000731,7,True
+41,cirrhosis,218,lesion,C0221198,8,True
+41,cirrhosis,218,hemodynamically stable,C0578150,9,False
+41,cirrhosis,218,guaiac positive,C0744492,10,False
+41,cirrhosis,218,sore to touch,C0234233,11,True
+41,cirrhosis,218,bleeding of vagina,C0151706,12,True
+42,exanthema,208,fever,C0015967,1,True
+42,exanthema,208,pruritus,C0033774,2,True
+42,exanthema,208,macule,C0332573,3,True
+42,exanthema,208,lesion,C0221198,4,True
+42,exanthema,208,redness,C0332575,5,True
+42,exanthema,208,headache,C0018681,6,True
+42,exanthema,208,apyrexial,C0277797,7,False
+42,exanthema,208,arthralgia,C0003862,8,True
+42,exanthema,208,swelling,C0038999,9,True
+42,exanthema,208,erythema,C0041834,10,True
+42,exanthema,208,photophobia,C0085636,11,True
+42,exanthema,208,chill,C0085593,12,True
+42,exanthema,208,scratch marks,C1384489,13,True
+42,exanthema,208,pain,C0030193,14,True
+42,exanthema,208,painful swallowing,C0221150,15,True
+43,benign prostatic hypertrophy,192,mental status changes,C0856054,1,True
+43,benign prostatic hypertrophy,192,cachexia,C0006625,2,True
+43,benign prostatic hypertrophy,192,blackout,C0312422,3,True
+43,benign prostatic hypertrophy,192,orthostasis,C0149746,4,True
+43,benign prostatic hypertrophy,192,orthopnea,C0085619,5,True
+43,benign prostatic hypertrophy,192,night sweat,C0028081,6,True
+43,benign prostatic hypertrophy,192,distress respiratory,C0476273,7,True
+43,benign prostatic hypertrophy,192,anorexia,C0003123,8,True
+43,benign prostatic hypertrophy,192,dysarthria,C0013362,9,True
+44,kidney failure acute,186,hyperkalemia,C0020461,1,True
+44,kidney failure acute,186,hypotension,C0020649,2,True
+44,kidney failure acute,186,hypocalcemia result,C0020598,3,True
+44,kidney failure acute,186,oliguria,C0028961,4,True
+44,kidney failure acute,186,hemodynamically stable,C0578150,5,False
+44,kidney failure acute,186,asthenia,C0004093,6,True
+44,kidney failure acute,186,"hypothermia, natural",C0020672,7,True
+44,kidney failure acute,186,diarrhea,C0011991,8,True
+44,kidney failure acute,186,haemorrhage,C0019080,9,True
+44,kidney failure acute,186,unresponsiveness,C0241526,10,True
+45,mitral valve insufficiency,186,shortness of breath,C0392680,1,True
+45,mitral valve insufficiency,186,dyspnea on exertion,C0231807,2,True
+45,mitral valve insufficiency,186,asymptomatic,C0231221,3,False
+45,mitral valve insufficiency,186,hypokinesia,C0086439,4,True
+45,mitral valve insufficiency,186,dyspnea,C0013404,5,True
+45,mitral valve insufficiency,186,syncope,C0039070,6,True
+45,mitral valve insufficiency,186,thicken,C0205400,7,True
+45,mitral valve insufficiency,186,left atrial hypertrophy,C0238705,8,True
+45,mitral valve insufficiency,186,palpitation,C0030252,9,True
+45,mitral valve insufficiency,186,fatigue,C0015672,10,True
+45,mitral valve insufficiency,186,vomiting,C0042963,11,True
+45,mitral valve insufficiency,186,pain,C0030193,12,True
+45,mitral valve insufficiency,186,cardiomegaly,C0018800,13,True
+45,mitral valve insufficiency,186,chest discomfort,C0235710,14,True
+46,arthritis,179,pain,C0030193,1,True
+46,arthritis,179,hemodynamically stable,C0578150,2,False
+46,arthritis,179,sleeplessness,C0917801,3,True
+46,arthritis,179,asthenia,C0004093,4,True
+46,arthritis,179,syncope,C0039070,5,True
+46,arthritis,179,swelling,C0038999,6,True
+46,arthritis,179,atypia,C0741302,7,True
+46,arthritis,179,general unsteadiness,C0427108,8,True
+46,arthritis,179,shortness of breath,C0392680,9,True
+46,arthritis,179,distended abdomen,C0000731,10,True
+47,bronchitis,172,cough,C0010200,1,True
+47,bronchitis,172,wheezing,C0043144,2,True
+47,bronchitis,172,shortness of breath,C0392680,3,True
+47,bronchitis,172,chest tightness,C0232292,4,True
+47,bronchitis,172,fever,C0015967,5,True
+47,bronchitis,172,throat sore,C0242429,6,True
+47,bronchitis,172,productive cough,C0239134,7,True
+47,bronchitis,172,hepatosplenomegaly,C0019214,8,True
+47,bronchitis,172,night sweat,C0028081,9,True
+47,bronchitis,172,haemoptysis,C0019079,10,True
+47,bronchitis,172,labored breathing,C0553668,11,True
+47,bronchitis,172,snuffle,C1260880,12,True
+47,bronchitis,172,hacking cough,C0239133,13,True
+47,bronchitis,172,dyspnea,C0013404,14,True
+47,bronchitis,172,chill,C0085593,15,True
+47,bronchitis,172,stridor,C0038450,16,True
+47,bronchitis,172,decreased body weight,C0043096,17,True
+48,hemiparesis,171,dysarthria,C0013362,1,True
+48,hemiparesis,171,paresis,C0030552,2,True
+48,hemiparesis,171,asthenia,C0004093,3,True
+48,hemiparesis,171,aphagia,C0221470,4,True
+48,hemiparesis,171,seizure,C0036572,5,True
+48,hemiparesis,171,speech slurred,C0234518,6,True
+48,hemiparesis,171,focal seizures,C0751495,7,True
+48,hemiparesis,171,hemiplegia,C0018991,8,True
+48,hemiparesis,171,abnormal sensation,C0423571,9,True
+48,hemiparesis,171,unresponsiveness,C0241526,10,True
+48,hemiparesis,171,stupor,C0085628,11,True
+48,hemiparesis,171,drowsiness,C0013144,12,True
+48,hemiparesis,171,sleepy,C0234450,13,True
+48,hemiparesis,171,fremitus,C0231890,14,True
+48,hemiparesis,171,stahli's line,C0271276,15,True
+48,hemiparesis,171,stinging sensation,C0677500,16,True
+48,hemiparesis,171,paralyse,C0522224,17,True
+48,hemiparesis,171,clonus,C0009024,18,True
+48,hemiparesis,171,facial paresis,C0427055,19,True
+49,osteoporosis,169,prostatism,C0242453,1,True
+49,osteoporosis,169,fall,C0085639,2,True
+49,osteoporosis,169,hirsutism,C0019572,3,True
+49,osteoporosis,169,sniffle,C0558361,4,True
+49,osteoporosis,169,distended abdomen,C0000731,5,True
+49,osteoporosis,169,vertigo,C0042571,6,True
+49,osteoporosis,169,numbness of hand,C0239832,7,True
+49,osteoporosis,169,bradykinesia,C0233565,8,True
+49,osteoporosis,169,pain,C0030193,9,True
+49,osteoporosis,169,syncope,C0039070,10,True
+49,osteoporosis,169,out of breath,C0848168,11,True
+49,osteoporosis,169,apyrexial,C0277797,12,False
+49,osteoporosis,169,urge incontinence,C0150045,13,True
+49,osteoporosis,169,lightheadedness,C0220870,14,True
+50,transient ischemic attack,168,speech slurred,C0234518,1,True
+50,transient ischemic attack,168,dysarthria,C0013362,2,True
+50,transient ischemic attack,168,facial paresis,C0427055,3,True
+50,transient ischemic attack,168,asthenia,C0004093,4,True
+50,transient ischemic attack,168,neck stiffness,C0151315,5,True
+50,transient ischemic attack,168,vertigo,C0042571,6,True
+50,transient ischemic attack,168,numbness,C0028643,7,True
+50,transient ischemic attack,168,lightheadedness,C0220870,8,True
+50,transient ischemic attack,168,extrapyramidal sign,C0234133,9,True
+50,transient ischemic attack,168,stahli's line,C0271276,10,True
+50,transient ischemic attack,168,vision blurred,C0344232,11,True
+50,transient ischemic attack,168,headache,C0018681,12,True
+50,transient ischemic attack,168,room spinning,C0848277,13,True
+50,transient ischemic attack,168,syncope,C0039070,14,True
+50,transient ischemic attack,168,difficulty,C1299586,15,True
+50,transient ischemic attack,168,rambling speech,C0423982,16,True
+50,transient ischemic attack,168,clumsiness,C0233844,17,True
+51,adenocarcinoma,166,mass of body structure,C0577559,1,True
+51,adenocarcinoma,166,lesion,C0221198,2,True
+51,adenocarcinoma,166,decreased body weight,C0043096,3,True
+51,adenocarcinoma,166,constipation,C0009806,4,True
+51,adenocarcinoma,166,fremitus,C0231890,5,True
+51,adenocarcinoma,166,decreased stool caliber,C0278014,6,True
+51,adenocarcinoma,166,satiety early,C0239233,7,True
+51,adenocarcinoma,166,hematochezia,C0018932,8,True
+51,adenocarcinoma,166,egophony,C0231872,9,True
+51,adenocarcinoma,166,pain,C0030193,10,True
+51,adenocarcinoma,166,cicatrisation,C0008767,11,True
+51,adenocarcinoma,166,scar tissue,C0241158,12,True
+51,adenocarcinoma,166,pain abdominal,C0000737,13,True
+52,paranoia,165,hallucinations auditory,C0233762,1,True
+52,paranoia,165,hallucinations visual,C0233763,2,True
+52,paranoia,165,agitation,C0085631,3,True
+52,paranoia,165,irritable mood,C0022107,4,True
+52,paranoia,165,verbal auditory hallucinations,C0424068,5,True
+52,paranoia,165,feeling suicidal,C0424000,6,True
+52,paranoia,165,suicidal,C0438696,7,True
+52,paranoia,165,terrify,C0558261,8,True
+52,paranoia,165,neologism,C0233647,9,True
+52,paranoia,165,homelessness,C0237154,10,False
+52,paranoia,165,energy increased,C0455769,11,True
+52,paranoia,165,mood depressed,C0344315,12,True
+52,paranoia,165,decompensation,C0231187,13,True
+52,paranoia,165,cicatrisation,C0008767,14,True
+52,paranoia,165,scar tissue,C0241158,15,True
+52,paranoia,165,blackout,C0312422,16,True
+52,paranoia,165,loose associations,C0240233,17,True
+53,pancreatitis,165,vomiting,C0042963,1,True
+53,pancreatitis,165,pain abdominal,C0000737,2,True
+53,pancreatitis,165,nausea,C0027497,3,True
+53,pancreatitis,165,pain,C0030193,4,True
+53,pancreatitis,165,diarrhea,C0011991,5,True
+53,pancreatitis,165,stool color yellow,C0241252,6,True
+53,pancreatitis,165,rigor - temperature-associated observation,C0424790,7,True
+53,pancreatitis,165,apyrexial,C0277797,8,False
+53,pancreatitis,165,sore to touch,C0234233,9,True
+54,incontinence,165,paraparesis,C0221166,1,True
+54,incontinence,165,seizure,C0036572,2,True
+54,incontinence,165,asthenia,C0004093,3,True
+54,incontinence,165,urge incontinence,C0150045,4,True
+54,incontinence,165,unconscious state,C0041657,5,True
+54,incontinence,165,aura,C0236018,6,True
+54,incontinence,165,moody,C0554980,7,True
+54,incontinence,165,fear of falling,C0877040,8,True
+54,incontinence,165,tremor,C0040822,9,True
+54,incontinence,165,spasm,C0037763,10,True
+54,incontinence,165,unhappy,C0847488,11,True
+54,incontinence,165,syncope,C0039070,12,True
+54,incontinence,165,fall,C0085639,13,True
+54,incontinence,165,stiffness,C0427008,14,True
+54,incontinence,165,unresponsiveness,C0241526,15,True
+55,paroxysmal dyspnea,165,orthopnea,C0085619,1,True
+55,paroxysmal dyspnea,165,shortness of breath,C0392680,2,True
+55,paroxysmal dyspnea,165,dyspnea on exertion,C0231807,3,True
+55,paroxysmal dyspnea,165,jugular venous distention,C0240100,4,True
+55,paroxysmal dyspnea,165,rale,C0034642,5,True
+55,paroxysmal dyspnea,165,pain chest,C0008031,6,True
+55,paroxysmal dyspnea,165,palpitation,C0030252,7,True
+55,paroxysmal dyspnea,165,sweat,C0038990,8,True
+55,paroxysmal dyspnea,165,sweating increased,C0700590,9,True
+55,paroxysmal dyspnea,165,weight gain,C0043094,10,True
+55,paroxysmal dyspnea,165,cough,C0010200,11,True
+55,paroxysmal dyspnea,165,dyspnea,C0013404,12,True
+56,hernia,164,pain abdominal,C0000737,1,True
+56,hernia,164,pain,C0030193,2,True
+56,hernia,164,hyperventilation,C0020578,3,True
+56,hernia,164,excruciating pain,C0278141,4,True
+56,hernia,164,gag,C0016927,5,True
+56,hernia,164,nausea,C0027497,6,True
+56,hernia,164,posturing,C0872410,7,True
+56,hernia,164,hemiplegia,C0018991,8,True
+56,hernia,164,sore to touch,C0234233,9,True
+56,hernia,164,haemorrhage,C0019080,10,True
+56,hernia,164,apyrexial,C0277797,11,False
+56,hernia,164,food intolerance,C0149696,12,True
+56,hernia,164,pulse absent,C0277899,13,True
+56,hernia,164,asthenia,C0004093,14,True
+56,hernia,164,mass of body structure,C0577559,15,True
+56,hernia,164,thicken,C0205400,16,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,hematuria,C0018965,1,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,dysesthesia,C0392699,2,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,asthenia,C0004093,3,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,polymyalgia,C0521516,4,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,passed stones,C0848621,5,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,pleuritic pain,C0008033,6,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,guaiac positive,C0744492,7,False
+57,malignant neoplasm of prostate / carcinoma prostate,163,rale,C0034642,8,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,breath sounds decreased,C0238844,9,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,urge incontinence,C0150045,10,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,dysuria,C0013428,11,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,diarrhea,C0011991,12,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,vertigo,C0042571,13,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,qt interval prolonged,C0151878,14,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,ataxia,C0004134,15,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,paresis,C0030552,16,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,hemianopsia homonymous,C0271202,17,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,tumor cell invasion,C1269955,18,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,hemodynamically stable,C0578150,19,False
+57,malignant neoplasm of prostate / carcinoma prostate,163,mass of body structure,C0577559,20,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,rhonchus,C0035508,21,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,orthostasis,C0149746,22,True
+57,malignant neoplasm of prostate / carcinoma prostate,163,decreased body weight,C0043096,23,True
+58,edema pulmonary,161,urgency of micturition,C0085606,1,True
+58,edema pulmonary,161,shortness of breath,C0392680,2,True
+58,edema pulmonary,161,rale,C0034642,3,True
+58,edema pulmonary,161,tachypnea,C0231835,4,True
+58,edema pulmonary,161,orthopnea,C0085619,5,True
+58,edema pulmonary,161,heberden's node,C0018862,6,True
+58,edema pulmonary,161,jugular venous distention,C0240100,7,True
+58,edema pulmonary,161,dyspnea,C0013404,8,True
+58,edema pulmonary,161,sweat,C0038990,9,True
+58,edema pulmonary,161,sweating increased,C0700590,10,True
+58,edema pulmonary,161,patient non compliance,C0376405,11,False
+58,edema pulmonary,161,chest discomfort,C0235710,12,True
+58,edema pulmonary,161,hyperkalemia,C0020461,13,True
+58,edema pulmonary,161,sinus rhythm,C0232201,14,False
+58,edema pulmonary,161,pain chest,C0008031,15,True
+58,edema pulmonary,161,hypotension,C0020649,16,True
+58,edema pulmonary,161,wheezing,C0043144,17,True
+59,lymphatic diseases,160,pain,C0030193,1,True
+59,lymphatic diseases,160,mass of body structure,C0577559,2,True
+59,lymphatic diseases,160,night sweat,C0028081,3,True
+59,lymphatic diseases,160,splenomegaly,C0038002,4,True
+59,lymphatic diseases,160,lesion,C0221198,5,True
+59,lymphatic diseases,160,chill,C0085593,6,True
+59,lymphatic diseases,160,decreased body weight,C0043096,7,True
+59,lymphatic diseases,160,swelling,C0038999,8,True
+59,lymphatic diseases,160,fever,C0015967,9,True
+59,lymphatic diseases,160,hyperacusis,C0034880,10,True
+59,lymphatic diseases,160,fremitus,C0231890,11,True
+59,lymphatic diseases,160,non-productive cough,C0850149,12,True
+59,lymphatic diseases,160,egophony,C0231872,13,True
+59,lymphatic diseases,160,redness,C0332575,14,True
+59,lymphatic diseases,160,hepatomegaly,C0019209,15,True
+59,lymphatic diseases,160,fatigue,C0015672,16,True
+60,stenosis aortic valve,158,dyspnea on exertion,C0231807,1,True
+60,stenosis aortic valve,158,syncope,C0039070,2,True
+60,stenosis aortic valve,158,chest discomfort,C0235710,3,True
+60,stenosis aortic valve,158,systolic murmur,C0232257,4,True
+60,stenosis aortic valve,158,sciatica,C0036396,5,True
+60,stenosis aortic valve,158,angina pectoris,C0002962,6,True
+60,stenosis aortic valve,158,pain chest,C0008031,7,True
+60,stenosis aortic valve,158,frothy sputum,C0577979,8,True
+60,stenosis aortic valve,158,bradycardia,C0428977,9,True
+60,stenosis aortic valve,158,shortness of breath,C0392680,10,True
+60,stenosis aortic valve,158,pain,C0030193,11,True
+61,malignant neoplasm of breast / carcinoma breast,152,mass in breast,C0024103,1,True
+61,malignant neoplasm of breast / carcinoma breast,152,mass of body structure,C0577559,2,True
+61,malignant neoplasm of breast / carcinoma breast,152,paresthesia,C0030554,3,True
+61,malignant neoplasm of breast / carcinoma breast,152,retropulsion,C0277845,4,True
+61,malignant neoplasm of breast / carcinoma breast,152,erythema,C0041834,5,True
+61,malignant neoplasm of breast / carcinoma breast,152,difficulty,C1299586,6,True
+61,malignant neoplasm of breast / carcinoma breast,152,lesion,C0221198,7,True
+61,malignant neoplasm of breast / carcinoma breast,152,estrogen use,C0239301,8,False
+61,malignant neoplasm of breast / carcinoma breast,152,burning sensation,C0085624,9,True
+61,malignant neoplasm of breast / carcinoma breast,152,dyspnea,C0013404,10,True
+61,malignant neoplasm of breast / carcinoma breast,152,swelling,C0038999,11,True
+61,malignant neoplasm of breast / carcinoma breast,152,formication,C0016579,12,True
+62,schizophrenia,147,hallucinations auditory,C0233762,1,True
+62,schizophrenia,147,hypersomnolence,C0751229,2,True
+62,schizophrenia,147,irritable mood,C0022107,3,True
+62,schizophrenia,147,verbal auditory hallucinations,C0424068,4,True
+62,schizophrenia,147,patient non compliance,C0376405,5,False
+62,schizophrenia,147,agitation,C0085631,6,True
+62,schizophrenia,147,suicidal,C0438696,7,True
+62,schizophrenia,147,worry,C0233481,8,True
+62,schizophrenia,147,hallucinations visual,C0233763,9,True
+62,schizophrenia,147,underweight,C0041667,10,True
+62,schizophrenia,147,homelessness,C0237154,11,False
+63,diverticulitis,145,pain abdominal,C0000737,1,True
+63,diverticulitis,145,abscess bacterial,C0549483,2,True
+63,diverticulitis,145,dullness,C0541911,3,True
+63,diverticulitis,145,red blotches,C0857199,4,True
+63,diverticulitis,145,diarrhea,C0011991,5,True
+63,diverticulitis,145,sore to touch,C0234233,6,True
+63,diverticulitis,145,dysuria,C0013428,7,True
+63,diverticulitis,145,pain,C0030193,8,True
+63,diverticulitis,145,vomiting,C0042963,9,True
+63,diverticulitis,145,sinus rhythm,C0232201,10,False
+63,diverticulitis,145,colic abdominal,C0232488,11,True
+63,diverticulitis,145,apyrexial,C0277797,12,False
+63,diverticulitis,145,abdominal tenderness,C0232498,13,True
+63,diverticulitis,145,fever,C0015967,14,True
+63,diverticulitis,145,unsteady gait,C1273573,15,True
+63,diverticulitis,145,thicken,C0205400,16,True
+63,diverticulitis,145,urgency of micturition,C0085606,17,True
+63,diverticulitis,145,anorexia,C0003123,18,True
+63,diverticulitis,145,monoclonal,C0746619,19,False
+63,diverticulitis,145,constipation,C0009806,20,True
+64,overload fluid,144,rale,C0034642,1,True
+64,overload fluid,144,jugular venous distention,C0240100,2,True
+64,overload fluid,144,hyperkalemia,C0020461,3,True
+64,overload fluid,144,orthopnea,C0085619,4,True
+64,overload fluid,144,shortness of breath,C0392680,5,True
+64,overload fluid,144,drowsiness,C0013144,6,True
+64,overload fluid,144,sleepy,C0234450,7,True
+64,overload fluid,144,weight gain,C0043094,8,True
+64,overload fluid,144,hypokalemia,C0020621,9,True
+64,overload fluid,144,hypotension,C0020649,10,True
+64,overload fluid,144,swelling,C0038999,11,True
+64,overload fluid,144,distended abdomen,C0000731,12,True
+65,ulcer peptic,143,pain abdominal,C0000737,1,True
+65,ulcer peptic,143,paraparesis,C0221166,2,True
+65,ulcer peptic,143,nausea,C0027497,3,True
+65,ulcer peptic,143,vomiting,C0042963,4,True
+65,ulcer peptic,143,polymyalgia,C0521516,5,True
+65,ulcer peptic,143,out of breath,C0848168,6,True
+65,ulcer peptic,143,pain chest,C0008031,7,True
+65,ulcer peptic,143,hemiplegia,C0018991,8,True
+65,ulcer peptic,143,gurgle,C0232517,9,True
+65,ulcer peptic,143,hunger,C0020175,10,True
+65,ulcer peptic,143,apyrexial,C0277797,11,False
+65,ulcer peptic,143,nervousness,C0027769,12,True
+66,osteomyelitis,142,pain,C0030193,1,True
+66,osteomyelitis,142,redness,C0332575,2,True
+66,osteomyelitis,142,prostate tender,C0240813,3,True
+66,osteomyelitis,142,fever,C0015967,4,True
+66,osteomyelitis,142,difficulty passing urine,C0241705,5,True
+66,osteomyelitis,142,sore to touch,C0234233,6,True
+66,osteomyelitis,142,swelling,C0038999,7,True
+66,osteomyelitis,142,apyrexial,C0277797,8,False
+66,osteomyelitis,142,erythema,C0041834,9,True
+66,osteomyelitis,142,abscess bacterial,C0549483,10,True
+66,osteomyelitis,142,pain foot,C0016512,11,True
+66,osteomyelitis,142,urinary hesitation,C0152032,12,True
+67,gastritis,140,heme positive,C0744740,1,False
+67,gastritis,140,pain abdominal,C0000737,2,True
+67,gastritis,140,vomiting,C0042963,3,True
+67,gastritis,140,disequilibrium,C0281825,4,True
+67,gastritis,140,nausea,C0027497,5,True
+67,gastritis,140,intoxication,C0728899,6,True
+67,gastritis,140,haemorrhage,C0019080,7,True
+67,gastritis,140,guaiac positive,C0744492,8,False
+67,gastritis,140,pain,C0030193,9,True
+67,gastritis,140,decreased body weight,C0043096,10,True
+67,gastritis,140,sore to touch,C0234233,11,True
+67,gastritis,140,dizziness,C0012833,12,True
+68,bacteremia,142,fever,C0015967,1,True
+68,bacteremia,142,chill,C0085593,2,True
+68,bacteremia,142,flushing,C0016382,3,True
+68,bacteremia,142,unresponsiveness,C0241526,4,True
+68,bacteremia,142,indifferent mood,C0085632,5,True
+68,bacteremia,142,urinoma,C1313921,6,True
+68,bacteremia,142,vomiting,C0042963,7,True
+68,bacteremia,142,distended abdomen,C0000731,8,True
+68,bacteremia,142,hypoalbuminemia,C0239981,9,True
+68,bacteremia,142,pustule,C0241157,10,True
+68,bacteremia,142,prostatism,C0242453,11,True
+68,bacteremia,142,diarrhea,C0011991,12,True
+68,bacteremia,142,abdominal tenderness,C0232498,13,True
+68,bacteremia,142,pleuritic pain,C0008033,14,True
+68,bacteremia,142,decreased translucency,C0029053,15,True
+68,bacteremia,142,pallor,C0030232,16,True
+69,failure kidney,140,orthopnea,C0085619,1,True
+69,failure kidney,140,oliguria,C0028961,2,True
+69,failure kidney,140,slowing of urinary stream,C0232854,3,True
+69,failure kidney,140,extreme exhaustion,C0277794,4,True
+69,failure kidney,140,unresponsiveness,C0241526,5,True
+69,failure kidney,140,hypotension,C0020649,6,True
+69,failure kidney,140,enuresis,C0014394,7,True
+69,failure kidney,140,shortness of breath,C0392680,8,True
+69,failure kidney,140,haemorrhage,C0019080,9,True
+69,failure kidney,140,prostatism,C0242453,10,True
+69,failure kidney,140,no status change,C0442739,11,False
+69,failure kidney,140,bedridden,C0425251,12,True
+69,failure kidney,140,fatigue,C0015672,13,True
+70,sickle cell anemia,140,breakthrough pain,C1135120,1,True
+70,sickle cell anemia,140,pain back,C0004604,2,True
+70,sickle cell anemia,140,pain,C0030193,3,True
+70,sickle cell anemia,140,shortness of breath,C0392680,4,True
+70,sickle cell anemia,140,snuffle,C1260880,5,True
+70,sickle cell anemia,140,pain chest,C0008031,6,True
+70,sickle cell anemia,140,pain abdominal,C0000737,7,True
+70,sickle cell anemia,140,hepatosplenomegaly,C0019214,8,True
+70,sickle cell anemia,140,green sputum,C0457097,9,True
+70,sickle cell anemia,140,apyrexial,C0277797,10,False
+70,sickle cell anemia,140,headache,C0018681,11,True
+71,failure heart,138,orthopnea,C0085619,1,True
+71,failure heart,138,fatigue,C0015672,2,True
+71,failure heart,138,dyspnea on exertion,C0231807,3,True
+71,failure heart,138,dyspnea,C0013404,4,True
+71,failure heart,138,shortness of breath,C0392680,5,True
+71,failure heart,138,pansystolic murmur,C0232258,6,True
+71,failure heart,138,jugular venous distention,C0240100,7,True
+71,failure heart,138,systolic ejection murmur,C0694547,8,True
+71,failure heart,138,hypotension,C0020649,9,True
+71,failure heart,138,angina pectoris,C0002962,10,True
+71,failure heart,138,hypokinesia,C0086439,11,True
+72,upper respiratory infection,135,cough,C0010200,1,True
+72,upper respiratory infection,135,throat sore,C0242429,2,True
+72,upper respiratory infection,135,wheezing,C0043144,3,True
+72,upper respiratory infection,135,shortness of breath,C0392680,4,True
+72,upper respiratory infection,135,labored breathing,C0553668,5,True
+72,upper respiratory infection,135,fever,C0015967,6,True
+72,upper respiratory infection,135,stuffy nose,C0848340,7,True
+72,upper respiratory infection,135,non-productive cough,C0850149,8,True
+72,upper respiratory infection,135,snuffle,C1260880,9,True
+72,upper respiratory infection,135,indifferent mood,C0085632,10,True
+72,upper respiratory infection,135,egophony,C0231872,11,True
+72,upper respiratory infection,135,barking cough,C0234866,12,True
+72,upper respiratory infection,135,polymyalgia,C0521516,13,True
+72,upper respiratory infection,135,pleuritic pain,C0008033,14,True
+72,upper respiratory infection,135,night sweat,C0028081,15,True
+72,upper respiratory infection,135,dyspnea,C0013404,16,True
+72,upper respiratory infection,135,productive cough,C0239134,17,True
+72,upper respiratory infection,135,decreased translucency,C0029053,18,True
+72,upper respiratory infection,135,rhonchus,C0035508,19,True
+72,upper respiratory infection,135,rapid shallow breathing,C0425488,20,True
+72,upper respiratory infection,135,apyrexial,C0277797,21,False
+72,upper respiratory infection,135,noisy respiration,C0237304,22,True
+72,upper respiratory infection,135,nasal discharge present,C0264273,23,True
+72,upper respiratory infection,135,emphysematous change,C0743482,24,True
+72,upper respiratory infection,135,frail,C0871754,25,True
+72,upper respiratory infection,135,cystic lesion,C1511606,26,True
+72,upper respiratory infection,135,symptom aggravating factors,C0436331,27,True
+72,upper respiratory infection,135,hemodynamically stable,C0578150,28,False
+73,hepatitis,133,ascites,C0003962,1,True
+73,hepatitis,133,spontaneous rupture of membranes,C0233308,2,True
+73,hepatitis,133,tachypnea,C0231835,3,True
+73,hepatitis,133,pain abdominal,C0000737,4,True
+73,hepatitis,133,pruritus,C0033774,5,True
+73,hepatitis,133,anorexia,C0003123,6,True
+73,hepatitis,133,transaminitis,C1096646,7,True
+73,hepatitis,133,projectile vomiting,C0221151,8,True
+73,hepatitis,133,chill,C0085593,9,True
+73,hepatitis,133,distress respiratory,C0476273,10,True
+73,hepatitis,133,fever,C0015967,11,True
+73,hepatitis,133,vomiting,C0042963,12,True
+74,hypertension pulmonary,128,shortness of breath,C0392680,1,True
+74,hypertension pulmonary,128,stahli's line,C0271276,2,True
+74,hypertension pulmonary,128,heavy legs,C0581911,3,True
+74,hypertension pulmonary,128,breath sounds decreased,C0238844,4,True
+74,hypertension pulmonary,128,neck stiffness,C0151315,5,True
+74,hypertension pulmonary,128,dyspnea on exertion,C0231807,6,True
+74,hypertension pulmonary,128,cyanosis,C0010520,7,True
+74,hypertension pulmonary,128,hypotension,C0020649,8,True
+74,hypertension pulmonary,128,left atrial hypertrophy,C0238705,9,True
+75,deglutition disorder,126,paresthesia,C0030554,1,True
+75,deglutition disorder,126,titubation,C0231690,2,True
+75,deglutition disorder,126,dysarthria,C0013362,3,True
+75,deglutition disorder,126,painful swallowing,C0221150,4,True
+75,deglutition disorder,126,hoarseness,C0019825,5,True
+75,deglutition disorder,126,stridor,C0038450,6,True
+75,deglutition disorder,126,spasm,C0037763,7,True
+75,deglutition disorder,126,asthenia,C0004093,8,True
+75,deglutition disorder,126,dysdiadochokinesia,C0234979,9,True
+75,deglutition disorder,126,ataxia,C0004134,10,True
+75,deglutition disorder,126,achalasia,C1321756,11,True
+75,deglutition disorder,126,decreased body weight,C0043096,12,True
+75,deglutition disorder,126,stiffness,C0427008,13,True
+75,deglutition disorder,126,lesion,C0221198,14,True
+75,deglutition disorder,126,side pain,C0748706,15,True
+76,gout,124,hot flush,C0600142,1,True
+76,gout,124,pain,C0030193,2,True
+76,gout,124,redness,C0332575,3,True
+76,gout,124,swelling,C0038999,4,True
+76,gout,124,erythema,C0041834,5,True
+76,gout,124,emphysematous change,C0743482,6,True
+76,gout,124,sore to touch,C0234233,7,True
+76,gout,124,hypokinesia,C0086439,8,True
+76,gout,124,ascites,C0003962,9,True
+76,gout,124,patient non compliance,C0376405,10,False
+77,thrombocytopaenia,123,ecchymosis,C0013491,1,True
+77,thrombocytopaenia,123,monocytosis,C0085702,2,True
+77,thrombocytopaenia,123,posterior rhinorrhea,C0032781,3,True
+77,thrombocytopaenia,123,haemorrhage,C0019080,4,True
+77,thrombocytopaenia,123,tachypnea,C0231835,5,True
+77,thrombocytopaenia,123,fever,C0015967,6,True
+77,thrombocytopaenia,123,pruritus,C0033774,7,True
+77,thrombocytopaenia,123,hypotension,C0020649,8,True
+77,thrombocytopaenia,123,fatigue,C0015672,9,True
+78,hypoglycemia,122,unresponsiveness,C0241526,1,True
+78,hypoglycemia,122,"hypothermia, natural",C0020672,2,True
+78,hypoglycemia,122,incoherent,C0542044,3,True
+78,hypoglycemia,122,qt interval prolonged,C0151878,4,True
+78,hypoglycemia,122,lameness,C0311395,5,True
+78,hypoglycemia,122,claudication,C1456822,6,True
+78,hypoglycemia,122,unconscious state,C0041657,7,True
+78,hypoglycemia,122,clammy skin,C0392162,8,True
+78,hypoglycemia,122,polyuria,C0032617,9,True
+78,hypoglycemia,122,distress respiratory,C0476273,10,True
+78,hypoglycemia,122,hypotension,C0020649,11,True
+79,pneumonia aspiration,119,mediastinal shift,C0264576,1,True
+79,pneumonia aspiration,119,fever,C0015967,2,True
+79,pneumonia aspiration,119,clonus,C0009024,3,True
+79,pneumonia aspiration,119,mental status changes,C0856054,4,True
+79,pneumonia aspiration,119,decreased translucency,C0029053,5,True
+79,pneumonia aspiration,119,unresponsiveness,C0241526,6,True
+79,pneumonia aspiration,119,extreme exhaustion,C0277794,7,True
+79,pneumonia aspiration,119,stupor,C0085628,8,True
+79,pneumonia aspiration,119,seizure,C0036572,9,True
+79,pneumonia aspiration,119,transaminitis,C1096646,10,True
+79,pneumonia aspiration,119,hemiplegia,C0018991,11,True
+79,pneumonia aspiration,119,cough,C0010200,12,True
+79,pneumonia aspiration,119,gurgle,C0232517,13,True
+79,pneumonia aspiration,119,pain,C0030193,14,True
+79,pneumonia aspiration,119,diarrhea,C0011991,15,True
+79,pneumonia aspiration,119,pain abdominal,C0000737,16,True
+80,colitis,114,fever,C0015967,1,True
+80,colitis,114,thicken,C0205400,2,True
+80,colitis,114,green sputum,C0457097,3,True
+80,colitis,114,vomiting,C0042963,4,True
+80,colitis,114,nausea and vomiting,C0027498,5,True
+80,colitis,114,awakening early,C0541798,6,True
+80,colitis,114,pain,C0030193,7,True
+80,colitis,114,nausea,C0027497,8,True
+80,colitis,114,chill,C0085593,9,True
+80,colitis,114,tenesmus,C0232726,10,True
+80,colitis,114,urge incontinence,C0150045,11,True
+80,colitis,114,pain abdominal,C0000737,12,True
+80,colitis,114,hemodynamically stable,C0578150,13,False
+81,diverticulosis,114,fecaluria,C1167754,1,True
+81,diverticulosis,114,constipation,C0009806,2,True
+81,diverticulosis,114,abscess bacterial,C0549483,3,True
+81,diverticulosis,114,heme positive,C0744740,4,False
+81,diverticulosis,114,lightheadedness,C0220870,5,True
+81,diverticulosis,114,diarrhea,C0011991,6,True
+81,diverticulosis,114,haemorrhage,C0019080,7,True
+81,diverticulosis,114,pain,C0030193,8,True
+81,diverticulosis,114,projectile vomiting,C0221151,9,True
+81,diverticulosis,114,pneumatouria,C0232894,10,True
+81,diverticulosis,114,cystic lesion,C1511606,11,True
+81,diverticulosis,114,anorexia,C0003123,12,True
+81,diverticulosis,114,nausea,C0027497,13,True
+81,diverticulosis,114,feeling suicidal,C0424000,14,True
+81,diverticulosis,114,feeling hopeless,C0150041,15,True
+82,suicide attempt,114,hallucinations auditory,C0233762,1,True
+82,suicide attempt,114,sleeplessness,C0917801,2,True
+82,suicide attempt,114,suicidal,C0438696,3,True
+82,suicide attempt,114,motor retardation,C0424230,4,True
+82,suicide attempt,114,weepiness,C0424109,5,True
+82,suicide attempt,114,unable to concentrate,C0235198,6,True
+82,suicide attempt,114,todd paralysis,C0234544,7,True
+82,suicide attempt,114,worry,C0233481,8,True
+82,suicide attempt,114,fatigue,C0015672,9,True
+82,suicide attempt,114,tremor,C0040822,10,True
+82,suicide attempt,114,alcoholic withdrawal symptoms,C0740880,11,True
+82,suicide attempt,114,agitation,C0085631,12,True
+82,suicide attempt,114,unresponsiveness,C0241526,13,True
+82,suicide attempt,114,blackout,C0312422,14,True
+82,suicide attempt,114,withdraw,C0424092,15,True
+82,suicide attempt,114,difficulty,C1299586,16,True
+82,suicide attempt,114,irritable mood,C0022107,17,True
+82,suicide attempt,114,sensory discomfort,C0234215,18,True
+82,suicide attempt,114,drowsiness,C0013144,19,True
+82,suicide attempt,114,formication,C0016579,20,True
+82,suicide attempt,114,unconscious state,C0041657,21,True
+82,suicide attempt,114,fever,C0015967,22,True
+82,suicide attempt,114,cough,C0010200,23,True
+83,pneumocystis carinii pneumonia,113,yellow sputum,C0457096,1,True
+83,pneumocystis carinii pneumonia,113,cachexia,C0006625,2,True
+83,pneumocystis carinii pneumonia,113,chill,C0085593,3,True
+83,pneumocystis carinii pneumonia,113,decreased body weight,C0043096,4,True
+83,pneumocystis carinii pneumonia,113,productive cough,C0239134,5,True
+83,pneumocystis carinii pneumonia,113,myalgia,C0231528,6,True
+83,pneumocystis carinii pneumonia,113,diarrhea,C0011991,7,True
+83,pneumocystis carinii pneumonia,113,neck stiffness,C0151315,8,True
+83,pneumocystis carinii pneumonia,113,hacking cough,C0239133,9,True
+83,pneumocystis carinii pneumonia,113,dyspareunia,C1384606,10,True
+83,pneumocystis carinii pneumonia,113,hypokalemia,C0020621,11,True
+83,pneumocystis carinii pneumonia,113,dyspnea on exertion,C0231807,12,True
+83,pneumocystis carinii pneumonia,113,poor dentition,C0149758,13,True
+83,pneumocystis carinii pneumonia,113,transaminitis,C1096646,14,True
+83,pneumocystis carinii pneumonia,113,non-productive cough,C0850149,15,True
+83,pneumocystis carinii pneumonia,113,headache,C0018681,16,True
+83,pneumocystis carinii pneumonia,113,floppy,C0857516,17,True
+83,pneumocystis carinii pneumonia,113,spontaneous rupture of membranes,C0233308,18,True
+84,hepatitis b,111,inappropriate affect,C0233467,1,True
+84,hepatitis b,111,tachypnea,C0231835,2,True
+84,hepatitis b,111,yellow sputum,C0457096,3,True
+84,hepatitis b,111,projectile vomiting,C0221151,4,True
+84,hepatitis b,111,poor feeding,C0576456,5,True
+84,hepatitis b,111,pain abdominal,C0000737,6,True
+84,hepatitis b,111,abdominal tenderness,C0232498,7,True
+84,hepatitis b,111,wheelchair bound,C0558195,8,True
+84,hepatitis b,111,moan,C0859032,9,True
+85,parkinson disease,108,achalasia,C1321756,1,True
+85,parkinson disease,108,fall,C0085639,2,True
+85,parkinson disease,108,stiffness,C0427008,3,True
+85,parkinson disease,108,withdraw,C0424092,4,True
+85,parkinson disease,108,agitation,C0085631,5,True
+85,parkinson disease,108,hemiplegia,C0018991,6,True
+85,parkinson disease,108,difficulty,C1299586,7,True
+85,parkinson disease,108,unresponsiveness,C0241526,8,True
+85,parkinson disease,108,syncope,C0039070,9,True
+85,parkinson disease,108,facial paresis,C0427055,10,True
+85,parkinson disease,108,orthostasis,C0149746,11,True
+85,parkinson disease,108,worry,C0233481,12,True
+85,parkinson disease,108,drowsiness,C0013144,13,True
+85,parkinson disease,108,sleepy,C0234450,14,True
+85,parkinson disease,108,hematuria,C0018965,15,True
+85,parkinson disease,108,tremor,C0040822,16,True
+85,parkinson disease,108,night sweat,C0028081,17,True
+85,parkinson disease,108,mass of body structure,C0577559,18,True
+86,lymphoma,105,lesion,C0221198,1,True
+86,lymphoma,105,fever,C0015967,2,True
+86,lymphoma,105,welt,C0221232,3,True
+86,lymphoma,105,transaminitis,C1096646,4,True
+86,lymphoma,105,decreased body weight,C0043096,5,True
+86,lymphoma,105,ataxia,C0004134,6,True
+86,lymphoma,105,tinnitus,C0040264,7,True
+86,lymphoma,105,hydropneumothorax,C0020303,8,True
+86,lymphoma,105,superimposition,C0429562,9,True
+86,lymphoma,105,haemoptysis,C0019079,10,True
+86,lymphoma,105,fatigue,C0015672,11,True
+86,lymphoma,105,tired,C0557875,12,True
+86,lymphoma,105,polydypsia,C0085602,13,True
+86,lymphoma,105,difficulty passing urine,C0241705,14,True
+87,hyperglycemia,104,sore to touch,C0234233,1,True
+87,hyperglycemia,104,pruritus,C0033774,2,True
+87,hyperglycemia,104,feeling strange,C0235129,3,True
+87,hyperglycemia,104,pustule,C0241157,4,True
+87,hyperglycemia,104,cushingoid facies,C0332601,5,True
+87,hyperglycemia,104,cushingoid habitus,C0878661,6,True
+87,hyperglycemia,104,decreased body weight,C0043096,7,True
+87,hyperglycemia,104,mood depressed,C0344315,8,True
+87,hyperglycemia,104,estrogen use,C0239301,9,False
+87,hyperglycemia,104,wheezing,C0043144,10,True
+87,hyperglycemia,104,ascites,C0003962,11,True
+87,hyperglycemia,104,seizure,C0036572,12,True
+88,encephalopathy,103,uncoordination,C0242143,1,True
+88,encephalopathy,103,asterixis,C0232766,2,True
+88,encephalopathy,103,haemorrhage,C0019080,3,True
+88,encephalopathy,103,drowsiness,C0013144,4,True
+88,encephalopathy,103,sleepy,C0234450,5,True
+88,encephalopathy,103,absences finding,C0424530,6,False
+88,encephalopathy,103,posturing,C0872410,7,True
+88,encephalopathy,103,aura,C0236018,8,True
+88,encephalopathy,103,tonic seizures,C0270844,9,True
+88,encephalopathy,103,debilitation,C0742985,10,True
+88,encephalopathy,103,consciousness clear,C0239110,11,False
+88,encephalopathy,103,unresponsiveness,C0241526,12,True
+88,encephalopathy,103,thicken,C0205400,13,True
+88,encephalopathy,103,hypokinesia,C0086439,14,True
+89,tricuspid valve insufficiency,101,shortness of breath,C0392680,1,True
+89,tricuspid valve insufficiency,101,pain,C0030193,2,True
+89,tricuspid valve insufficiency,101,vomiting,C0042963,3,True
+89,tricuspid valve insufficiency,101,nausea,C0027497,4,True
+89,tricuspid valve insufficiency,101,bradycardia,C0428977,5,True
+89,tricuspid valve insufficiency,101,pain abdominal,C0000737,6,True
+89,tricuspid valve insufficiency,101,fever,C0015967,7,True
+89,tricuspid valve insufficiency,101,cicatrisation,C0008767,8,True
+89,tricuspid valve insufficiency,101,mediastinal shift,C0264576,9,True
+89,tricuspid valve insufficiency,101,impaired cognition,C0338656,10,True
+90,alzheimer's disease,101,drool,C0013132,1,True
+90,alzheimer's disease,101,agitation,C0085631,2,True
+90,alzheimer's disease,101,nightmare,C0028084,3,True
+90,alzheimer's disease,101,rhonchus,C0035508,4,True
+90,alzheimer's disease,101,consciousness clear,C0239110,5,False
+90,alzheimer's disease,101,pin-point pupils,C0235231,6,True
+90,alzheimer's disease,101,bedridden,C0425251,7,True
+90,alzheimer's disease,101,frail,C0871754,8,True
+90,alzheimer's disease,101,tremor resting,C0234379,9,True
+90,alzheimer's disease,101,hyperkalemia,C0020461,10,True
+90,alzheimer's disease,101,facial paresis,C0427055,11,True
+90,alzheimer's disease,101,groggy,C0541992,12,True
+90,alzheimer's disease,101,muscle twitch,C0231530,13,True
+90,alzheimer's disease,101,wheelchair bound,C0558195,14,True
+90,alzheimer's disease,101,tremor,C0040822,15,True
+90,alzheimer's disease,101,cough,C0010200,16,True
+90,alzheimer's disease,101,fever,C0015967,17,True
+91,candidiasis / oral candidiasis,99,diarrhea,C0011991,1,True
+91,candidiasis / oral candidiasis,99,throat sore,C0242429,2,True
+91,candidiasis / oral candidiasis,99,decreased body weight,C0043096,3,True
+91,candidiasis / oral candidiasis,99,chill,C0085593,4,True
+91,candidiasis / oral candidiasis,99,headache,C0018681,5,True
+91,candidiasis / oral candidiasis,99,abdominal tenderness,C0232498,6,True
+91,candidiasis / oral candidiasis,99,patient non compliance,C0376405,7,False
+91,candidiasis / oral candidiasis,99,photophobia,C0085636,8,True
+91,candidiasis / oral candidiasis,99,night sweat,C0028081,9,True
+91,candidiasis / oral candidiasis,99,painful swallowing,C0221150,10,True
+91,candidiasis / oral candidiasis,99,poor dentition,C0149758,11,True
+91,candidiasis / oral candidiasis,99,transaminitis,C1096646,12,True
+91,candidiasis / oral candidiasis,99,non-productive cough,C0850149,13,True
+91,candidiasis / oral candidiasis,99,adverse reaction,C0559546,14,False
+91,candidiasis / oral candidiasis,99,adverse effect,C0879626,15,False
+91,candidiasis / oral candidiasis,99,abdominal bloating,C1291077,16,True
+92,neuropathy,99,asthenia,C0004093,1,True
+92,neuropathy,99,numbness,C0028643,2,True
+92,neuropathy,99,nausea and vomiting,C0027498,3,True
+92,neuropathy,99,awakening early,C0541798,4,True
+92,neuropathy,99,hydropneumothorax,C0020303,5,True
+92,neuropathy,99,superimposition,C0429562,6,True
+92,neuropathy,99,fatigability,C0231230,7,True
+92,neuropathy,99,tenesmus,C0232726,8,True
+92,neuropathy,99,pain,C0030193,9,True
+92,neuropathy,99,slowing of urinary stream,C0232854,10,True
+93,kidney disease,96,shortness of breath,C0392680,1,True
+93,kidney disease,96,hyperkalemia,C0020461,2,True
+93,kidney disease,96,pain chest,C0008031,3,True
+93,kidney disease,96,fever,C0015967,4,True
+93,kidney disease,96,gravida 0,C0232995,5,False
+93,kidney disease,96,bleeding of vagina,C0151706,6,True
+94,fibroid tumor,96,para 2,C0233071,1,False
+94,fibroid tumor,96,haemorrhage,C0019080,2,True
+94,fibroid tumor,96,abortion,C0156543,3,True
+94,fibroid tumor,96,intermenstrual heavy bleeding,C0232943,4,True
+94,fibroid tumor,96,muscle hypotonia,C0026827,5,True
+94,fibroid tumor,96,hypotonic,C0241938,6,True
+94,fibroid tumor,96,previous pregnancies 2,C0232997,7,False
+94,fibroid tumor,96,shortness of breath,C0392680,8,True
+94,fibroid tumor,96,fever,C0015967,9,True
+94,fibroid tumor,96,heartburn,C0018834,10,True
+94,fibroid tumor,96,primigravida,C0860096,11,False
+94,fibroid tumor,96,abnormally hard consistency,C0702118,12,True
+94,fibroid tumor,96,proteinemia,C1405524,13,True
+95,glaucoma,95,fall,C0085639,1,True
+95,glaucoma,95,distended abdomen,C0000731,2,True
+95,glaucoma,95,unsteady gait,C1273573,3,True
+95,glaucoma,95,paresthesia,C0030554,4,True
+95,glaucoma,95,hyponatremia,C0020625,5,True
+95,glaucoma,95,agitation,C0085631,6,True
+95,glaucoma,95,unconscious state,C0041657,7,True
+95,glaucoma,95,burning sensation,C0085624,8,True
+95,glaucoma,95,lesion,C0221198,9,True
+95,glaucoma,95,mass of body structure,C0577559,10,True
+96,neoplasm metastasis,94,thicken,C0205400,1,True
+96,neoplasm metastasis,94,tumor cell invasion,C1269955,2,True
+96,neoplasm metastasis,94,metastatic lesion,C1513183,3,True
+96,neoplasm metastasis,94,pain neck,C0007859,4,True
+96,neoplasm metastasis,94,lung nodule,C0034079,5,True
+96,neoplasm metastasis,94,pain,C0030193,6,True
+96,neoplasm metastasis,94,pain abdominal,C0000737,7,True
+96,neoplasm metastasis,94,food intolerance,C0149696,8,True
+96,neoplasm metastasis,94,mass of body structure,C0577559,9,True
+96,neoplasm metastasis,94,atypia,C0741302,10,True
+97,malignant tumor of colon / carcinoma colon,94,lesion,C0221198,1,True
+97,malignant tumor of colon / carcinoma colon,94,prostatism,C0242453,2,True
+97,malignant tumor of colon / carcinoma colon,94,constipation,C0009806,3,True
+97,malignant tumor of colon / carcinoma colon,94,general discomfort,C0858924,4,True
+97,malignant tumor of colon / carcinoma colon,94,diarrhea,C0011991,5,True
+97,malignant tumor of colon / carcinoma colon,94,pain abdominal,C0000737,6,True
+97,malignant tumor of colon / carcinoma colon,94,urinary hesitation,C0152032,7,True
+97,malignant tumor of colon / carcinoma colon,94,dizzy spells,C0857087,8,True
+97,malignant tumor of colon / carcinoma colon,94,shooting pain,C0278146,9,True
+97,malignant tumor of colon / carcinoma colon,94,bradycardia,C0428977,10,True
+97,malignant tumor of colon / carcinoma colon,94,vomiting,C0042963,11,True
+97,malignant tumor of colon / carcinoma colon,94,systolic ejection murmur,C0694547,12,True
+97,malignant tumor of colon / carcinoma colon,94,nausea,C0027497,13,True
+97,malignant tumor of colon / carcinoma colon,94,hyperemesis,C0235250,14,True
+97,malignant tumor of colon / carcinoma colon,94,polydypsia,C0085602,15,True
+98,ketoacidosis diabetic,93,polyuria,C0032617,1,True
+98,ketoacidosis diabetic,93,vomiting,C0042963,2,True
+98,ketoacidosis diabetic,93,nausea,C0027497,3,True
+98,ketoacidosis diabetic,93,pain abdominal,C0000737,4,True
+98,ketoacidosis diabetic,93,milky,C0443260,5,True
+98,ketoacidosis diabetic,93,feeling strange,C0235129,6,True
+98,ketoacidosis diabetic,93,gurgle,C0232517,7,True
+98,ketoacidosis diabetic,93,nervousness,C0027769,8,True
+98,ketoacidosis diabetic,93,abdominal tenderness,C0232498,9,True
+98,ketoacidosis diabetic,93,regurgitates after swallowing,C0232605,10,True
+98,ketoacidosis diabetic,93,vision blurred,C0344232,11,True
+98,ketoacidosis diabetic,93,urinary hesitation,C0152032,12,True
+98,ketoacidosis diabetic,93,diarrhea,C0011991,13,True
+98,ketoacidosis diabetic,93,seizure,C0036572,14,True
+98,ketoacidosis diabetic,93,aura,C0236018,15,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,drowsiness,C0013144,1,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,lip smacking,C0542073,2,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,myoclonus,C0027066,3,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,tremor,C0040822,4,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,phonophobia,C0751466,5,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,rolling of eyes,C0522336,6,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,sleepy,C0234450,7,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,hirsutism,C0019572,8,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,moody,C0554980,9,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,muscle twitch,C0231530,10,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,unresponsiveness,C0241526,11,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,headache,C0018681,12,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,ambidexterity,C0002416,13,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,absences finding,C0424530,14,False
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,spasm,C0037763,15,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,decreased body weight,C0043096,16,True
+99,tonic-clonic epilepsy / tonic-clonic seizures,92,tumor cell invasion,C1269955,17,True
+100,malignant neoplasms,90,pulsus paradoxus,C0232118,1,True
+100,malignant neoplasms,90,gravida 10,C1291692,2,False
+100,malignant neoplasms,90,mass of body structure,C0577559,3,True
+100,malignant neoplasms,90,lesion,C0221198,4,True
+100,malignant neoplasms,90,heartburn,C0018834,5,True
+100,malignant neoplasms,90,night sweat,C0028081,6,True
+100,malignant neoplasms,90,thicken,C0205400,7,True
+100,malignant neoplasms,90,chill,C0085593,8,True
+100,malignant neoplasms,90,decreased translucency,C0029053,9,True
+100,malignant neoplasms,90,pain abdominal,C0000737,10,True
+100,malignant neoplasms,90,dullness,C0541911,11,True
+100,malignant neoplasms,90,food intolerance,C0149696,12,True
+100,malignant neoplasms,90,distress respiratory,C0476273,13,True
+100,malignant neoplasms,90,hypotension,C0020649,14,True
+101,respiratory failure,90,hemiplegia,C0018991,1,True
+101,respiratory failure,90,snore,C0037384,2,True
+101,respiratory failure,90,unresponsiveness,C0241526,3,True
+101,respiratory failure,90,productive cough,C0239134,4,True
+101,respiratory failure,90,dyspnea,C0013404,5,True
+101,respiratory failure,90,tachypnea,C0231835,6,True
+101,respiratory failure,90,hyperkalemia,C0020461,7,True
+101,respiratory failure,90,hypokinesia,C0086439,8,True
+101,respiratory failure,90,sinus rhythm,C0232201,9,False
+101,respiratory failure,90,general unsteadiness,C0427108,10,True
+101,respiratory failure,90,bruit,C0006318,11,True
+101,respiratory failure,90,consciousness clear,C0239110,12,False
+101,respiratory failure,90,shortness of breath,C0392680,13,True
+101,respiratory failure,90,lesion,C0221198,14,True
+101,respiratory failure,90,redness,C0332575,15,True
+102,melanoma,87,mass of body structure,C0577559,1,True
+102,melanoma,87,paraparesis,C0221166,2,True
+102,melanoma,87,fever,C0015967,3,True
+102,melanoma,87,gravida 0,C0232995,4,False
+102,melanoma,87,pain,C0030193,5,True
+102,melanoma,87,pruritus,C0033774,6,True
+102,melanoma,87,mass in breast,C0024103,7,True
+102,melanoma,87,vomiting,C0042963,8,True
+102,melanoma,87,diarrhea,C0011991,9,True
+103,gastroenteritis,87,pain abdominal,C0000737,1,True
+103,gastroenteritis,87,breath-holding spell,C0476287,2,True
+103,gastroenteritis,87,nausea,C0027497,3,True
+103,gastroenteritis,87,decreased body weight,C0043096,4,True
+103,gastroenteritis,87,sore to touch,C0234233,5,True
+103,gastroenteritis,87,scleral icterus,C0240962,6,True
+103,gastroenteritis,87,fever,C0015967,7,True
+103,gastroenteritis,87,myalgia,C0231528,8,True
+103,gastroenteritis,87,hyponatremia,C0020625,9,True
+103,gastroenteritis,87,retch,C0232602,10,True
+103,gastroenteritis,87,mass of body structure,C0577559,11,True
+104,malignant neoplasm of lung / carcinoma of lung,86,lesion,C0221198,1,True
+104,malignant neoplasm of lung / carcinoma of lung,86,cough,C0010200,2,True
+104,malignant neoplasm of lung / carcinoma of lung,86,lung nodule,C0034079,3,True
+104,malignant neoplasm of lung / carcinoma of lung,86,shortness of breath,C0392680,4,True
+104,malignant neoplasm of lung / carcinoma of lung,86,haemoptysis,C0019079,5,True
+104,malignant neoplasm of lung / carcinoma of lung,86,debilitation,C0742985,6,True
+104,malignant neoplasm of lung / carcinoma of lung,86,gurgle,C0232517,7,True
+104,malignant neoplasm of lung / carcinoma of lung,86,ache,C0234238,8,True
+104,malignant neoplasm of lung / carcinoma of lung,86,rale,C0034642,9,True
+104,malignant neoplasm of lung / carcinoma of lung,86,night sweat,C0028081,10,True
+104,malignant neoplasm of lung / carcinoma of lung,86,decreased translucency,C0029053,11,True
+104,malignant neoplasm of lung / carcinoma of lung,86,asthenia,C0004093,12,True
+104,malignant neoplasm of lung / carcinoma of lung,86,metastatic lesion,C1513183,13,True
+104,malignant neoplasm of lung / carcinoma of lung,86,agitation,C0085631,14,True
+104,malignant neoplasm of lung / carcinoma of lung,86,irritable mood,C0022107,15,True
+105,manic disorder,85,energy increased,C0455769,1,True
+105,manic disorder,85,suicidal,C0438696,2,True
+105,manic disorder,85,hypersomnia,C0917799,3,True
+105,manic disorder,85,feeling suicidal,C0424000,4,True
+105,manic disorder,85,blanch,C0948786,5,True
+105,manic disorder,85,hallucinations auditory,C0233762,6,True
+105,manic disorder,85,hallucinations visual,C0233763,7,True
+105,manic disorder,85,elation,C0233492,8,True
+105,manic disorder,85,verbal auditory hallucinations,C0424068,9,True
+105,manic disorder,85,feeling hopeless,C0150041,10,True
+105,manic disorder,85,difficulty,C1299586,11,True
+105,manic disorder,85,decompensation,C0231187,12,True
+105,manic disorder,85,verbally abusive behavior,C0558089,13,True
+106,personality disorder,84,nightmare,C0028084,1,True
+106,personality disorder,84,feeling hopeless,C0150041,2,True
+106,personality disorder,84,transsexual,C0558141,3,False
+106,personality disorder,84,hallucinations auditory,C0233762,4,True
+106,personality disorder,84,irritable mood,C0022107,5,True
+106,personality disorder,84,sleeplessness,C0917801,6,True
+106,personality disorder,84,agitation,C0085631,7,True
+106,personality disorder,84,weepiness,C0424109,8,True
+106,personality disorder,84,mood depressed,C0344315,9,True
+106,personality disorder,84,scratch marks,C1384489,10,True
+106,personality disorder,84,nausea and vomiting,C0027498,11,True
+106,personality disorder,84,extreme exhaustion,C0277794,12,True
+106,personality disorder,84,side pain,C0748706,13,True
+106,personality disorder,84,worry,C0233481,14,True
+106,personality disorder,84,enuresis,C0014394,15,True
+106,personality disorder,84,homelessness,C0237154,16,False
+106,personality disorder,84,nervousness,C0027769,17,True
+106,personality disorder,84,ascites,C0003962,18,True
+106,personality disorder,84,pruritus,C0033774,19,True
+107,primary carcinoma of the liver cells,82,mass of body structure,C0577559,1,True
+107,primary carcinoma of the liver cells,82,splenomegaly,C0038002,2,True
+107,primary carcinoma of the liver cells,82,lesion,C0221198,3,True
+107,primary carcinoma of the liver cells,82,paresis,C0030552,4,True
+107,primary carcinoma of the liver cells,82,tumor cell invasion,C1269955,5,True
+107,primary carcinoma of the liver cells,82,room spinning,C0848277,6,True
+107,primary carcinoma of the liver cells,82,haemorrhage,C0019080,7,True
+107,primary carcinoma of the liver cells,82,thicken,C0205400,8,True
+107,primary carcinoma of the liver cells,82,indifferent mood,C0085632,9,True
+107,primary carcinoma of the liver cells,82,cachexia,C0006625,10,True
+107,primary carcinoma of the liver cells,82,"hypothermia, natural",C0020672,11,True
+107,primary carcinoma of the liver cells,82,pain abdominal,C0000737,12,True
+107,primary carcinoma of the liver cells,82,hepatomegaly,C0019209,13,True
+107,primary carcinoma of the liver cells,82,hematocrit decreased,C0744727,14,True
+107,primary carcinoma of the liver cells,82,stupor,C0085628,15,True
+107,primary carcinoma of the liver cells,82,decreased body weight,C0043096,16,True
+107,primary carcinoma of the liver cells,82,shortness of breath,C0392680,17,True
+107,primary carcinoma of the liver cells,82,cough,C0010200,18,True
+108,emphysema pulmonary,80,behavior showing increased motor activity,C0474395,1,True
+108,emphysema pulmonary,80,scar tissue,C0241158,2,True
+108,emphysema pulmonary,80,dyspnea on exertion,C0231807,3,True
+108,emphysema pulmonary,80,coordination abnormal,C0520966,4,True
+108,emphysema pulmonary,80,myalgia,C0231528,5,True
+108,emphysema pulmonary,80,hypercapnia,C0020440,6,True
+108,emphysema pulmonary,80,clammy skin,C0392162,7,True
+108,emphysema pulmonary,80,has religious belief,C0557075,8,False
+108,emphysema pulmonary,80,room spinning,C0848277,9,True
+108,emphysema pulmonary,80,moan,C0859032,10,True
+108,emphysema pulmonary,80,night sweat,C0028081,11,True
+108,emphysema pulmonary,80,cachexia,C0006625,12,True
+108,emphysema pulmonary,80,symptom aggravating factors,C0436331,13,True
+108,emphysema pulmonary,80,dyspnea,C0013404,14,True
+108,emphysema pulmonary,80,rale,C0034642,15,True
+108,emphysema pulmonary,80,flushing,C0016382,16,True
+108,emphysema pulmonary,80,painful swallowing,C0221150,17,True
+108,emphysema pulmonary,80,arthralgia,C0003862,18,True
+108,emphysema pulmonary,80,choke,C0008301,19,True
+108,emphysema pulmonary,80,tenesmus,C0232726,20,True
+108,emphysema pulmonary,80,constipation,C0009806,21,True
+109,hemorrhoids,80,haemorrhage,C0019080,1,True
+109,hemorrhoids,80,bowel sounds decreased,C0232695,2,True
+109,hemorrhoids,80,decreased stool caliber,C0278014,3,True
+109,hemorrhoids,80,nausea and vomiting,C0027498,4,True
+109,hemorrhoids,80,hunger,C0020175,5,True
+109,hemorrhoids,80,diarrhea,C0011991,6,True
+109,hemorrhoids,80,dizziness,C0012833,7,True
+109,hemorrhoids,80,hyponatremia,C0020625,8,True
+109,hemorrhoids,80,clonus,C0009024,9,True
+109,hemorrhoids,80,pain,C0030193,10,True
+109,hemorrhoids,80,achalasia,C1321756,11,True
+109,hemorrhoids,80,burning sensation,C0085624,12,True
+109,hemorrhoids,80,guaiac positive,C0744492,13,False
+109,hemorrhoids,80,numbness of hand,C0239832,14,True
+109,hemorrhoids,80,wheezing,C0043144,15,True
+109,hemorrhoids,80,cough,C0010200,16,True
+110,spasm bronchial,76,shortness of breath,C0392680,1,True
+110,spasm bronchial,76,scar tissue,C0241158,2,True
+110,spasm bronchial,76,apyrexial,C0277797,3,False
+110,spasm bronchial,76,no known drug allergies,C0262581,4,False
+110,spasm bronchial,76,pain,C0030193,5,True
+110,spasm bronchial,76,productive cough,C0239134,6,True
+110,spasm bronchial,76,throat sore,C0242429,7,True
+110,spasm bronchial,76,dyspnea,C0013404,8,True
+110,spasm bronchial,76,chest tightness,C0232292,9,True
+110,spasm bronchial,76,hypoxemia,C0700292,10,True
+110,spasm bronchial,76,tachypnea,C0231835,11,True
+110,spasm bronchial,76,sensory discomfort,C0234215,12,True
+110,spasm bronchial,76,fever,C0015967,13,True
+110,spasm bronchial,76,vomiting,C0042963,14,True
+110,spasm bronchial,76,rhonchus,C0035508,15,True
+110,spasm bronchial,76,hemiplegia,C0018991,16,True
+110,spasm bronchial,76,fremitus,C0231890,17,True
+111,aphasia,76,clonus,C0009024,1,True
+111,aphasia,76,egophony,C0231872,2,True
+111,aphasia,76,facial paresis,C0427055,3,True
+111,aphasia,76,aphagia,C0221470,4,True
+111,aphasia,76,muscle twitch,C0231530,5,True
+111,aphasia,76,paralyse,C0522224,6,True
+111,aphasia,76,low back pain,C0024031,7,True
+111,aphasia,76,charleyhorse,C0277823,8,True
+112,obesity morbid,76,out of breath,C0848168,1,True
+112,obesity morbid,76,sedentary,C0205254,2,False
+112,obesity morbid,76,angina pectoris,C0002962,3,True
+112,obesity morbid,76,cough,C0010200,4,True
+112,obesity morbid,76,unhappy,C0847488,5,True
+112,obesity morbid,76,labored breathing,C0553668,6,True
+112,obesity morbid,76,"hypothermia, natural",C0020672,7,True
+112,obesity morbid,76,dyspnea,C0013404,8,True
+112,obesity morbid,76,hematocrit decreased,C0744727,9,True
+112,obesity morbid,76,wheezing,C0043144,10,True
+112,obesity morbid,76,hypoxemia,C0700292,11,True
+112,obesity morbid,76,renal angle tenderness,C0235634,12,True
+112,obesity morbid,76,feels hot/feverish,C0424749,13,True
+113,pyelonephritis,74,fever,C0015967,1,True
+113,pyelonephritis,74,pain,C0030193,2,True
+113,pyelonephritis,74,urgency of micturition,C0085606,3,True
+113,pyelonephritis,74,hematuria,C0018965,4,True
+113,pyelonephritis,74,vomiting,C0042963,5,True
+113,pyelonephritis,74,chill,C0085593,6,True
+113,pyelonephritis,74,diarrhea,C0011991,7,True
+113,pyelonephritis,74,nausea,C0027497,8,True
+113,pyelonephritis,74,pain abdominal,C0000737,9,True
+113,pyelonephritis,74,myalgia,C0231528,10,True
+114,endocarditis,71,pleuritic pain,C0008033,1,True
+114,endocarditis,71,thicken,C0205400,2,True
+114,endocarditis,71,myalgia,C0231528,3,True
+114,endocarditis,71,apyrexial,C0277797,4,False
+114,endocarditis,71,night sweat,C0028081,5,True
+114,endocarditis,71,flare,C1517205,6,True
+114,endocarditis,71,shortness of breath,C0392680,7,True
+114,endocarditis,71,orthopnea,C0085619,8,True
+114,endocarditis,71,abscess bacterial,C0549483,9,True
+114,endocarditis,71,hypotension,C0020649,10,True
+114,endocarditis,71,cough,C0010200,11,True
+114,endocarditis,71,metastatic lesion,C1513183,12,True
+114,endocarditis,71,breath sounds decreased,C0238844,13,True
+114,endocarditis,71,decreased body weight,C0043096,14,True
+114,endocarditis,71,pulsus paradoxus,C0232118,15,True
+114,endocarditis,71,hypokinesia,C0086439,16,True
+115,effusion pericardial / pericardial effusion body substance,71,pericardial friction rub,C0232267,1,True
+115,effusion pericardial / pericardial effusion body substance,71,dyspnea,C0013404,2,True
+115,effusion pericardial / pericardial effusion body substance,71,shortness of breath,C0392680,3,True
+115,effusion pericardial / pericardial effusion body substance,71,hemodynamically stable,C0578150,4,False
+115,effusion pericardial / pericardial effusion body substance,71,cardiomegaly,C0018800,5,True
+115,effusion pericardial / pericardial effusion body substance,71,hypotension,C0020649,6,True
+115,effusion pericardial / pericardial effusion body substance,71,sputum purulent,C0241235,7,True
+115,effusion pericardial / pericardial effusion body substance,71,facial paresis,C0427055,8,True
+115,effusion pericardial / pericardial effusion body substance,71,pain,C0030193,9,True
+115,effusion pericardial / pericardial effusion body substance,71,oliguria,C0028961,10,True
+115,effusion pericardial / pericardial effusion body substance,71,blackout,C0312422,11,True
+115,effusion pericardial / pericardial effusion body substance,71,intoxication,C0728899,12,True
+116,chronic alcoholic intoxication,70,tremor,C0040822,1,True
+116,chronic alcoholic intoxication,70,hallucinations auditory,C0233762,2,True
+116,chronic alcoholic intoxication,70,suicidal,C0438696,3,True
+116,chronic alcoholic intoxication,70,hoard,C0424337,4,True
+116,chronic alcoholic intoxication,70,irritable mood,C0022107,5,True
+116,chronic alcoholic intoxication,70,feeling hopeless,C0150041,6,True
+116,chronic alcoholic intoxication,70,feeling suicidal,C0424000,7,True
+116,chronic alcoholic intoxication,70,neologism,C0233647,8,True
+116,chronic alcoholic intoxication,70,seizure,C0036572,9,True
+116,chronic alcoholic intoxication,70,homelessness,C0237154,10,False
+116,chronic alcoholic intoxication,70,sleeplessness,C0917801,11,True
+116,chronic alcoholic intoxication,70,unconscious state,C0041657,12,True
+116,chronic alcoholic intoxication,70,panic,C0030318,13,True
+116,chronic alcoholic intoxication,70,breath sounds decreased,C0238844,14,True
+116,chronic alcoholic intoxication,70,shortness of breath,C0392680,15,True
+117,pneumothorax,68,dyspnea,C0013404,1,True
+117,pneumothorax,68,cardiovascular finding,C0425560,2,True
+117,pneumothorax,68,cardiovascular event,C1320716,3,True
+117,pneumothorax,68,haemoptysis,C0019079,4,True
+117,pneumothorax,68,cough,C0010200,5,True
+117,pneumothorax,68,hypercapnia,C0020440,6,True
+117,pneumothorax,68,soft tissue swelling,C0037580,7,True
+117,pneumothorax,68,prostatism,C0242453,8,True
+117,pneumothorax,68,agitation,C0085631,9,True
+118,delirium,68,unsteady gait,C1273573,1,True
+118,delirium,68,withdraw,C0424092,2,True
+118,delirium,68,hyponatremia,C0020625,3,True
+118,delirium,68,verbally abusive behavior,C0558089,4,True
+118,delirium,68,feeling suicidal,C0424000,5,True
+118,delirium,68,unresponsiveness,C0241526,6,True
+118,delirium,68,worry,C0233481,7,True
+118,delirium,68,drowsiness,C0013144,8,True
+118,delirium,68,sleepy,C0234450,9,True
+118,delirium,68,hallucinations auditory,C0233762,10,True
+118,delirium,68,suicidal,C0438696,11,True
+118,delirium,68,fever,C0015967,12,True
+118,delirium,68,diarrhea,C0011991,13,True
+119,neutropenia,68,transaminitis,C1096646,1,True
+119,neutropenia,68,splenomegaly,C0038002,2,True
+119,neutropenia,68,night sweat,C0028081,3,True
+119,neutropenia,68,apyrexial,C0277797,4,False
+119,neutropenia,68,lesion,C0221198,5,True
+119,neutropenia,68,snuffle,C1260880,6,True
+119,neutropenia,68,chill,C0085593,7,True
+119,neutropenia,68,cough,C0010200,8,True
+119,neutropenia,68,monoclonal,C0746619,9,False
+119,neutropenia,68,hypocalcemia result,C0020598,10,True
+119,neutropenia,68,oliguria,C0028961,11,True
+119,neutropenia,68,rhd positive,C0427629,12,False
+119,neutropenia,68,distress respiratory,C0476273,13,True
+120,hyperbilirubinemia,68,cyanosis,C0010520,1,True
+120,hyperbilirubinemia,68,tachypnea,C0231835,2,True
+120,hyperbilirubinemia,68,para 1,C0233070,3,False
+120,hyperbilirubinemia,68,bradycardia,C0428977,4,True
+120,hyperbilirubinemia,68,breech presentation,C0006157,5,True
+120,hyperbilirubinemia,68,cushingoid facies,C0332601,6,True
+120,hyperbilirubinemia,68,cushingoid habitus,C0878661,7,True
+120,hyperbilirubinemia,68,cough,C0010200,8,True
+120,hyperbilirubinemia,68,myalgia,C0231528,9,True
+121,influenza,68,uncoordination,C0242143,1,True
+121,influenza,68,fever,C0015967,2,True
+121,influenza,68,pleuritic pain,C0008033,3,True
+121,influenza,68,snuffle,C1260880,4,True
+121,influenza,68,throat sore,C0242429,5,True
+121,influenza,68,malaise,C0231218,6,True
+121,influenza,68,debilitation,C0742985,7,True
+121,influenza,68,symptom aggravating factors,C0436331,8,True
+121,influenza,68,chill,C0085593,9,True
+121,influenza,68,scleral icterus,C0240962,10,True
+121,influenza,68,nasal flaring,C0277873,11,True
+121,influenza,68,dysuria,C0013428,12,True
+121,influenza,68,lip smacking,C0542073,13,True
+121,influenza,68,headache,C0018681,14,True
+121,influenza,68,sneeze,C0037383,15,True
+121,influenza,68,snore,C0037384,16,True
+121,influenza,68,green sputum,C0457097,17,True
+121,influenza,68,shortness of breath,C0392680,18,True
+121,influenza,68,distress respiratory,C0476273,19,True
+121,influenza,68,blackout,C0312422,20,True
+121,influenza,68,extreme exhaustion,C0277794,21,True
+122,dependence,67,intoxication,C0728899,1,True
+122,dependence,67,tremor,C0040822,2,True
+122,dependence,67,agitation,C0085631,3,True
+122,dependence,67,suicidal,C0438696,4,True
+122,dependence,67,homelessness,C0237154,5,False
+122,dependence,67,prostatism,C0242453,6,True
+122,dependence,67,lethargy,C0023380,7,True
+122,dependence,67,seizure,C0036572,8,True
+122,dependence,67,muscle twitch,C0231530,9,True
+122,dependence,67,stuffy nose,C0848340,10,True
+122,dependence,67,feeling hopeless,C0150041,11,True
+122,dependence,67,heavy legs,C0581911,12,True
+122,dependence,67,rale,C0034642,13,True
+123,thrombus,67,hypokinesia,C0086439,1,True
+123,thrombus,67,anorexia,C0003123,2,True
+123,thrombus,67,hypertonicity,C0235396,3,True
+123,thrombus,67,shortness of breath,C0392680,4,True
+123,thrombus,67,hypoalbuminemia,C0239981,5,True
+123,thrombus,67,pruritus,C0033774,6,True
+123,thrombus,67,sore to touch,C0234233,7,True
+123,thrombus,67,hemodynamically stable,C0578150,8,False
+123,thrombus,67,facial paresis,C0427055,9,True
+123,thrombus,67,vomiting,C0042963,10,True
+123,thrombus,67,stool color yellow,C0241252,11,True
+124,cholecystitis,66,moan,C0859032,1,True
+124,cholecystitis,66,nausea,C0027497,2,True
+124,cholecystitis,66,pain abdominal,C0000737,3,True
+124,cholecystitis,66,murphy's sign,C0277977,4,True
+124,cholecystitis,66,flatulence,C0016204,5,True
+124,cholecystitis,66,colic abdominal,C0232488,6,True
+124,cholecystitis,66,pain,C0030193,7,True
+124,cholecystitis,66,ascites,C0003962,8,True
+124,cholecystitis,66,diarrhea,C0011991,9,True
+124,cholecystitis,66,qt interval prolonged,C0151878,10,True
+124,cholecystitis,66,cardiovascular finding,C0425560,11,True
+124,cholecystitis,66,cardiovascular event,C1320716,12,True
+124,cholecystitis,66,groggy,C0541992,13,True
+124,cholecystitis,66,sinus rhythm,C0232201,14,False
+124,cholecystitis,66,gasping for breath,C0425449,15,True
+124,cholecystitis,66,constipation,C0009806,16,True
+124,cholecystitis,66,feces in rectum,C0474505,17,True
+124,cholecystitis,66,abnormally hard consistency,C0702118,18,True
+125,hernia hiatal,61,pain abdominal,C0000737,1,True
+125,hernia hiatal,61,fatigability,C0231230,2,True
+125,hernia hiatal,61,prodrome,C0240805,3,True
+125,hernia hiatal,61,vomiting,C0042963,4,True
+125,hernia hiatal,61,nausea,C0027497,5,True
+125,hernia hiatal,61,myalgia,C0231528,6,True
+125,hernia hiatal,61,hyponatremia,C0020625,7,True
+125,hernia hiatal,61,sore to touch,C0234233,8,True
+125,hernia hiatal,61,general discomfort,C0858924,9,True
+125,hernia hiatal,61,dyspnea on exertion,C0231807,10,True
+125,hernia hiatal,61,asterixis,C0232766,11,True
+125,hernia hiatal,61,guaiac positive,C0744492,12,False
+125,hernia hiatal,61,numbness of hand,C0239832,13,True
+125,hernia hiatal,61,headache,C0018681,14,True
+125,hernia hiatal,61,photophobia,C0085636,15,True
+126,migraine disorders,61,ambidexterity,C0002416,1,True
+126,migraine disorders,61,vomiting,C0042963,2,True
+126,migraine disorders,61,dizziness,C0012833,3,True
+126,migraine disorders,61,numbness,C0028643,4,True
+126,migraine disorders,61,nausea,C0027497,5,True
+126,migraine disorders,61,fever,C0015967,6,True
+126,migraine disorders,61,splenomegaly,C0038002,7,True
+127,pancytopenia,61,hypoproteinemia,C0020639,1,True
+127,pancytopenia,61,fatigue,C0015672,2,True
+127,pancytopenia,61,haemorrhage,C0019080,3,True
+127,pancytopenia,61,fatigability,C0231230,4,True
+127,pancytopenia,61,cushingoid facies,C0332601,5,True
+127,pancytopenia,61,cushingoid habitus,C0878661,6,True
+127,pancytopenia,61,stool color yellow,C0241252,7,True
+127,pancytopenia,61,colic abdominal,C0232488,8,True
+128,cholelithiasis / biliary calculus,61,vomiting,C0042963,1,True
+128,cholelithiasis / biliary calculus,61,nausea,C0027497,2,True
+128,cholelithiasis / biliary calculus,61,pain abdominal,C0000737,3,True
+128,cholelithiasis / biliary calculus,61,pain,C0030193,4,True
+128,cholelithiasis / biliary calculus,61,cushingoid facies,C0332601,5,True
+128,cholelithiasis / biliary calculus,61,cushingoid habitus,C0878661,6,True
+128,cholelithiasis / biliary calculus,61,ascites,C0003962,7,True
+128,cholelithiasis / biliary calculus,61,thicken,C0205400,8,True
+128,cholelithiasis / biliary calculus,61,sore to touch,C0234233,9,True
+128,cholelithiasis / biliary calculus,61,diarrhea,C0011991,10,True
+128,cholelithiasis / biliary calculus,61,apyrexial,C0277797,11,False
+128,cholelithiasis / biliary calculus,61,palpitation,C0030252,12,True
+129,tachycardia sinus,56,left atrial hypertrophy,C0238705,1,True
+129,tachycardia sinus,56,sweat,C0038990,2,True
+129,tachycardia sinus,56,sweating increased,C0700590,3,True
+129,tachycardia sinus,56,alcohol binge episode,C0556346,4,True
+129,tachycardia sinus,56,pressure chest,C0438716,5,True
+129,tachycardia sinus,56,scar tissue,C0241158,6,True
+129,tachycardia sinus,56,cardiovascular finding,C0425560,7,True
+129,tachycardia sinus,56,cardiovascular event,C1320716,8,True
+129,tachycardia sinus,56,orthostasis,C0149746,9,True
+129,tachycardia sinus,56,shortness of breath,C0392680,10,True
+129,tachycardia sinus,56,t wave inverted,C0520888,11,True
+129,tachycardia sinus,56,vomiting,C0042963,12,True
+129,tachycardia sinus,56,pain abdominal,C0000737,13,True
+130,ileus,56,abscess bacterial,C0549483,1,True
+130,ileus,56,abdomen acute,C0000727,2,True
+130,ileus,56,air fluid level,C0740844,3,True
+130,ileus,56,catching breath,C0425491,4,True
+130,ileus,56,abdominal tenderness,C0232498,5,True
+130,ileus,56,nausea,C0027497,6,True
+130,ileus,56,sore to touch,C0234233,7,True
+130,ileus,56,flatulence,C0016204,8,True
+130,ileus,56,diarrhea,C0011991,9,True
+130,ileus,56,mass of body structure,C0577559,10,True
+130,ileus,56,apyrexial,C0277797,11,False
+130,ileus,56,constipation,C0009806,12,True
+130,ileus,56,thicken,C0205400,13,True
+130,ileus,56,gravida 0,C0232995,14,False
+130,ileus,56,pain abdominal,C0000737,15,True
+131,adhesion,57,flatulence,C0016204,1,True
+131,adhesion,57,pain,C0030193,2,True
+131,adhesion,57,large-for-dates fetus,C0456091,3,True
+131,adhesion,57,para 1,C0233070,4,False
+131,adhesion,57,vomiting,C0042963,5,True
+131,adhesion,57,lung nodule,C0034079,6,True
+131,adhesion,57,breech presentation,C0006157,7,True
+131,adhesion,57,shortness of breath,C0392680,8,True
+131,adhesion,57,decreased body weight,C0043096,9,True
+131,adhesion,57,immobile,C0231441,10,True
+131,adhesion,57,unsteady gait,C1273573,11,True
+131,adhesion,57,hallucinations visual,C0233763,12,True
+131,adhesion,57,feeling suicidal,C0424000,13,True
+132,delusion,56,loose associations,C0240233,1,True
+132,delusion,56,giddy mood,C0392701,2,True
+132,delusion,56,feeling hopeless,C0150041,3,True
+132,delusion,56,agitation,C0085631,4,True
+132,delusion,56,hallucinations auditory,C0233762,5,True
+132,delusion,56,irritable mood,C0022107,6,True
+132,delusion,56,sleeplessness,C0917801,7,True
+132,delusion,56,neologism,C0233647,8,True
+132,delusion,56,homicidal thoughts,C0455204,9,True
+132,delusion,56,disturbed family,C0578859,10,True
+132,delusion,56,worry,C0233481,11,True
+132,delusion,56,decompensation,C0231187,12,True
+132,delusion,56,verbally abusive behavior,C0558089,13,True
+132,delusion,56,catatonia,C0007398,14,True
+132,delusion,56,suicidal,C0438696,15,True
+132,delusion,56,terrify,C0558261,16,True
+132,delusion,56,blackout,C0312422,17,True
+132,delusion,56,weepiness,C0424109,18,True
+132,delusion,56,impaired cognition,C0338656,19,True
+133,affect labile,45,extreme exhaustion,C0277794,1,True
+133,affect labile,45,sleeplessness,C0917801,2,True
+133,affect labile,45,enuresis,C0014394,3,True
+133,affect labile,45,patient non compliance,C0376405,4,False
+133,affect labile,45,feeling hopeless,C0150041,5,True
+133,affect labile,45,hallucinations visual,C0233763,6,True
+133,affect labile,45,bedridden,C0425251,7,True
+133,affect labile,45,prostatism,C0242453,8,True
+134,decubitus ulcer,42,systolic murmur,C0232257,1,True
+134,decubitus ulcer,42,frail,C0871754,2,True
+134,decubitus ulcer,42,fever,C0015967,3,True
