@@ -7,23 +7,22 @@ import html
 
 import streamlit as st
 
-from data_utils import get_symptom_list, load_dataset
-from predict import predict_with_details
+from config import MIN_SYMPTOMS_WARN
+from predict import get_symptom_list, predict_with_details
 
 QUICK_ADD = [
-    "skin_rash", "cough", "shivering", "chills", "joint_pain",
-    "stomach_pain", "acidity", "fatigue", "high_fever",
+    "fever", "cough", "nausea", "vomiting", "pain chest",
+    "shortness of breath", "headache", "dizziness", "diarrhea",
 ]
 
 
 @st.cache_data
 def symptom_options():
-    return get_symptom_list(load_dataset())
+    return get_symptom_list()
 
 
 def pretty(name):
-    """'high_fever' -> 'high fever'"""
-    return name.replace("_", " ")
+    return name
 
 
 def add_symptom(name):
@@ -97,7 +96,7 @@ left, right = st.columns([1.1, 1], gap="large")
 with left:
     with st.container(border=True):
         st.markdown("#### Select your symptoms")
-        st.caption("Built with the multiselect below, or use the quick-add buttons.")
+        st.caption("Pick at least 3 symptoms for a useful estimate. Use the list below or the quick-add buttons.")
 
         st.multiselect(
             "Symptoms",
@@ -124,7 +123,7 @@ with left:
 
         extra_text = st.text_input(
             "Other symptoms (optional, separated by commas)",
-            placeholder="e.g. dizziness, blurred vision",
+            placeholder="e.g. chest pain, dizzy",
         )
 
         act_l, act_r = st.columns([2, 1])
@@ -174,39 +173,49 @@ with right:
                 f"""
                 <div style="display:flex;justify-content:space-between;align-items:flex-start">
                     <div>
-                        <div class="label">Top model match</div>
+                        <div class="label">Top match</div>
                         <h2 style="margin:0.2rem 0 0.6rem 0">{name}</h2>
                     </div>
-                    <span class="badge">{result["confidence"]:.0f}% match</span>
+                    <span class="badge">{result["confidence"]:.0f}% relative match</span>
                 </div>
-                <p class="muted">The model finds this symptom pattern most similar to
-                {name} in its training data.</p>
+                <p class="muted">Of the {len(symptom_options())} symptoms known to the model, your selection
+                fits {name} best. Percentages compare diseases with each other; they are not
+                the chance that you have it.</p>
                 """,
                 unsafe_allow_html=True,
             )
 
+            if result["few_symptoms"]:
+                st.warning(
+                    f"Only {len(result['used'])} symptom(s) used. With fewer than "
+                    f"{MIN_SYMPTOMS_WARN}, many diseases look alike, so treat the list below "
+                    "as a rough guide and add more symptoms."
+                )
+
             if result["used"]:
-                st.write("**Symptoms used:** " + ", ".join(pretty(s) for s in result["used"]))
+                st.write("**Symptoms used:** " + ", ".join(result["used"]))
 
             if result["ignored"]:
-                st.warning(
-                    "**Ignored symptoms** (not in our dataset): "
-                    + ", ".join(html.escape(s) for s in result["ignored"])
-                )
+                msg = ("**Ignored symptoms** (not in our dataset): "
+                       + ", ".join(html.escape(s) for s in result["ignored"]))
+                for typed, close in result["suggestions"].items():
+                    msg += f"  \n*Did you mean for '{html.escape(typed)}':* " + ", ".join(close)
+                st.warning(msg)
 
             if result["related"]:
                 st.markdown('<div class="label" style="margin-top:0.8rem">'
-                            "Related symptoms for this pattern</div>",
+                            "Symptoms linked to this disease (not selected)</div>",
                             unsafe_allow_html=True)
-                chips = "".join(f'<span class="chip">+ {pretty(s)}</span>'
+                chips = "".join(f'<span class="chip">+ {html.escape(s)}</span>'
                                 for s in result["related"])
                 st.markdown(chips, unsafe_allow_html=True)
 
-            if result["alternatives"]:
+            others = result["results"][1:]
+            if others:
                 st.markdown('<div class="label" style="margin-top:1rem">'
-                            "Other dataset possibilities</div>", unsafe_allow_html=True)
+                            "Other possibilities</div>", unsafe_allow_html=True)
                 bars = ""
-                for alt_name, pct in result["alternatives"]:
+                for alt_name, pct in others:
                     bars += f"""
                     <div class="bar-row"><span>{html.escape(alt_name)}</span>
                         <span>{pct:.0f}%</span></div>
@@ -222,7 +231,9 @@ with right:
 
 with st.expander("How does this work?"):
     st.write(
-        "Your symptoms become a yes/no checklist that is passed to a Random Forest "
-        "model trained on about 4,900 patient records. The model returns the disease "
-        "whose pattern best matches your symptoms, along with how confident it is."
+        "The data is a knowledge base listing the symptoms most associated with 134 "
+        "diseases. We simulate patients from it and train a Multinomial Naive Bayes "
+        "classifier, which scores each disease by how well it explains the symptoms "
+        "you picked. Symptoms you do not pick are treated as unknown, not as absent. "
+        "Accuracy was measured on simulated patients, not on real clinical cases."
     )
