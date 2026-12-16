@@ -13,6 +13,9 @@ import sqlite3
 from config import DB_PATH
 
 
+_INITIALIZED_DBS: set[str] = set()
+
+
 def _connect(db_path=DB_PATH):
     db_path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(db_path))
@@ -21,7 +24,10 @@ def _connect(db_path=DB_PATH):
 
 
 def init_db(db_path=DB_PATH):
-    """Create tables if they do not already exist."""
+    """Create tables if they do not already exist (cached per db_path)."""
+    key = str(db_path.resolve()) if hasattr(db_path, "resolve") else str(db_path)
+    if key in _INITIALIZED_DBS and hasattr(db_path, "exists") and db_path.exists():
+        return
     with _connect(db_path) as conn, conn:
         conn.executescript(
             """
@@ -61,6 +67,7 @@ def init_db(db_path=DB_PATH):
             );
             """
         )
+    _INITIALIZED_DBS.add(key)
 
 
 def _hash_password(password: str, salt: str | None = None) -> str:

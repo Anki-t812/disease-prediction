@@ -17,10 +17,17 @@ from config import REFERENCES_PATH
 from graph.knowledge_graph import get_disease_profile, get_knowledge_graph
 
 
+_REFS_CACHE = None
+
+
 def _load_references():
-    if REFERENCES_PATH.exists():
-        return json.loads(REFERENCES_PATH.read_text(encoding="utf-8"))
-    return {"symptom_clusters": [], "general_baseline": {}}
+    global _REFS_CACHE
+    if _REFS_CACHE is None:
+        if REFERENCES_PATH.exists():
+            _REFS_CACHE = json.loads(REFERENCES_PATH.read_text(encoding="utf-8"))
+        else:
+            _REFS_CACHE = {"symptom_clusters": [], "general_baseline": {}}
+    return _REFS_CACHE
 
 
 def _dedupe_preserve(items):

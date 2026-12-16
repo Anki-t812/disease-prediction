@@ -74,7 +74,7 @@ class _ReportPDF(FPDF):
         self.cell(
             self.epw,
             8,
-            self.safe_text("AI Healthcare Assistance & Disease Prediction Report"),
+            self.safe_text("Elara AI - Intelligent Health Insights Report"),
             align="L",
             new_x="LMARGIN",
             new_y="NEXT",
@@ -88,7 +88,7 @@ class _ReportPDF(FPDF):
         self.cell(
             self.epw,
             8,
-            self.safe_text(f"Educational Prototype Only - Not a Medical Diagnosis | Page {self.page_no()}"),
+            self.safe_text(f"Elara AI | Educational Insights Only - Not a Medical Diagnosis | Page {self.page_no()}"),
             align="C",
         )
 

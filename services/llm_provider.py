@@ -9,6 +9,8 @@ import requests
 
 from config import get_llm_config
 
+_HTTP_SESSION = requests.Session()
+
 
 def is_llm_configured():
     """Return True if an LLM provider is configured and ready to attempt calls."""
@@ -20,7 +22,7 @@ def is_llm_configured():
     return bool(cfg["api_key"])
 
 
-def generate_grounded_reply(system_prompt, user_prompt, timeout=15):
+def generate_grounded_reply(system_prompt, user_prompt, timeout=12):
     """Call the configured LLM provider or return fallback=True on failure/absence."""
     cfg = get_llm_config()
     provider = cfg["provider"]
@@ -47,7 +49,7 @@ def generate_grounded_reply(system_prompt, user_prompt, timeout=15):
                 "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
                 "generationConfig": {"temperature": 0.3, "maxOutputTokens": 450},
             }
-            resp = requests.post(url, json=payload, timeout=timeout)
+            resp = _HTTP_SESSION.post(url, json=payload, timeout=timeout)
             resp.raise_for_status()
             data = resp.json()
             text = (
@@ -81,7 +83,7 @@ def generate_grounded_reply(system_prompt, user_prompt, timeout=15):
                 "temperature": 0.3,
                 "max_tokens": 450,
             }
-            resp = requests.post(url, headers=headers, json=payload, timeout=timeout)
+            resp = _HTTP_SESSION.post(url, headers=headers, json=payload, timeout=timeout)
             resp.raise_for_status()
             data = resp.json()
             text = (

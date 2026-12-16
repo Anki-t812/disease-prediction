@@ -13,12 +13,18 @@ THEME_CSS_PATH = BASE_DIR / "assets" / "theme.css"
 THEME_JS_PATH = BASE_DIR / "assets" / "theme.js"
 
 
+@st.cache_data(show_spinner=False)
+def _load_theme_assets() -> tuple[str, str]:
+    css = THEME_CSS_PATH.read_text(encoding="utf-8") if THEME_CSS_PATH.exists() else ""
+    js_code = THEME_JS_PATH.read_text(encoding="utf-8") if THEME_JS_PATH.exists() else ""
+    return css, js_code
+
+
 def apply_oklch_theme(theme_choice: str = "dark"):
     """Inject OKLCH CSS and ThemeManager JS synced with Streamlit session choice."""
-    css = THEME_CSS_PATH.read_text(encoding="utf-8") if THEME_CSS_PATH.exists() else ""
+    css, js_code = _load_theme_assets()
     st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
 
-    js_code = THEME_JS_PATH.read_text(encoding="utf-8") if THEME_JS_PATH.exists() else ""
     sync_mode = theme_choice.lower()
     st.iframe(
         f"""
@@ -42,7 +48,34 @@ def apply_oklch_theme(theme_choice: str = "dark"):
     )
 
 
-def render_hero(title: str, subtitle: str, badge: str = "Educational AI Platform"):
+def render_empty_state(title: str, description: str, icon: str = "✨"):
+    st.markdown(
+        f"""
+        <div class="elara-empty">
+            <div style="font-size:1.5rem;margin-bottom:0.35rem;">{html.escape(icon)}</div>
+            <div class="elara-empty-title">{html.escape(title)}</div>
+            <div class="elara-empty-desc">{html.escape(description)}</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def plotly_layout_defaults(height: int = 340, title: str | None = None) -> dict:
+    """Consistent, theme-adaptive Plotly layout for light and dark modes."""
+    layout = {
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "height": height,
+        "margin": dict(l=10, r=10, t=40 if title else 20, b=10),
+        "font": dict(family="Inter, system-ui, sans-serif"),
+    }
+    if title:
+        layout["title"] = title
+    return layout
+
+
+def render_hero(title: str, subtitle: str, badge: str = "Elara AI"):
     st.markdown(
         f"""
         <div class="hc-hero">
@@ -138,6 +171,23 @@ def render_recommendations_panel(recs: dict):
         st.caption(recs["kb_provenance_note"])
 
 
+@st.cache_data(show_spinner=False)
+def _cached_pdf_bytes(
+    pred_json: str,
+    recs_json: str,
+    safety_json: str,
+    user_label: str,
+    language: str,
+) -> bytes:
+    return build_assessment_pdf(
+        json.loads(pred_json),
+        recommendations=json.loads(recs_json) if recs_json else None,
+        safety=json.loads(safety_json) if safety_json else None,
+        user_label=user_label,
+        language=language,
+    )
+
+
 def render_pdf_download_button(
     prediction: dict,
     recommendations: dict | None = None,
@@ -149,17 +199,17 @@ def render_pdf_download_button(
     """Render a working PDF report download button."""
     if not prediction:
         return
-    pdf_bytes = build_assessment_pdf(
-        prediction,
-        recommendations=recommendations,
-        safety=safety,
-        user_label=user_label,
-        language=language,
+    pdf_bytes = _cached_pdf_bytes(
+        json.dumps(prediction, sort_keys=True, default=str),
+        json.dumps(recommendations, sort_keys=True, default=str) if recommendations else "",
+        json.dumps(safety, sort_keys=True, default=str) if safety else "",
+        user_label,
+        language,
     )
     st.download_button(
-        label="📄 Download PDF Health Report",
+        label="📄 Download Elara AI PDF Report",
         data=pdf_bytes,
-        file_name="health_assessment_report.pdf",
+        file_name="elara_ai_health_report.pdf",
         mime="application/pdf",
         key=key,
         use_container_width=True,

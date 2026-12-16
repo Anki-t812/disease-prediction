@@ -1,26 +1,20 @@
-"""Explainable AI (XAI) & Multi-Model Disagreement View."""
+"""Explainable AI (XAI) & Multi-Model Disagreement components."""
 from __future__ import annotations
 
 import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from ui.theme_bridge import render_hero
+from ui.theme_bridge import plotly_layout_defaults, render_empty_state, render_hero
 
 
-def render_xai_view():
-    render_hero(
-        "Explainable AI & Model Disagreement",
-        "Inspect why each condition ranked at the top via exact MultinomialNB log-odds contributions, "
-        "contrastive Top-1 vs Top-2 reasoning, auxiliary feature importances, and cross-model agreement.",
-        badge="Explainable AI (XAI)",
-    )
-
-    pred = st.session_state.get("active_prediction")
+def render_xai_panel(pred: dict, key_prefix: str = "xai"):
+    """Embeddable, user-friendly Explainable AI panel for any prediction result."""
     if not pred:
-        st.info(
-            "No active prediction yet. Run a conversation in **AI Health Chatbot** or submit "
-            "**Symptom Assessment** first to inspect live feature attributions."
+        render_empty_state(
+            "No prediction to explain yet",
+            "Complete an assessment or chat interview to see why Elara AI suggested its top matches.",
+            icon="🔍",
         )
         return
 
@@ -30,15 +24,25 @@ def render_xai_view():
 
     explanations = exp.get("disease_explanations", [])
     if not explanations:
-        st.warning("Explanation data unavailable for this input.")
+        st.info("Detailed feature explanations are unavailable for this input.")
         return
 
     top_exp = explanations[0]
-    st.markdown(f"#### Why `{top_exp['disease']}` ranked #1 ({top_exp['score_pct']:.1f}% relative score)")
+    st.markdown(f"**Why `{top_exp['disease']}` ranked #1 ({top_exp['score_pct']:.1f}% relative match)**")
     st.write(top_exp.get("summary", ""))
 
-    # 1) Feature Contribution Bar Chart
-    c1, c2 = st.columns([1.25, 1])
+    # Plain-language confidence & uncertainty summary
+    rel = unc.get("reliability", "N/A")
+    ent = unc.get("normalized_entropy", 0.0)
+    margin = unc.get("top1_top2_margin_pct", 0.0)
+    agree_lvl = dis.get("disagreement_level", "N/A")
+
+    u1, u2, u3 = st.columns(3)
+    u1.metric("Pattern Reliability", rel, help="Qualitative indicator based on symptom count, spread, and model agreement.")
+    u2.metric("Lead Over #2 Match", f"{margin:.1f}%", help="How far ahead the #1 match is compared to #2.")
+    u3.metric("Model Agreement", agree_lvl, help=f"Normalized entropy: {ent:.2f} (lower = more focused match).")
+
+    c1, c2 = st.columns([1.2, 1])
     with c1:
         df_c = pd.DataFrame(top_exp["contributions"])
         if not df_c.empty:
@@ -49,46 +53,31 @@ def render_xai_view():
                 orientation="h",
                 color="direction",
                 color_discrete_map={"supports": "#10b981", "weakens": "#ef4444"},
-                title=f"Symptom Log-Odds Contributions ({exp.get('method', 'NB')})",
-                labels={"contribution": "Log-Likelihood Shift vs Mean Disease", "symptom": "Symptom"},
+                labels={"contribution": "Influence on Top Match", "symptom": "Symptom"},
             )
-            fig.update_layout(
-                paper_bgcolor="rgba(0,0,0,0)",
-                plot_bgcolor="rgba(0,0,0,0)",
-                height=340,
-                margin=dict(l=10, r=10, t=42, b=10),
-            )
-            st.plotly_chart(fig, use_container_width=True)
+            fig.update_layout(**plotly_layout_defaults(height=300, title="How Each Symptom Influenced This Result"))
+            st.plotly_chart(fig, use_container_width=True, key=f"{key_prefix}_contrib_chart")
 
     with c2:
-        st.markdown("**Missing Hallmark Symptoms (KB)**")
+        st.markdown("**Unreported Hallmark Symptoms**")
         if top_exp.get("missing_hallmarks"):
-            st.caption("High-rank symptoms associated with this condition in the KB that were NOT reported:")
+            st.caption("Commonly associated symptoms in the knowledge base that you haven't reported:")
             for s in top_exp["missing_hallmarks"]:
                 st.markdown(f"- `{s}`")
         else:
-            st.success("You reported all top hallmark symptoms for this KB profile.")
+            st.success("You reported the key hallmark symptoms for this KB pattern.")
 
         contrast = exp.get("contrastive")
         if contrast:
-            st.markdown(f"**Contrastive: `{contrast['top_disease']}` vs `{contrast['runner_up']}`**")
-            df_diff = pd.DataFrame(contrast["symptom_diffs"]).head(6)
-            st.dataframe(df_diff, use_container_width=True, hide_index=True)
+            st.markdown(f"**Comparing #1 `{contrast['top_disease']}` vs #2 `{contrast['runner_up']}`**")
+            df_diff = pd.DataFrame(contrast["symptom_diffs"]).head(5)
+            if not df_diff.empty:
+                df_diff = df_diff.rename(columns={"symptom": "Symptom", "log_odds_diff": "Favors #1 (+) / #2 (-)"})
+                st.dataframe(df_diff, use_container_width=True, hide_index=True)
 
-    # 2) Multi-Model Disagreement Visualization
-    st.divider()
-    st.markdown("#### Multi-Model Agreement & Disagreement")
     per_model = dis.get("per_model", [])
     if per_model:
-        d_col1, d_col2 = st.columns([1, 1.2])
-        with d_col1:
-            st.metric("Agreement Ratio", f"{dis.get('agreement_ratio', 1.0):.0%}")
-            st.metric("Disagreement Level", dis.get("disagreement_level", "N/A"))
-            st.caption(
-                "When different model families (Naive Bayes, Logistic Regression, Random Forest) "
-                "disagree on the same symptoms, the prediction should be treated with extra caution."
-            )
-        with d_col2:
+        with st.expander(f"Technical Details: Multi-Model Consensus ({dis.get('agreement_ratio', 1.0):.0%} agreement)"):
             df_m = pd.DataFrame(
                 [
                     {
@@ -101,13 +90,19 @@ def render_xai_view():
                 ]
             )
             st.dataframe(df_m, use_container_width=True, hide_index=True)
-    else:
-        st.caption("Auxiliary comparison models not loaded. Run `python train_model.py` to enable multi-model comparison.")
+            aux_atts = exp.get("auxiliary_attributions", [])
+            if aux_atts:
+                for blk in aux_atts:
+                    st.markdown(f"**{blk['model']}** — *{blk['method']}*")
+                    st.dataframe(pd.DataFrame(blk["attributions"]), use_container_width=True, hide_index=True)
 
-    # 3) Auxiliary Attributions (LR / RF / SHAP)
-    aux_atts = exp.get("auxiliary_attributions", [])
-    if aux_atts:
-        with st.expander("Auxiliary Model Feature Attributions (Logistic Regression & Random Forest / SHAP)"):
-            for blk in aux_atts:
-                st.markdown(f"**{blk['model']}** — *{blk['method']}*")
-                st.dataframe(pd.DataFrame(blk["attributions"]), use_container_width=True, hide_index=True)
+
+def render_xai_view():
+    """Standalone wrapper preserved for backward compatibility."""
+    render_hero(
+        "Elara AI · Explainable Insights",
+        "Understand why each condition ranked at the top via symptom attributions, "
+        "contrastive Top-1 vs Top-2 reasoning, and multi-model consensus.",
+        badge="Explainable AI",
+    )
+    render_xai_panel(st.session_state.get("active_prediction"), key_prefix="xai_page")

@@ -1,4 +1,4 @@
-"""Health History, Symptom Timeline, and Assessment Comparison View."""
+"""Elara AI — Health History, Symptom Timeline, and Assessment Comparison View."""
 from __future__ import annotations
 
 import pandas as pd
@@ -6,35 +6,40 @@ import plotly.express as px
 import streamlit as st
 
 from services.storage import compare_assessments, list_assessments, list_chat_sessions
-from ui.theme_bridge import render_hero, render_pdf_download_button
+from ui.theme_bridge import (
+    plotly_layout_defaults,
+    render_empty_state,
+    render_hero,
+    render_pdf_download_button,
+)
 
 
 def render_history_view(user_id: str, user_label: str):
     render_hero(
-        "Personal Health History, Timeline & Comparisons",
+        "Elara AI · Health History & Timeline",
         "Track how reported symptoms and pattern-match scores evolve across saved assessments, "
         "compare two check-ins side-by-side, and export past PDF reports.",
-        badge="SQLite Persistence",
+        badge="Health Timeline",
     )
 
     assessments = list_assessments(user_id=user_id, limit=50)
     chats = list_chat_sessions(user_id=user_id, limit=20)
 
     if not assessments and not chats:
-        st.info(
-            "No saved assessments or chat sessions yet for this profile. "
-            "Complete an assessment or chat session and click **Save** to build your timeline."
+        render_empty_state(
+            "No saved health history yet",
+            "Complete a Symptom Assessment or AI Health Assistant session and click Save to build your personal timeline.",
+            icon="🗂️",
         )
         return
 
     if assessments:
-        # Timeline chart
         timeline_rows = [
             {
                 "Assessment #": f"#{a['id']}",
                 "Timestamp": a["created_at"][:16].replace("T", " "),
-                "Top Disease": a["top_disease"],
-                "Confidence (%)": a["confidence_pct"],
+                "Top Match": a["top_disease"],
+                "Score (%)": a["confidence_pct"],
                 "Symptom Count": len(a["symptoms"]),
                 "Mode": a["source_mode"],
             }
@@ -49,25 +54,18 @@ def render_history_view(user_id: str, user_label: str):
                 x="Assessment #",
                 y="Symptom Count",
                 markers=True,
-                hover_data=["Top Disease", "Confidence (%)", "Timestamp"],
-                title="Symptom Count Timeline Across Saved Assessments",
+                hover_data=["Top Match", "Score (%)", "Timestamp"],
             )
-            fig.update_layout(
-                paper_bgcolor="rgba(0,0,0,0)",
-                plot_bgcolor="rgba(0,0,0,0)",
-                height=300,
-                margin=dict(l=10, r=10, t=40, b=10),
-            )
-            st.plotly_chart(fig, use_container_width=True)
+            fig.update_layout(**plotly_layout_defaults(height=300, title="Symptom Count Across Saved Check-ins"))
+            st.plotly_chart(fig, use_container_width=True, key="history_timeline_chart")
         with c2:
             st.markdown("**Saved Assessments Log**")
             st.dataframe(
-                df_t[["Assessment #", "Top Disease", "Confidence (%)", "Symptom Count", "Mode"]],
+                df_t[["Assessment #", "Top Match", "Score (%)", "Symptom Count", "Mode"]],
                 use_container_width=True,
                 hide_index=True,
             )
 
-        # Assessment Comparison
         if len(assessments) >= 2:
             st.divider()
             st.markdown("#### Compare Two Assessments")
@@ -84,14 +82,13 @@ def render_history_view(user_id: str, user_label: str):
                 diff = compare_assessments(options[sel_a], options[sel_b], user_id=user_id)
                 if diff:
                     d1, d2, d3 = st.columns(3)
-                    d1.metric("Confidence Shift", f"{diff['confidence_delta']:+.1f}%")
+                    d1.metric("Match Score Shift", f"{diff['confidence_delta']:+.1f}%")
                     d2.metric("New Symptoms", len(diff["added_symptoms"]))
                     d3.metric("Resolved Symptoms", len(diff["resolved_symptoms"]))
                     st.write("**Added:**", ", ".join(diff["added_symptoms"]) or "None")
                     st.write("**Resolved:**", ", ".join(diff["resolved_symptoms"]) or "None")
                     st.write("**Persisting:**", ", ".join(diff["persisting_symptoms"]) or "None")
 
-        # Export any saved assessment as PDF
         st.divider()
         latest = assessments[0]
         latest_pred_shape = {
@@ -114,7 +111,7 @@ def render_history_view(user_id: str, user_label: str):
 
     if chats:
         st.divider()
-        st.markdown("#### Recent Chatbot Sessions")
+        st.markdown("#### Recent AI Health Assistant Sessions")
         for c in chats[:5]:
             with st.expander(f"Session {c['session_id']} · {c['updated_at'][:16]} · Top: {c['top_disease'] or 'N/A'}"):
                 st.write("**Extracted Symptoms:**", ", ".join(c["confirmed"]) or "None")

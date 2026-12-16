@@ -47,10 +47,17 @@ def _posterior_with_known(model, meta, confirmed, denied):
     return proba / total if total > 0 else np.full(len(diseases), 1.0 / len(diseases))
 
 
+_SYMPTOM_PROB_CACHE: dict[tuple[int, int], np.ndarray] = {}
+
+
 def _symptom_presence_prob_vector(meta):
     """Build P(symptom=1 | disease) matrix shaped (n_diseases, n_symptoms) from KB ranks."""
     diseases = meta["diseases"]
     symptoms = meta["symptoms"]
+    cache_key = (len(diseases), len(symptoms))
+    if cache_key in _SYMPTOM_PROB_CACHE:
+        return _SYMPTOM_PROB_CACHE[cache_key]
+
     sym_idx = {s: i for i, s in enumerate(symptoms)}
     ranked = meta.get("ranked", {})
 
@@ -65,6 +72,7 @@ def _symptom_presence_prob_vector(meta):
             j = sym_idx.get(s_name)
             if j is not None:
                 mat[d_i, j] = float(p_val)
+    _SYMPTOM_PROB_CACHE[cache_key] = mat
     return mat
 
 

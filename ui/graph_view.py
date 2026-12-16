@@ -1,4 +1,4 @@
-"""Medical Knowledge Graph & Evidence Reference Browser View."""
+"""Medical Knowledge Graph & Evidence Reference components."""
 from __future__ import annotations
 
 import json
@@ -15,6 +15,13 @@ from graph.knowledge_graph import (
 )
 from predict import get_disease_list
 from ui.theme_bridge import render_hero
+
+
+@st.cache_data(show_spinner=False)
+def _load_references_json() -> dict:
+    if REFERENCES_PATH.exists():
+        return json.loads(REFERENCES_PATH.read_text(encoding="utf-8"))
+    return {}
 
 
 def _render_plotly_subgraph(subgraph_data: dict):
@@ -84,7 +91,7 @@ def _render_plotly_subgraph(subgraph_data: dict):
         showlegend=False,
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        height=440,
+        height=380,
         margin=dict(l=10, r=10, t=20, b=10),
         xaxis=dict(showgrid=False, zeroline=False, showticklabels=False),
         yaxis=dict(showgrid=False, zeroline=False, showticklabels=False),
@@ -92,12 +99,42 @@ def _render_plotly_subgraph(subgraph_data: dict):
     return fig
 
 
+def render_knowledge_explorer(
+    disease_name: str | None = None,
+    matched_symptoms: list[str] | None = None,
+    key_prefix: str = "kg",
+):
+    """Embeddable Knowledge Graph relationship & reference explorer."""
+    diseases = get_disease_list()
+    if not diseases:
+        return
+    default_idx = diseases.index(disease_name) if disease_name in diseases else 0
+    selected_disease = st.selectbox(
+        "Inspect condition relationships",
+        options=diseases,
+        index=default_idx,
+        key=f"{key_prefix}_disease_select",
+    )
+    matched_syms = matched_symptoms or []
+
+    sub = get_disease_subgraph_data(selected_disease, selected_symptoms=matched_syms, max_symptoms=12)
+    fig = _render_plotly_subgraph(sub)
+    if fig is not None:
+        st.caption("Legend: Indigo = Condition · Pink = Your Matched Symptom · Emerald = KB Symptom · Amber = Care Cluster")
+        st.plotly_chart(fig, use_container_width=True, key=f"{key_prefix}_subgraph")
+
+    profile = get_disease_profile(selected_disease)
+    if profile:
+        with st.expander(f"Knowledge Base Symptoms for '{selected_disease}' ({len(profile['symptoms'])} symptoms)"):
+            st.dataframe(profile["symptoms"], use_container_width=True, hide_index=True)
+
+
 def render_graph_view():
+    """Standalone wrapper preserved for backward compatibility."""
     render_hero(
-        "Medical Knowledge Graph & Provenance Explorer",
-        "Inspect the NetworkX heterogeneous graph built directly from disease_symptom_kb.csv "
-        "(UMLS CUI symptom nodes + rank-weighted edges) and curated reference clusters.",
-        badge="NetworkX Knowledge Graph",
+        "Elara AI · Medical Knowledge Graph",
+        "Inspect the NetworkX heterogeneous graph built from disease_symptom_kb.csv and curated medical references.",
+        badge="Knowledge Graph",
     )
 
     stats = get_graph_stats()
@@ -108,29 +145,16 @@ def render_graph_view():
     k4.metric("Cited Reference Nodes", stats["references"])
     st.caption(f"Provenance: {stats['provenance']}")
 
-    diseases = get_disease_list()
     active_pred = st.session_state.get("active_prediction")
-    default_idx = 0
-    if active_pred and active_pred.get("disease") in diseases:
-        default_idx = diseases.index(active_pred["disease"])
+    render_knowledge_explorer(
+        disease_name=active_pred.get("disease") if active_pred else None,
+        matched_symptoms=active_pred.get("used", []) if active_pred else [],
+        key_prefix="kg_page",
+    )
 
-    selected_disease = st.selectbox("Inspect disease subgraph", options=diseases, index=default_idx)
-    matched_syms = active_pred.get("used", []) if active_pred else []
-
-    sub = get_disease_subgraph_data(selected_disease, selected_symptoms=matched_syms, max_symptoms=12)
-    fig = _render_plotly_subgraph(sub)
-    if fig is not None:
-        st.caption("Legend: Indigo = Disease · Pink = Your Matched Symptom · Emerald = KB Symptom · Amber = Care Cluster")
-        st.plotly_chart(fig, use_container_width=True)
-
-    profile = get_disease_profile(selected_disease)
-    if profile:
-        with st.expander(f"Full KB Symptom Table for '{selected_disease}' ({len(profile['symptoms'])} symptoms)"):
-            st.dataframe(profile["symptoms"], use_container_width=True, hide_index=True)
-
-    if REFERENCES_PATH.exists():
+    refs_data = _load_references_json()
+    if refs_data:
         st.markdown("#### Trusted General Medical Knowledge Base (Source-Attributed)")
-        refs_data = json.loads(REFERENCES_PATH.read_text(encoding="utf-8"))
         for cluster in refs_data.get("symptom_clusters", []):
             with st.expander(f"📚 {cluster['cluster']}"):
                 st.write("**Matching KB Symptoms:** " + ", ".join(cluster["matching_symptoms"]))

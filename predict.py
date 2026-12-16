@@ -16,15 +16,19 @@ _model = None
 _aux_models = None
 _meta = None
 _synonyms = None
+_sym_index = None
+_by_words = None
 
 
 def _load():
-    global _model, _aux_models, _meta, _synonyms
+    global _model, _aux_models, _meta, _synonyms, _sym_index, _by_words
     if _model is None:
         if not MODEL_PATH.exists() or not META_PATH.exists():
             raise FileNotFoundError("No model found. Run train_model.py first.")
         _model = joblib.load(MODEL_PATH)
         _meta = json.loads(META_PATH.read_text(encoding="utf-8"))
+        _sym_index = {s: i for i, s in enumerate(_meta["symptoms"])}
+        _by_words = {" ".join(sorted(s.split())): s for s in _meta["symptoms"]}
         if AUX_MODELS_PATH.exists():
             try:
                 _aux_models = joblib.load(AUX_MODELS_PATH)
@@ -62,8 +66,8 @@ def get_meta():
 def resolve_symptom_token(raw_token):
     """Normalize and map a raw token (including plain-language aliases) to a KB symptom."""
     _, meta, _, synonyms = _load()
-    index = {s: i for i, s in enumerate(meta["symptoms"])}
-    by_words = {" ".join(sorted(s.split())): s for s in meta["symptoms"]}
+    index = _sym_index
+    by_words = _by_words
 
     name = normalise_symptom(raw_token)
     if name in index:
@@ -95,8 +99,8 @@ def predict_with_details(
     Raises ValueError if no symptom is recognised.
     """
     model, meta, aux_models, synonyms = _load()
-    index = {s: i for i, s in enumerate(meta["symptoms"])}
-    by_words = {" ".join(sorted(s.split())): s for s in meta["symptoms"]}
+    index = _sym_index
+    by_words = _by_words
 
     used, ignored, suggestions, alias_hits = [], [], {}, {}
     for original in symptoms:

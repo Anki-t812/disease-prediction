@@ -27,10 +27,12 @@ from services.safety import evaluate_safety
 
 RESULTS_REQUEST_TERMS = (
     "predict", "result", "results", "summary", "diagnos", "what could it be",
-    "show prediction", "analyze", "report", "बताओ", "परिणाम", "रिपोर्ट", "क्या हो सकता",
+    "show prediction", "analyze", "report", "precaution", "precautions",
+    "next step", "what should i do", "बताओ", "परिणाम", "रिपोर्ट",
+    "क्या हो सकता", "सावधानी", "सावधानियां", "उपाय",
 )
 
-SYSTEM_PROMPT = """You are a cautious, empathetic AI healthcare information assistant.
+SYSTEM_PROMPT = """You are Elara AI, a cautious, empathetic AI healthcare information assistant ("Intelligent Health Insights. Understand Your Health Better.").
 Strict Rules:
 1. ONLY communicate symptoms, candidate educational disease matches, questions, precautions, and warnings explicitly provided in the structured JSON payload below.
 2. NEVER invent medical facts, disease names, statistics, or clinical probabilities.
