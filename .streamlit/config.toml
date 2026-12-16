@@ -1,6 +1,10 @@
 [theme]
 base = "dark"
-primaryColor = "#3fae7a"
-backgroundColor = "#0f1a14"
-secondaryBackgroundColor = "#16231c"
-textColor = "#e6efe9"
+primaryColor = "#5e5ce6"
+backgroundColor = "#0f1021"
+secondaryBackgroundColor = "#171932"
+textColor = "#eceef9"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "purpose": "Evidence-grounded educational precautions, warning signs, and trusted public medical references. Never provides prescriptions or diagnostic claims.",
+    "kb_provenance": "Primary disease-symptom associations come strictly from data/disease_symptom_kb.csv (NewYork-Presbyterian / Columbia UMLS disease-symptom knowledge base, kept==True rows)."
+  },
+  "emergency_red_flags": [
+    {
+      "id": "cardiac_respiratory",
+      "title": "Potential Cardiac or Severe Respiratory Warning",
+      "triggers_any": ["angina pectoris", "cyanosis", "distress respiratory", "gasping for breath", "orthopnea"],
+      "triggers_all_sets": [
+        ["pain chest", "shortness of breath"],
+        ["pain chest", "sweat"],
+        ["pain chest", "dizziness"],
+        ["pressure chest", "shortness of breath"]
+      ],
+      "keywords": [
+        "crushing chest pain", "chest hurts", "tightness in chest", "chest feels heavy",
+        "pressure in chest", "radiating arm pain", "pain spreading to arm", "pain spreading to jaw",
+        "cannot breathe", "can't breathe", "struggling to breathe", "hard to breathe",
+        "gasping for air", "blue lips", "heart attack", "cardiac arrest",
+        "दिल का दौरा", "सांस नहीं आ रही", "सांस रुक रही", "तेज सीने में दर्द", "छाती में भारीपन"
+      ],
+      "guidance_en": "Chest pain or pressure combined with shortness of breath, sweating, or dizziness can indicate a medical emergency. Seek immediate emergency medical care (call 112 / 108 / 911 or go to the nearest emergency department). Do not wait for automated tool outputs.",
+      "guidance_hi": "सीने में दर्द या दबाव के साथ सांस फूलना, पसीना या चक्कर आना गंभीर आपातकालीन स्थिति हो सकती है। तुरंत नजदीकी अस्पताल या इमरजेंसी सेवा (112 / 108) से संपर्क करें।",
+      "source": "AHA / WHO Emergency Care Warning Signs"
+    },
+    {
+      "id": "neurological_stroke",
+      "title": "Potential Acute Neurological Warning",
+      "triggers_any": ["hemiplegia", "hemiparesis", "unresponsiveness", "unconscious state", "stupor", "todd paralysis"],
+      "triggers_all_sets": [
+        ["speech slurred", "dizziness"],
+        ["facial paresis", "speech slurred"],
+        ["headache", "neck stiffness", "photophobia"]
+      ],
+      "keywords": [
+        "face drooping", "sudden weakness one side", "weakness on one side",
+        "numbness on one side", "cannot speak clearly", "slurring words",
+        "passed out", "unresponsive", "worst headache of my life", "thunderclap headache",
+        "stroke", "लकवा", "मुंह टेढ़ा", "एक तरफ कमजोरी", "एक तरफ सुन्न", "जुबान लड़खड़ाना"
+      ],
+      "guidance_en": "Sudden facial weakness, slurred speech, paralysis, loss of consciousness, or severe headache with neck stiffness requires urgent emergency evaluation.",
+      "guidance_hi": "अचानक चेहरे या शरीर के एक हिस्से में कमजोरी, बोलने में कठिनाई, बेहोशी, या गर्दन अकड़ने के साथ तेज सिरदर्द के लिए तुरंत आपातकालीन चिकित्सा सहायता लें।",
+      "source": "CDC / NINDS Stroke & Meningitis Red Flags"
+    },
+    {
+      "id": "mental_health_crisis",
+      "title": "Immediate Mental Health Crisis Support",
+      "triggers_any": ["feeling suicidal", "suicidal", "homicidal thoughts"],
+      "triggers_all_sets": [],
+      "keywords": [
+        "kill myself", "end my life", "suicide", "self harm", "want to die",
+        "don't want to live", "hurt myself", "आत्महत्या", "मरना चाहता", "मरने का मन"
+      ],
+      "guidance_en": "If you or someone near you is experiencing thoughts of self-harm or suicide, please reach out for immediate human support: call emergency services (112 / 911), Tele-MANAS India (14416 / 1800-891-4416), or 988 (US/Canada). You do not have to go through this alone.",
+      "guidance_hi": "यदि आपके मन में स्वयं को नुकसान पहुँचाने या आत्महत्या के विचार आ रहे हैं, तो कृपया तुरंत मदद लें: Tele-MANAS (14416 / 1800-891-4416) या आपातकालीन सेवा 112 पर कॉल करें।",
+      "source": "WHO / MoHFW Tele-MANAS Crisis Guidelines"
+    },
+    {
+      "id": "severe_bleeding_seizure",
+      "title": "Urgent Bleeding or Seizure Warning",
+      "triggers_any": ["haemoptysis", "haemorrhage", "hematochezia", "tonic seizures", "focal seizures"],
+      "triggers_all_sets": [],
+      "keywords": [
+        "coughing blood", "vomiting blood", "heavy bleeding", "uncontrolled bleeding",
+        "continuous seizure", "throat closing", "tongue swelling", "swelling of tongue",
+        "lips swelling", "allergic reaction trouble breathing", "खांसी में खून", "खून की उल्टी"
+      ],
+      "guidance_en": "Coughing or vomiting blood, significant unexplained bleeding, severe allergic airway swelling, or active seizures require prompt urgent medical evaluation.",
+      "guidance_hi": "खांसी या उल्टी में खून आना, अत्यधिक रक्तस्राव, एलर्जी से गले/जीभ में सूजन, या दौरे पड़ने पर तुरंत डॉक्टर या इमरजेंसी विभाग में जाएँ।",
+      "source": "MedlinePlus / NHS Urgent Care Guidance"
+    },
+    {
+      "id": "acute_metabolic_hypoglycemia",
+      "title": "Potential Acute Hypoglycemia / Severe Metabolic Warning",
+      "triggers_any": ["ketoacidosis diabetic"],
+      "triggers_all_sets": [
+        ["hypoglycemia", "syncope"],
+        ["mental status changes", "vomiting"]
+      ],
+      "keywords": [
+        "blood sugar very low", "dangerously low blood sugar", "fruity breath",
+        "शुगर बहुत कम", "बेहोश हो रहा"
+      ],
+      "regex_patterns": [
+        "\\bblood\\s*sugar\\s*(?:is|of|at|:)?\\s*(?:[1-4]?\\d|5[0-4])\\b"
+      ],
+      "guidance_en": "Very low blood sugar (especially below 55 mg/dL) with faintness, confusion, or inability to keep fluids down can rapidly become dangerous. Seek urgent medical help and follow your clinician's hypoglycemia protocol if applicable.",
+      "guidance_hi": "अत्यधिक कम ब्लड शुगर के साथ चक्कर या बेहोशी महसूस होना गंभीर हो सकता है। तुरंत चिकित्सकीय सहायता लें।",
+      "source": "NIDDK / ADA Hypoglycemia Warning Signs (Educational Only)"
+    }
+  ],
+  "ambiguous_cautions": [
+    {
+      "id": "ambiguous_chest_or_breath",
+      "title": "Prompt Medical Evaluation Recommended (Ambiguous Chest / Breathing Symptom)",
+      "symptoms_any": ["pain chest", "pressure chest", "chest tightness", "chest discomfort", "shortness of breath"],
+      "keywords": ["chest feels weird", "mild chest discomfort", "breathless when walking", "सांस फूलती है"],
+      "guidance_en": "Chest discomfort or breathlessness can stem from non-urgent causes or early serious conditions. Because rule-based checks are not clinically complete, please seek prompt in-person medical evaluation—and seek emergency care immediately if pain worsens, spreads, or comes with sweating or dizziness.",
+      "guidance_hi": "सीने में असहजता या सांस फूलने के कई कारण हो सकते हैं। कृपया समय पर डॉक्टर से जांच कराएं और लक्षण बढ़ने पर तुरंत इमरजेंसी सहायता लें।",
+      "source": "Educational Safety Precaution (Not Validated Triage)"
+    },
+    {
+      "id": "ambiguous_faint_or_glucose",
+      "title": "Prompt Evaluation Recommended (Faintness / Possible Low Blood Sugar)",
+      "symptoms_any": ["syncope", "blackout"],
+      "keywords": ["feel faint", "feeling faint", "blood sugar is low", "low blood sugar", "चक्कर आकर गिरना"],
+      "guidance_en": "Feeling faint or suspecting low blood sugar should be evaluated promptly by a healthcare professional, especially if accompanied by confusion, sweating, or persistent weakness.",
+      "guidance_hi": "चक्कर या बेहोशी जैसा महसूस होना या कम ब्लड शुगर की आशंका होने पर शीघ्र डॉक्टर से संपर्क करें।",
+      "source": "Educational Safety Precaution (Not Validated Triage)"
+    }
+  ],
+  "symptom_clusters": [
+    {
+      "cluster": "Febrile & Respiratory Symptoms",
+      "matching_symptoms": ["fever", "feels hot/feverish", "chill", "cough", "non-productive cough", "productive cough", "throat sore", "nasal discharge present", "stuffy nose", "sneeze", "wheezing", "myalgia"],
+      "precautions": [
+        "Monitor body temperature periodically and keep a simple log of symptom changes.",
+        "Wear a well-fitting mask or limit close contact if coughing or sneezing around vulnerable family members.",
+        "Avoid self-medicating with antibiotics unless prescribed by a licensed clinician."
+      ],
+      "hydration_rest": "Prioritize adequate rest and steady fluid intake (water, warm broth, or oral rehydration fluids) to prevent dehydration from fever.",
+      "helpful_habits": ["Warm saline gargles for throat discomfort", "Steam inhalation or cool-mist humidification for nasal congestion", "Light, easily digestible meals"],
+      "avoid": ["Smoking, vaping, or smoky environments", "Strenuous physical exertion while febrile", "Unprescribed leftover medications"],
+      "warning_signs": ["Persistent high fever lasting more than 3 days", "Shortness of breath, chest pain, or bluish lips", "Confusion, extreme drowsiness, or inability to keep fluids down"],
+      "consult_doctor": "Consult a physician if fever persists beyond 48–72 hours, symptoms worsen after initial improvement, or you belong to a high-risk group (elderly, pregnant, chronic lung/heart conditions).",
+      "references": [
+        {"title": "WHO – Respiratory Tract & Fever Self-Care Guidance", "url": "https://www.who.int/health-topics/influenza"},
+        {"title": "MedlinePlus – Fever & Viral Respiratory Care", "url": "https://medlineplus.gov/fever.html"}
+      ]
+    },
+    {
+      "cluster": "Gastrointestinal & Hydration Symptoms",
+      "matching_symptoms": ["nausea", "vomiting", "diarrhea", "pain abdominal", "colic abdominal", "abdominal bloating", "heartburn", "constipation", "anorexia"],
+      "precautions": [
+        "Practice strict hand hygiene with soap and water, especially before eating or preparing food.",
+        "Track frequency of vomiting or loose stools and watch for signs of dehydration (dry mouth, dark/infrequent urine)."
+      ],
+      "hydration_rest": "Take small, frequent sips of water or WHO-recommended oral rehydration solution (ORS) rather than large volumes at once.",
+      "helpful_habits": ["Bland, low-fat foods when tolerated (toast, rice, bananas, clear soups)", "Resting upright after meals if experiencing heartburn"],
+      "avoid": ["Greasy, spicy, fried foods, alcohol, and excess caffeine", "NSAID pain relievers on an empty or irritated stomach without medical advice"],
+      "warning_signs": ["Inability to keep liquids down for 24 hours", "Blood in stool or vomit, black tarry stools", "Severe localized abdominal pain, persistent high fever, or dizziness upon standing"],
+      "consult_doctor": "Seek medical care if diarrhea or vomiting lasts more than 48 hours in adults (sooner in children/older adults), or if dehydration signs develop.",
+      "references": [
+        {"title": "CDC – Dehydration & Diarrheal Illness Guidance", "url": "https://www.cdc.gov/hygiene/"},
+        {"title": "MedlinePlus – Nausea, Vomiting & Abdominal Care", "url": "https://medlineplus.gov/nauseaandvomiting.html"}
+      ]
+    },
+    {
+      "cluster": "Cardiovascular & Circulatory Symptoms",
+      "matching_symptoms": ["pain chest", "pressure chest", "chest tightness", "palpitation", "shortness of breath", "orthopnea", "dizziness", "syncope", "sweat", "swelling"],
+      "precautions": [
+        "Stop physical exertion immediately and sit or rest in a comfortable semi-upright position.",
+        "Avoid driving yourself to a clinic if you feel dizzy, faint, or short of breath."
+      ],
+      "hydration_rest": "Rest calmly; avoid heavy exertion or sudden postural changes until evaluated by a clinician.",
+      "helpful_habits": ["Record blood pressure and pulse if a validated home monitor is available", "Keep a list of current medications and family history ready for your doctor"],
+      "avoid": ["Heavy physical strain, caffeine overload, nicotine, or energy drinks", "Delaying emergency care when chest discomfort or breathlessness escalates"],
+      "warning_signs": ["Chest pressure spreading to arm, jaw, neck, or back", "Cold sweats, sudden breathlessness, or fainting", "Rapid swelling in legs or sudden weight gain from fluid retention"],
+      "consult_doctor": "Any new, unexplained chest discomfort, recurrent palpitations, or exertional breathlessness warrants timely medical evaluation—even if mild.",
+      "references": [
+        {"title": "AHA – Warning Signs of Heart & Vascular Conditions", "url": "https://www.heart.org/en/health-topics"},
+        {"title": "MedlinePlus – Chest Pain & Palpitations", "url": "https://medlineplus.gov/chestpain.html"}
+      ]
+    },
+    {
+      "cluster": "Neurological, Headache & Fatigue Symptoms",
+      "matching_symptoms": ["headache", "dizziness", "vertigo", "room spinning", "photophobia", "phonophobia", "fatigue", "asthenia", "sleeplessness", "vision blurred", "numbness", "paresthesia"],
+      "precautions": [
+        "Rest in a quiet, dimly lit room if headache is accompanied by light or sound sensitivity.",
+        "Stand up slowly from sitting or lying positions to reduce fall risk during dizziness."
+      ],
+      "hydration_rest": "Maintain regular hydration and consistent sleep schedules; dehydration and sleep disruption commonly worsen headaches and fatigue.",
+      "helpful_habits": ["Note headache onset, triggers, visual changes, and duration", "Cool compress on the forehead for tension or migraine-like discomfort"],
+      "avoid": ["Bright screens during acute photophobia", "Driving or operating machinery while dizzy or experiencing blurred vision"],
+      "warning_signs": ["Sudden 'worst headache of life' (thunderclap onset)", "Headache with fever, neck stiffness, confusion, or rash", "New numbness, weakness on one side, slurred speech, or vision loss"],
+      "consult_doctor": "Consult a clinician for recurring, progressively worsening, or new-onset headaches after age 50, or persistent unexplained fatigue lasting weeks.",
+      "references": [
+        {"title": "NINDS – Headache Information & Red Flags", "url": "https://www.ninds.nih.gov/health-information/disorders/headache"},
+        {"title": "NHS – Dizziness & Vertigo Guidance", "url": "https://www.nhs.uk/conditions/dizziness/"}
+      ]
+    },
+    {
+      "cluster": "Metabolic & Urinary Symptoms",
+      "matching_symptoms": ["polydypsia", "polyuria", "dysuria", "hematuria", "urgency of micturition", "urinary hesitation", "decreased body weight", "weight gain", "fatigue"],
+      "precautions": [
+        "Keep track of fluid intake, urination frequency, and any burning or flank/back discomfort.",
+        "Do not restrict water intake to avoid painful urination—stay normally hydrated unless advised otherwise by a doctor."
+      ],
+      "hydration_rest": "Drink clean water steadily throughout the day; avoid sugary beverages if experiencing excessive thirst and frequent urination.",
+      "helpful_habits": ["Balanced meals with complex carbohydrates and fiber", "Prompt follow-up for routine blood glucose or urine testing when recommended"],
+      "avoid": ["High-sugar drinks when excessive thirst is present", "Holding urine for prolonged periods"],
+      "warning_signs": ["Blood in urine, fever with back/flank pain, or chills", "Sweet/fruity breath, rapid breathing, severe vomiting, or confusion", "Inability to pass urine"],
+      "consult_doctor": "Arrange a primary-care visit promptly for persistent excessive thirst/urination, unintentional weight change, or painful urination.",
+      "references": [
+        {"title": "NIDDK – Diabetes & Urinary Tract Health", "url": "https://www.niddk.nih.gov/health-information"},
+        {"title": "MedlinePlus – Urination & Metabolic Symptoms", "url": "https://medlineplus.gov/urinarytractinfections.html"}
+      ]
+    }
+  ],
+  "general_baseline": {
+    "precautions": [
+      "Treat this platform's output strictly as educational pattern matching on a symptom knowledge base, not a medical diagnosis.",
+      "Keep a clear note of when each symptom started, how severe it feels, and any existing conditions or medications."
+    ],
+    "hydration_rest": "Maintain steady hydration and adequate rest while monitoring how your symptoms evolve over the next 24–48 hours.",
+    "helpful_habits": [
+      "Share an accurate symptom timeline with a qualified healthcare professional.",
+      "Seek urgent care immediately if any symptom escalates rapidly."
+    ],
+    "avoid": [
+      "Self-prescribing antibiotics, steroids, or prescription medications without a clinician's evaluation.",
+      "Ignoring worsening or emergency warning signs."
+    ],
+    "warning_signs": [
+      "Difficulty breathing, chest pain, fainting, confusion, persistent high fever, or uncontrolled bleeding."
+    ],
+    "consult_doctor": "Consult a licensed physician or primary healthcare provider whenever symptoms persist, worsen, cause significant distress, or affect daily functioning.",
+    "references": [
+      {"title": "MedlinePlus – Trusted Patient Health Information", "url": "https://medlineplus.gov/"},
+      {"title": "WHO – Health Topics & Self-Care", "url": "https://www.who.int/health-topics"}
+    ]
+  }
+}

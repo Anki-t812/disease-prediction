@@ -1,0 +1,26 @@
+true_disease,predicted_disease,count
+cardiomyopathy,paroxysmal dyspnea,7
+cellulitis,gout,7
+psychotic disorder,depression mental / depressive disorder,7
+anxiety state,depression mental / depressive disorder,5
+gastritis,pancreatitis,5
+depression mental / depressive disorder,psychotic disorder,4
+cholelithiasis / biliary calculus,pancreatitis,4
+cardiomyopathy,mitral valve insufficiency,4
+myocardial infarction,coronary arteriosclerosis / coronary heart disease,4
+tricuspid valve insufficiency,pancreatitis,4
+hyperlipidemia,coronary arteriosclerosis / coronary heart disease,4
+depression mental / depressive disorder,suicide attempt,3
+pneumonia,malignant neoplasm of lung / carcinoma of lung,3
+coronary arteriosclerosis / coronary heart disease,kidney disease,3
+carcinoma,malignant neoplasms / primary malignant neoplasm,3
+psychotic disorder,paranoia,3
+paroxysmal dyspnea,failure heart congestive,3
+hernia,gastritis,3
+paranoia,schizophrenia,3
+hypothyroidism,overload fluid,3
+neoplasm,neoplasm metastasis,3
+paranoia,chronic alcoholic intoxication,3
+bipolar disorder,depression mental / depressive disorder,3
+transient ischemic attack,accident cerebrovascular,3
+bacteremia,infection,3

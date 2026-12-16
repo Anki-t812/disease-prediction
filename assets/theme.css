@@ -1,0 +1,248 @@
+/* ==========================================================================
+   OKLCH Healthcare SaaS Design System
+   Primary Hue: 250 (Deep Indigo / Violet) | Accent: Emerald
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  --hue-primary: 250;
+  --hue-accent: 160;
+
+  /* Tinted neutral surfaces */
+  --bg-app: oklch(0.98 0.008 var(--hue-primary));
+  --bg-surface: oklch(0.995 0.004 var(--hue-primary));
+  --bg-surface-elevated: oklch(0.965 0.012 var(--hue-primary));
+  --bg-sidebar: oklch(0.955 0.015 var(--hue-primary));
+
+  /* Typography */
+  --text-primary: oklch(0.20 0.03 var(--hue-primary));
+  --text-secondary: oklch(0.42 0.028 var(--hue-primary));
+  --text-muted: oklch(0.55 0.022 var(--hue-primary));
+
+  /* Brand & Accents */
+  --primary: oklch(0.50 0.20 var(--hue-primary));
+  --primary-hover: oklch(0.44 0.22 var(--hue-primary));
+  --primary-soft: oklch(0.93 0.04 var(--hue-primary));
+  --accent: oklch(0.58 0.16 var(--hue-accent));
+  --accent-soft: oklch(0.93 0.045 var(--hue-accent));
+
+  /* Semantic Status */
+  --success: oklch(0.56 0.16 155);
+  --success-soft: oklch(0.93 0.045 155);
+  --warning: oklch(0.70 0.16 75);
+  --warning-soft: oklch(0.95 0.05 80);
+  --danger: oklch(0.56 0.22 25);
+  --danger-soft: oklch(0.94 0.045 25);
+
+  /* Borders & Shadows */
+  --border-subtle: oklch(0.88 0.018 var(--hue-primary));
+  --border-strong: oklch(0.78 0.028 var(--hue-primary));
+  --shadow-sm: 0 1px 3px oklch(0.20 0.04 var(--hue-primary) / 0.07);
+  --shadow-md: 0 8px 24px oklch(0.22 0.06 var(--hue-primary) / 0.09);
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+[data-theme="dark"] {
+  --bg-app: oklch(0.15 0.025 var(--hue-primary));
+  --bg-surface: oklch(0.19 0.028 var(--hue-primary));
+  --bg-surface-elevated: oklch(0.23 0.032 var(--hue-primary));
+  --bg-sidebar: oklch(0.13 0.024 var(--hue-primary));
+
+  --text-primary: oklch(0.94 0.012 var(--hue-primary));
+  --text-secondary: oklch(0.79 0.022 var(--hue-primary));
+  --text-muted: oklch(0.65 0.024 var(--hue-primary));
+
+  --primary: oklch(0.66 0.19 var(--hue-primary));
+  --primary-hover: oklch(0.72 0.20 var(--hue-primary));
+  --primary-soft: oklch(0.26 0.07 var(--hue-primary));
+  --accent: oklch(0.68 0.16 var(--hue-accent));
+  --accent-soft: oklch(0.24 0.055 var(--hue-accent));
+
+  --success: oklch(0.70 0.16 155);
+  --success-soft: oklch(0.23 0.05 155);
+  --warning: oklch(0.78 0.15 78);
+  --warning-soft: oklch(0.25 0.05 78);
+  --danger: oklch(0.67 0.21 25);
+  --danger-soft: oklch(0.24 0.06 25);
+
+  --border-subtle: oklch(0.29 0.032 var(--hue-primary));
+  --border-strong: oklch(0.38 0.045 var(--hue-primary));
+  --shadow-sm: 0 1px 3px oklch(0.05 0.02 var(--hue-primary) / 0.35);
+  --shadow-md: 0 10px 28px oklch(0.05 0.02 var(--hue-primary) / 0.45);
+}
+
+/* ---------- Streamlit Shell Integration ---------- */
+.stApp {
+  background: radial-gradient(
+      1200px 600px at 10% -10%,
+      color-mix(in oklch, var(--primary) 12%, transparent),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 500px at 95% 0%,
+      color-mix(in oklch, var(--accent) 10%, transparent),
+      transparent 55%
+    ),
+    var(--bg-app);
+  color: var(--text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+[data-testid="stSidebar"] {
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border-subtle);
+}
+
+[data-testid="stSidebar"] * {
+  color: var(--text-primary);
+}
+
+.block-container {
+  max-width: 1240px;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+h1, h2, h3, h4 {
+  color: var(--text-primary);
+  letter-spacing: -0.015em;
+}
+
+p, li, label, .stMarkdown {
+  color: var(--text-primary);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] > div > div {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---------- Custom SaaS Components ---------- */
+.hc-hero {
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(
+    135deg,
+    color-mix(in oklch, var(--primary) 14%, var(--bg-surface)),
+    color-mix(in oklch, var(--accent) 9%, var(--bg-surface))
+  );
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+  margin-bottom: 1rem;
+}
+
+.hc-card {
+  padding: 1rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 0.75rem;
+}
+
+.hc-kpi {
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.hc-kpi-label {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.hc-kpi-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 0.2rem;
+}
+
+.hc-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  margin: 2px 4px 2px 0;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid color-mix(in oklch, var(--primary) 25%, transparent);
+}
+
+.hc-pill-accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid color-mix(in oklch, var(--accent) 25%, transparent);
+}
+
+.hc-pill-danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid color-mix(in oklch, var(--danger) 30%, transparent);
+}
+
+.hc-pill-warn {
+  background: var(--warning-soft);
+  color: var(--warning);
+  border: 1px solid color-mix(in oklch, var(--warning) 30%, transparent);
+}
+
+.hc-emergency-banner {
+  padding: 1.1rem 1.3rem;
+  border-radius: var(--radius-md);
+  background: var(--danger-soft);
+  border: 2px solid var(--danger);
+  color: var(--text-primary);
+  margin: 0.75rem 0 1rem 0;
+}
+
+.hc-muted {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.hc-bar-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  color: var(--text-primary);
+}
+
+.hc-bar-track {
+  height: 7px;
+  background: var(--bg-surface-elevated);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.hc-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: 999px;
+}
+
+/* Primary Buttons */
+.stButton > button[kind="primary"] {
+  background: var(--primary);
+  color: oklch(0.99 0.005 var(--hue-primary));
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: transform 0.12s ease, background-color 0.2s ease;
+}
+
+.stButton > button[kind="primary"]:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}

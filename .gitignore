@@ -18,3 +18,7 @@ Thumbs.db
 
 # Secrets
 .env
+
+# Local SQLite database & pytest cache
+storage/*.db
+.pytest_cache/

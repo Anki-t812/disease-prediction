@@ -1,0 +1,232 @@
+"""Downloadable PDF Health Assessment Report generator with English & Hindi Unicode support."""
+from __future__ import annotations
+
+from datetime import datetime, timezone
+from pathlib import Path
+
+from fpdf import FPDF
+
+from config import BASE_DIR
+
+_UNICODE_FONT_CANDIDATES = [
+    BASE_DIR / "assets" / "fonts" / "Nirmala.ttc",
+    BASE_DIR / "assets" / "fonts" / "NotoSansDevanagari-Regular.ttf",
+    Path(r"C:\Windows\Fonts\Nirmala.ttc"),
+    Path("/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"),
+    Path("/usr/share/fonts/truetype/freefont/FreeSans.ttf"),
+]
+
+
+def find_unicode_font_path() -> Path | None:
+    """Return the first available Devanagari-capable Unicode font on this host."""
+    for p in _UNICODE_FONT_CANDIDATES:
+        if p.exists():
+            return p
+    return None
+
+
+def _latin(text) -> str:
+    """Lossy fallback normalization only when no Unicode TTF/TTC font is available."""
+    s = str(text or "")
+    replacements = {
+        "\u2014": "-",
+        "\u2013": "-",
+        "\u2022": "*",
+        "\u2018": "'",
+        "\u2019": "'",
+        "\u201c": '"',
+        "\u201d": '"',
+        "\u2192": "->",
+        "\u2265": ">=",
+        "\u2264": "<=",
+    }
+    for src, dst in replacements.items():
+        s = s.replace(src, dst)
+    return s.encode("latin-1", "replace").decode("latin-1")
+
+
+class _ReportPDF(FPDF):
+    def __init__(self, unicode_font_path: Path | None = None):
+        super().__init__()
+        self.font_family_name = "Helvetica"
+        self.unicode_enabled = False
+        if unicode_font_path is not None:
+            try:
+                self.add_font("UniSans", "", str(unicode_font_path))
+                self.add_font("UniSans", "B", str(unicode_font_path))
+                self.add_font("UniSans", "I", str(unicode_font_path))
+                self.font_family_name = "UniSans"
+                self.unicode_enabled = True
+            except Exception:
+                self.font_family_name = "Helvetica"
+                self.unicode_enabled = False
+
+    def safe_text(self, text) -> str:
+        s = str(text or "")
+        return s if self.unicode_enabled else _latin(s)
+
+    def header(self):
+        self.set_fill_color(59, 54, 138)
+        self.rect(0, 0, 210, 18, "F")
+        self.set_font(self.font_family_name, "B", 13)
+        self.set_text_color(255, 255, 255)
+        self.set_xy(self.l_margin, 5)
+        self.cell(
+            self.epw,
+            8,
+            self.safe_text("AI Healthcare Assistance & Disease Prediction Report"),
+            align="L",
+            new_x="LMARGIN",
+            new_y="NEXT",
+        )
+        self.ln(8)
+
+    def footer(self):
+        self.set_y(-14)
+        self.set_font(self.font_family_name, "I", 8)
+        self.set_text_color(100, 110, 120)
+        self.cell(
+            self.epw,
+            8,
+            self.safe_text(f"Educational Prototype Only - Not a Medical Diagnosis | Page {self.page_no()}"),
+            align="C",
+        )
+
+
+def _write_block(pdf: _ReportPDF, text: str, h: float = 5.2, border: int = 0, fill: bool = False):
+    pdf.set_x(pdf.l_margin)
+    pdf.multi_cell(
+        pdf.epw,
+        h,
+        pdf.safe_text(text),
+        border=border,
+        fill=fill,
+        new_x="LMARGIN",
+        new_y="NEXT",
+    )
+
+
+def _section_title(pdf: _ReportPDF, title: str):
+    pdf.ln(3)
+    pdf.set_x(pdf.l_margin)
+    pdf.set_font(pdf.font_family_name, "B", 11)
+    pdf.set_text_color(45, 42, 110)
+    pdf.cell(pdf.epw, 7, pdf.safe_text(title), new_x="LMARGIN", new_y="NEXT")
+    pdf.set_draw_color(200, 205, 220)
+    pdf.line(pdf.l_margin, pdf.get_y(), pdf.w - pdf.r_margin, pdf.get_y())
+    pdf.ln(2)
+    pdf.set_text_color(30, 35, 45)
+    pdf.set_font(pdf.font_family_name, "", 9.5)
+
+
+def build_assessment_pdf(
+    prediction: dict,
+    recommendations: dict | None = None,
+    safety: dict | None = None,
+    user_label: str = "Guest Session",
+    language: str = "en",
+) -> bytes:
+    """Render an assessment report into PDF bytes with Hindi/English Unicode support."""
+    pdf = _ReportPDF(unicode_font_path=find_unicode_font_path())
+    pdf.set_auto_page_break(auto=True, margin=18)
+    pdf.add_page()
+
+    is_hi = str(language).lower().startswith("hi")
+    ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    pdf.set_font(pdf.font_family_name, "", 9)
+    pdf.set_text_color(80, 85, 95)
+    _write_block(pdf, f"Generated: {ts}   |   Session: {user_label}", h=5)
+
+    # Disclaimer Box
+    pdf.ln(2)
+    pdf.set_fill_color(245, 240, 225)
+    pdf.set_text_color(110, 75, 15)
+    pdf.set_font(pdf.font_family_name, "B", 9)
+    disclaimer_txt = (
+        "महत्वपूर्ण चिकित्सीय अस्वीकरण: यह रिपोर्ट सिंथेटिक ज्ञान-आधारित डेटा पर प्रशिक्षित शैक्षिक ML मॉडल द्वारा बनाई गई है। "
+        "प्रतिशत केवल पैटर्न मिलान स्कोर हैं, चिकित्सकीय निदान नहीं। कृपया योग्य डॉक्टर से परामर्श लें।"
+        if is_hi
+        else "IMPORTANT MEDICAL DISCLAIMER: This report is generated by an educational ML model trained on "
+        "synthetic data from a disease-symptom knowledge base. Percentages are relative pattern-matching "
+        "scores, NOT clinical probabilities or confirmed diagnoses. Always consult a qualified physician."
+    )
+    _write_block(pdf, disclaimer_txt, h=5.2, border=1, fill=True)
+
+    if safety and safety.get("is_emergency"):
+        _section_title(pdf, "URGENT EMERGENCY WARNING / आपातकालीन चेतावनी" if is_hi else "URGENT EMERGENCY WARNING DETECTED")
+        pdf.set_text_color(175, 30, 30)
+        for alert in safety.get("alerts", []):
+            msg = alert.get("guidance_hi") if (is_hi and alert.get("guidance_hi")) else alert.get("guidance_en", "")
+            _write_block(pdf, f"* {alert['title']}: {msg}")
+        pdf.set_text_color(30, 35, 45)
+    elif safety and safety.get("has_caution"):
+        _section_title(pdf, "Prompt Medical Evaluation Note")
+        pdf.set_text_color(145, 85, 10)
+        for c_alert in safety.get("caution_alerts", []):
+            msg = c_alert.get("guidance_hi") if (is_hi and c_alert.get("guidance_hi")) else c_alert.get("guidance_en", "")
+            _write_block(pdf, f"* {c_alert['title']}: {msg}")
+        pdf.set_text_color(30, 35, 45)
+
+    # Reported Symptoms & Context
+    _section_title(pdf, "1. Reported Symptoms & Context (रिपोर्ट किए गए लक्षण)" if is_hi else "1. Reported Symptoms & Patient Context")
+    used = ", ".join(prediction.get("used", [])) or "None"
+    denied = ", ".join(prediction.get("denied", [])) or "None"
+    ctx = prediction.get("context", {}) or {}
+    ctx_parts = [f"{k.capitalize()}: {v}" for k, v in ctx.items() if v]
+    _write_block(pdf, f"Confirmed Symptoms ({len(prediction.get('used', []))}): {used}")
+    _write_block(pdf, f"Denied Symptoms: {denied}")
+    if ctx_parts:
+        _write_block(pdf, "Context: " + " | ".join(ctx_parts))
+
+    # Ranked Matches & Uncertainty
+    _section_title(pdf, "2. Ranked Knowledge-Base Matches & Uncertainty")
+    for rank, (disease, pct) in enumerate(prediction.get("results", []), 1):
+        _write_block(pdf, f"{rank}. {disease}  —  {pct:.1f}% relative KB match", h=5.5)
+
+    unc = prediction.get("uncertainty", {})
+    if unc:
+        dis = unc.get("disagreement", {})
+        ood = unc.get("ood", {})
+        pdf.ln(1)
+        _write_block(
+            pdf,
+            f"Reliability Tier: {unc.get('reliability', 'N/A')} | "
+            f"Normalized Entropy: {unc.get('normalized_entropy', 'N/A')} | "
+            f"Top-1/Top-2 Margin: {unc.get('top1_top2_margin_pct', 'N/A')}% | "
+            f"Model Disagreement: {dis.get('disagreement_level', 'N/A')}",
+        )
+        if ood.get("is_ood"):
+            _write_block(pdf, "OOD / Sparsity Notes: " + " ".join(ood.get("reasons", [])))
+
+    # Explainable AI
+    exp = prediction.get("explanation", {})
+    if exp and exp.get("disease_explanations"):
+        _section_title(pdf, "3. Explainable AI (Feature Contributions)")
+        top_exp = exp["disease_explanations"][0]
+        _write_block(pdf, top_exp.get("summary", ""))
+        for item in top_exp.get("contributions", [])[:8]:
+            sign = "+" if item["contribution"] >= 0 else ""
+            rank_txt = f"KB rank #{item['kb_rank']}" if item.get("kb_rank") else "Not primary in KB"
+            _write_block(pdf, f"  • {item['symptom']}: {sign}{item['contribution']} log-odds ({rank_txt})")
+
+    # Evidence-Grounded Precautions
+    if recommendations:
+        _section_title(pdf, "4. Evidence-Grounded Precautions & Guidance")
+        for p in recommendations.get("precautions", []):
+            _write_block(pdf, f"• {p}")
+        for h_txt in recommendations.get("hydration_rest", []):
+            _write_block(pdf, f"Hydration & Rest: {h_txt}")
+        if recommendations.get("warning_signs"):
+            _write_block(
+                pdf,
+                "Warning Signs to Monitor: " + "; ".join(recommendations["warning_signs"][:4]),
+            )
+        if recommendations.get("consult_doctor"):
+            _write_block(pdf, "Medical Consultation: " + " ".join(recommendations["consult_doctor"]))
+        if recommendations.get("references"):
+            pdf.ln(1)
+            pdf.set_font(pdf.font_family_name, "I", 8.5)
+            refs_txt = "; ".join(f"{r['title']} ({r['url']})" for r in recommendations["references"][:4])
+            _write_block(pdf, "Sources: " + refs_txt, h=4.5)
+
+    return bytes(pdf.output())
