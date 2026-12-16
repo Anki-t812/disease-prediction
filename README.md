@@ -3,7 +3,6 @@
 A machine learning web app that takes a list of symptoms and ranks the most likely diseases.
 B.Tech AI/ML minor project.
 
-> **Disclaimer:** Educational project only. Not a medical diagnosis tool. See a doctor for any health concern.
 
 **Live app:** https://disease-minor-project.streamlit.app/
 **Code:** https://github.com/Anki-t812/disease-prediction
