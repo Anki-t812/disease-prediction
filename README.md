@@ -2,7 +2,13 @@
 
 An upgraded B.Tech AI/ML minor project transforming symptom-based disease prediction into a modular, explainable, uncertainty-aware, bilingual (English & Hindi) healthcare assistance platform.
 
+<<<<<<< HEAD
 > **Medical Safety Disclaimer:** Educational and research prototype only. **Not** a medical diagnostic device, clinically complete safety check, or validated medical triage system. Model scores are relative pattern-matching likelihoods on synthetic data sampled from a disease-symptom knowledge base—never confirmed diagnoses, clinical probabilities, or medication prescriptions. Always consult a qualified physician.
+=======
+
+**Live app:** https://disease-minor-project.streamlit.app/
+**Code:** https://github.com/Anki-t812/disease-prediction
+>>>>>>> dd4c59aa61b0403e0d86263ca6498024ffa5105c
 
 ---
 
